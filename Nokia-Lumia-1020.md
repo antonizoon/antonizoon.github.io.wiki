@@ -23,3 +23,8 @@ Since smartphones have significantly greater processing power and external app s
 
 * **1080p Video Recording** - The Nokia Lumia 1020 works as an amazing, yet inexpensive camcorder for quick and dirty indie movies, or YouTube videos. And you can do all the video editing on the phone itself with [Nokia Director](http://conversations.nokia.com/2014/03/10/movie-making-nokia-lumia-1020/), then upload straight from the smartphone itself.  
 * **Book Scanning** - [Daniel Reetz's Book Scanner](http://www.diybookscanner.org/) currently uses $90 hacked Canon cameras + a Raspberry Pi, which works well enough. But if the price of the Lumia 1020 drops down to $100, they could scan at massive 40mp resolution, and do all the post processing and book merging on the phone itself!
+
+## Other Comparable Nokia Phones
+
+* Lumia 920 - Just as good as a $200 point and shoot.
+* Nokia 808
