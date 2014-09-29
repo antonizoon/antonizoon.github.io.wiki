@@ -4,6 +4,11 @@ Amazingly, due to the exceptionally low demand for Windows Phones, you can buy a
 
 The Lumia 1020 might just be an inexpensive way to get into the possibilities of smartphone cameras.
 
+## Camera Features
+
+* Carl Zeiss Lens
+* 38 Megapixel Sensor
+* Powerful LED Flash - Much stronger than any weak LED you'd find on a typical smartphone. But you're going to need it; [the Lumia 1020 isn't the best in low light.](http://www.consumerreports.org/cro/2013/07/nokia-lumia/index.htm)
 ## Unique Features of a Smartphone Camera (in general)
 
 Since smartphones have significantly greater processing power and external app support, unlike any other camera, they offer a huge range of possibilities; as a "Smart Camera". Obviously, for the Lumia 1020 you'd have to learn Windows Phone development... 
