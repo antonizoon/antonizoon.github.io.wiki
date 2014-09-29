@@ -9,7 +9,7 @@ The Lumia 1020 might just be an inexpensive way to get into the possibilities of
 * Carl Zeiss Lens
 * 38 Megapixel Sensor
 * Powerful LED Flash - Much stronger than any weak LED you'd find on a typical smartphone. But you're going to need it; [the Lumia 1020 isn't the best in low light.](http://www.consumerreports.org/cro/2013/07/nokia-lumia/index.htm)
-* Nokia Director - Touchscreen Video Editing software right on your phone.
+* Nokia Director - Touchscreen Video Editing software right on your phone. Just avoid uploading to skydrive, which compresses the video...
 * 1080p Video Recording
   * [Example](https://www.youtube.com/watch?v=oSU1QfeiBCo)
 
