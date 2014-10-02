@@ -14,10 +14,13 @@ However, there might be a saving grace, without any hardware flashing necessary.
 
 The BIOS chip probably has a secret permanent section containing the necessary keys for injection, and secret permanent code that flashes the BIOS from the USB stick.
 
+This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot.
+
 * [MyDigitalLife- T420 Recovery attempt](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=659484&viewfull=1#post659484)
 * [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
   * [ThinkPad-Forum.de - Phoenix Crisis BIOS Recovery](http://thinkpad-forum.de/threads/52639-Phoenix-Crisis-Bios-Recovery)
-* [Lenovo BIOS Recovery for IdeaPads](https://forums.lenovo.com/t5/IdeaPad-S-series-Netbooks/LENOVO-BIOS-RECOVERY/td-p/332989)
+  * [Lenovo Forums - Lenovo BIOS Recovery for IdeaPads](https://forums.lenovo.com/t5/IdeaPad-S-series-Netbooks/LENOVO-BIOS-RECOVERY/td-p/332989)
+  * [ThinkPad Forums - ThinkPad T43 BIOS Recovery](http://forum.thinkpads.com/viewtopic.php?f=2&t=100075)
 
 ### What is needed
 
