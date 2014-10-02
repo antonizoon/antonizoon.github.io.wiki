@@ -1,6 +1,8 @@
 I bought a bricked T430 Nvidia motherboard off of eBay for just $28; in an attempt to experiment with Coreboot, and the legendary T420 keyboard layout mod. 
 
-Granted, I am gambling that the VGABIOS, Intel ME, and EC firmware are recoverable. If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I can somehow get Coreboot to use Intel Graphics in dual-graphics mode). But it's worth a shot; I'm armed with ucupsz's BIOS backup.
+Granted, I am gambling that the VGABIOS, Intel ME, and EC firmware are recoverable. 
+
+If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I can somehow get Coreboot to use Intel Graphics in dual-graphics mode). But it's worth a shot; I'm armed with ucupsz's BIOS backup.
 
 ### What is needed
 
@@ -13,4 +15,4 @@ Of course, it takes more than a motherboard to make a computer. I have to collec
 
 ### Analysis of the Keyboard Layout Situation
 
-Apparently, modern BIOSes now outsource keyboard layout configuration, along with other low level processes, to the Intel ME/EC chip.
+Apparently, modern BIOSes now outsource keyboard layout configuration, along with other low level processes, to the Intel ME/EC chip. This means that we would have to modify the firmware there to support new layouts such as the T420 keyboard. What a pain.
