@@ -14,7 +14,9 @@ However, there might be a saving grace, without any hardware flashing necessary.
 
 The BIOS chip probably has a secret permanent section containing the necessary keys for injection, and secret permanent code that flashes the BIOS from the USB stick.
 
-This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot. Better yet, this might just be a method to flash custom BIOSes on T430/X230/T440 without hardware flashing!
+This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot. 
+
+Better yet, *this might just be a method to flash custom BIOSes on T430/X230/T440 without hardware flashing!*
 
 > It seems like phoenix doesnt actually restore your bios, it just sideloads it as if it was a secondary emulated bios (like the legacybios) to allow you to boot into the os and flash a proper noncorrupted bios. At least this is what I assume by looking at FvRecovery an cap packages.  
 > [Source](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49880#pid49880)
