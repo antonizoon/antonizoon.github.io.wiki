@@ -17,6 +17,7 @@ The BIOS chip probably has a secret permanent section containing the necessary k
 * [MyDigitalLife- T420 Recovery attempt](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=659484&viewfull=1#post659484)
 * [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
   * [ThinkPad-Forum.de - Phoenix Crisis BIOS Recovery](http://thinkpad-forum.de/threads/52639-Phoenix-Crisis-Bios-Recovery)
+* [Lenovo BIOS Recovery for IdeaPads](https://forums.lenovo.com/t5/IdeaPad-S-series-Netbooks/LENOVO-BIOS-RECOVERY/td-p/332989)
 
 ### What is needed
 
