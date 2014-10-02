@@ -16,6 +16,9 @@ The BIOS chip probably has a secret permanent section containing the necessary k
 
 This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot.
 
+> It seems like phoenix doesnt actually restore your bios, it just sideloads it as if it was a secondary emulated bios (like the legacybios) to allow you to boot into the os and flash a proper noncorrupted bios. At least this is what I assume by looking at FvRecovery an cap packages.  
+> [Source](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49880#pid49880)
+
 #### The UEFI Phoenix BIOS Crisis Recovery Files
 
 In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find the necessary files:
