@@ -1,8 +1,12 @@
 I bought a bricked T430 Nvidia motherboard off of eBay for just $28; in an attempt to experiment with Coreboot, and the legendary T420 keyboard layout mod. 
 
-Granted, I am gambling that the VGABIOS, Intel ME, and EC firmware are recoverable. 
+### Recoverability Analysis
+
+Granted, I am gambling that the VGABIOS, Intel ME, and EC firmware are recoverable. (Thankfully, I only spent $28 on it.)
 
 If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I can somehow get Coreboot to use Intel Graphics in dual-graphics mode). But it's worth a shot; I'm armed with ucupsz's BIOS backup.
+
+[If you can recover the unique IDs and security signatures from the BIOS](http://forum.thinkpads.com/viewtopic.php?p=695921#p695921), you could just inject it into someone else's backup.
 
 ### What is needed
 
