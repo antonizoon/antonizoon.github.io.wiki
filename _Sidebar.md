@@ -14,3 +14,8 @@
 
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
+
+### Experimental Projects
+
+* [[My Journey with Libreboot]]
+* [[Bricked T430 Motherboard]]
