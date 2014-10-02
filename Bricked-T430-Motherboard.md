@@ -16,6 +16,18 @@ The BIOS chip probably has a secret permanent section containing the necessary k
 
 This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot.
 
+#### The UEFI Phoenix BIOS Crisis Recovery Files
+
+In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find the necessary files:
+
+* `crisis.efi`
+  * According to this post, this file can be found inside  [a Toshiba BIOS archive.](http://support1.toshiba-tro.de/tedd-files2/0/////bios-20110513105955.zip)
+
+---
+
+* Source: [MyDigitalLife.info - Hunting down UEFI Crisis Recovery Files](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures/page82)
+
+#### Sources
 * [MyDigitalLife.info - Phoenix Winflash Recovery for UEFI Systems](http://forums.mydigitallife.info/threads/529-Bios-Tools/page22?p=431531&viewfull=1#post431531) - However, TTFA warns that the needed files are not yet available on the net.
   * [Packard Bell - EasyNote NS11HR SERVICE GUIDE](ftp://ftp.packardbell.com/pub/itemnr/CS264B00/SG_ENNS11HR.pdf) - Check Page 34 (Page 28 in internal numbering) for instructions on creating the Phoenix BIOS recovery flash drive.
   * [Acer Aspire 4350 Service Manual - UEFI BIOS Crisis Recovery](http://www.manualslib.com/manual/232524/Acer-Aspire-4350.html?page=105)
