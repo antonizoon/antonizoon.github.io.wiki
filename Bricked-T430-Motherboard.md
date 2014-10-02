@@ -16,6 +16,7 @@ The BIOS chip probably has a secret permanent section containing the necessary k
 
 This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. It's worth a shot.
 
+* [MyDigitalLife.info - Phoenix Winflash Recovery for UEFI Systems](http://forums.mydigitallife.info/threads/529-Bios-Tools/page22?p=431531&viewfull=1#post431531)
 * [MyDigitalLife - T420 Possible Recovery Method](http://forums.mydigitallife.info/threads/5866-LENOVO-(IBM)-Bioses-especially-Thinkpad?p=443784&viewfull=1#post443784)
   * [MyDigitalLife - T500 Recovery](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures/page46?p=261775&viewfull=1#post261775)
 * [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
