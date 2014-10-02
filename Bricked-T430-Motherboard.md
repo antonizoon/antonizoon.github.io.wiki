@@ -38,10 +38,12 @@ In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find th
 * Source: [BIOS-Mods - UEFI Dell XPS Modded BIOS Howto](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO)
   * [Discovery of the Crisis Recovery Method](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49824#pid49824)
 
+#### Actual Flashing
+
+After gathering the files, use the actual [[Phoenix UEFI BIOS Crisis Recovery]] method.
+
 #### Sources
-* [MyDigitalLife.info - Phoenix Winflash Recovery for UEFI Systems](http://forums.mydigitallife.info/threads/529-Bios-Tools/page22?p=431531&viewfull=1#post431531) - However, TTFA warns that the needed files are not yet available on the net.
-  * [Packard Bell - EasyNote NS11HR SERVICE GUIDE](ftp://ftp.packardbell.com/pub/itemnr/CS264B00/SG_ENNS11HR.pdf) - Check Page 34 (Page 28 in internal numbering) for instructions on creating the Phoenix BIOS recovery flash drive.
-  * [Acer Aspire 4350 Service Manual - UEFI BIOS Crisis Recovery](http://www.manualslib.com/manual/232524/Acer-Aspire-4350.html?page=105)
+
 * [MyDigitalLife - T420 Possible Recovery Method](http://forums.mydigitallife.info/threads/5866-LENOVO-(IBM)-Bioses-especially-Thinkpad?p=443784&viewfull=1#post443784)
   * [MyDigitalLife - T500 Recovery](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures/page46?p=261775&viewfull=1#post261775)
 * [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
