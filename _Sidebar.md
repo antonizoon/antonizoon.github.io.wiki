@@ -19,3 +19,7 @@
 
 * [[My Journey with Libreboot]]
 * [[Bricked T430 Motherboard]]
+
+### Tips and Tricks
+
+* [[Git.io Link Shortener]]
