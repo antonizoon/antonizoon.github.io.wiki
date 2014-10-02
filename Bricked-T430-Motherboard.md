@@ -29,6 +29,7 @@ In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find th
 ---
 
 * Source: [MyDigitalLife.info - Hunting down UEFI Crisis Recovery Files](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures/page82)
+* Source: [BIOS-Mods - UEFI Dell XPS Modded BIOS Howto](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49824#pid49824)
 
 #### Sources
 * [MyDigitalLife.info - Phoenix Winflash Recovery for UEFI Systems](http://forums.mydigitallife.info/threads/529-Bios-Tools/page22?p=431531&viewfull=1#post431531) - However, TTFA warns that the needed files are not yet available on the net.
