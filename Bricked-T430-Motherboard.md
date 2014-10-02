@@ -20,8 +20,11 @@ This might be a great way to recover the vendor BIOS on Coreboot systems, if the
 
 In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find the necessary files:
 
-* `crisis.efi`
-  * According to this post, this file can be found inside  [a Toshiba BIOS archive.](http://support1.toshiba-tro.de/tedd-files2/0/////bios-20110513105955.zip)
+* `BIOS.cap`
+  * Is this the BIOS image itself?
+* `PFlash.efi`
+* ` CrisisRecovery.efi`
+  * According to [this post](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=433086&viewfull=1#post433086), `CrisisRecovery.efi` can be found inside [a Toshiba BIOS archive.](http://support1.toshiba-tro.de/tedd-files2/0/////bios-20110513105955.zip) Use 7zip to extract the EXE file. 
 
 ---
 
