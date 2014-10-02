@@ -8,6 +8,12 @@ If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I 
 
 [If you can recover the unique IDs and security signatures from the BIOS](http://forum.thinkpads.com/viewtopic.php?p=695921#p695921), you could just inject it into someone else's backup.
 
+### Secret Phoenix BIOS recovery Method
+
+However, there might be a saving grace, without any hardware flashing necessary. Apparently the Phoenix BIOS has a secret feature that allows users to install BIOSes from a memory stick.
+
+[MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
+
 ### What is needed
 
 Of course, it takes more than a motherboard to make a computer. I have to collect these components:
