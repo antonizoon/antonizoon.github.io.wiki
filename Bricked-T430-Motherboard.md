@@ -24,6 +24,7 @@ This might be a great way to recover the vendor BIOS on Coreboot systems, if the
   * [ThinkPad Forums - ThinkPad T43 BIOS Recovery](http://forum.thinkpads.com/viewtopic.php?f=2&t=100075)
 * [NotebookReview - BIOS Recovery Methods](http://forum.notebookreview.com/sager-clevo/326954-case-you-kill-your-phoenix-bios-bios-recovery-methods.html)
   * [NotebookReview - How to recover from bad BIOS flash (Phoenix BIOS Only)](http://forum.notebookreview.com/alienware/404987-how-recover-bad-bios-flash-phoenix-bios-only-7.html)
+
 ### What is needed
 
 Of course, it takes more than a motherboard to make a computer. I have to collect these components:
