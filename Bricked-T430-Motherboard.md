@@ -30,6 +30,7 @@ In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find th
   * [With a probability of 90% I can say that the recovery file should be named BIOS.cap and probably should be the entire capsule.](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49962#pid49962)
 * `PFlash.efi`
 * ` CrisisRecovery.efi`
+  * [Information about CrisisRecovery.efi](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49817#pid49817)
   * According to [this post](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=433086&viewfull=1#post433086), `CrisisRecovery.efi` can be found inside [a Toshiba BIOS archive.](http://support1.toshiba-tro.de/tedd-files2/0/////bios-20110513105955.zip) Use 7zip to extract the EXE file. 
 
 ---
