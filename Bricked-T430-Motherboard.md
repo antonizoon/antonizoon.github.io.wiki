@@ -14,9 +14,9 @@ However, there might be a saving grace, without any hardware flashing necessary.
 
 The BIOS chip probably has a secret permanent section containing the necessary keys for injection, and secret permanent code that flashes the BIOS from the USB stick.
 
-[MyDigitalLife- T420 Recovery attempt](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=659484&viewfull=1#post659484)
-
-[MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
+* [MyDigitalLife- T420 Recovery attempt](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=659484&viewfull=1#post659484)
+* [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
+  * [ThinkPad-Forum.de - Phoenix Crisis BIOS Recovery](http://thinkpad-forum.de/threads/52639-Phoenix-Crisis-Bios-Recovery)
 
 ### What is needed
 
