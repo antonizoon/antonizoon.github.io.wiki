@@ -1,0 +1,16 @@
+I bought a bricked T430 Nvidia motherboard off of eBay for just $28; in an attempt to experiment with Coreboot, and the legendary T420 keyboard layout mod. 
+
+Granted, I am gambling that the VGABIOS, Intel ME, and EC firmware are recoverable. If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I can somehow get Coreboot to use Intel Graphics in dual-graphics mode). But it's worth a shot; I'm armed with ucupsz's BIOS backup.
+
+### What is needed
+
+Of course, it takes more than a motherboard to make a computer. I have to collect these components:
+
+* **Socket G2 CPU (Ivy Bridge)** - I need some kind of cheap Ivy Bridge CPU for the motherboard to boot. I settled on the Pentium 2020M, which costs only $12.
+* **A ThinkPad T430 Screen + Cable** (available) - I have a 1366x768 screen in storage (leftover after I replaced it with a 1600x900 screen), just need to get shipped over to my new place.
+* **DDR3 RAM** (available) - Need a stick of RAM. I can just borrow one from one of my operational computers.
+* **SATA Hard Drive** (available) - Need a spare SATA hard drive with GRUB2 + Linux on it.
+
+### Analysis of the Keyboard Layout Situation
+
+Apparently, modern BIOSes now outsource keyboard layout configuration, along with other low level processes, to the Intel ME/EC chip.
