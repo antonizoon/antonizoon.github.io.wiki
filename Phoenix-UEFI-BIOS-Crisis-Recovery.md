@@ -1,5 +1,3 @@
-## Phoenix UEFI BIOS Crisis Recovery
-
 An interruption during a BIOS flash procedure (e.g. a power outage) can corrupt 
 the BIOS code, which will cause the system to go into an unbootable state. You 
 need to access and execute the boot block program to reboot the computer and 
