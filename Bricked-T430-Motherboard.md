@@ -10,7 +10,11 @@ If the VGABIOS is unrecoverable, the motherboard is basically useless (unless I 
 
 ### Secret Phoenix BIOS recovery Method
 
-However, there might be a saving grace, without any hardware flashing necessary. Apparently the Phoenix BIOS has a secret feature that allows users to install BIOSes from a memory stick.
+However, there might be a saving grace, without any hardware flashing necessary. Apparently the Phoenix BIOS has a secret feature that allows users to install BIOSes by putting the one from the Lenovo website on a memory stick. 
+
+The BIOS chip probably has a secret permanent section containing the necessary keys for injection, and secret permanent code that flashes the BIOS from the USB stick.
+
+[MyDigitalLife- T420 Recovery attempt](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures?p=659484&viewfull=1#post659484)
 
 [MyDigitalLife - BIOS Recovery Procedures](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures)
 
