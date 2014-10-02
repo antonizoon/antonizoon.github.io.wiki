@@ -23,6 +23,8 @@ Better yet, *this might just be a method to flash custom BIOSes on T430/X230/T44
 
 #### The UEFI Phoenix BIOS Crisis Recovery Files
 
+[Briefing](https://www.bios-mods.com/forum/Thread-UEFI-Dell-XPS-15z-L511z-modded-BIOS-and-HOWTO?pid=49824#pid49824)
+
 In order to use the UEFI Phoenix BIOS Crisis Recovery method, we have to find the necessary files:
 
 * `BIOS.cap`
