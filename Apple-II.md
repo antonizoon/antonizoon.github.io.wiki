@@ -16,6 +16,8 @@ There are two methods to get a serial connection:
 
 ## My Apple ][e
 
+![Apple IIe](http://i.imgur.com/BUCpBG2.jpg)
+
 I bought my Apple ][e from a liquidation auction, with a monitor and a single disk drive for $80 (local pickup, so no shipping costs). 
 
 Unfortunately, when I finally managed to bring it home, I found that the `5` keystem was broken. Perhaps it was damaged during transit. Worse yet, the 5-key was also stuck, making it impossible to type in any commands.
@@ -30,4 +32,6 @@ Off to eBay it goes. It sold for $130-200, which is a nice profit for all the tr
 
 ## Apple ][c
 
-The Apple ][c is a smaller, lighter, prettier version of the Apple ][, using the "Snow White" design language. Although it has no expansion card slots, it integrates most of the extra RAM, mouse ports, and SuperSerialCard features into the motherboard itself. This might be more economical, since functional Apple ][ expansion cards can be a pain to find.
+The Apple ][c is a smaller, lighter, prettier version of the Apple ][, using the "Snow White" design language. Although it has no expansion card slots, it integrates all 64K RAM, mouse ports, and SuperSerialCard features into the motherboard itself; so you've got the basics down.
+
+Although the lack of expansion ability was scandalous at the time; Nowadays, ironically, an Apple ][c is more economical than the Apple ][e for the new collector, especially since Apple ][ expansion cards are a pain to find.
