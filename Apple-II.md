@@ -40,7 +40,7 @@ There are three methods to get a serial connection:
 
 * **Preprinted Apple \]\[ Pi Upgrade Card** - You can buy a nice little preprinted Apple ][ Pi card from Ultimate Apple ][ for $70 ($120 bundled with RPi and all cables).
 * **Build your own Apple \]\[ Pi Upgrade Card** - Since the Apple ][ Pi card schematics are open source, you can wire your own card using a $5 Apple ][ breadboard card, the serial chip, a soldering iron, and tons of wires.
-* **SuperSerialCard to RS232 converter** - This is the cheapest method; and how Apple ][ Pi was originally developed. While the concept is not as jaw-dropping as literally plugging the Raspberry Pi as an expansion card, performance-wise, it's exactly the same. 
+* **SuperSerialCard to RS232 converter** - This is the cheapest method; and how Apple ][ Pi was originally developed. You just plug the RPi into the Apple ][ with a serial cable. While the concept is not as jaw-dropping as literally plugging the Raspberry Pi as an expansion card, all the features and performance is exactly the same.
   * This is the only method compatible with the Apple ][c; obviously because the Apple ][c has no space for expansion cards.
 
 ## My Apple ][e
