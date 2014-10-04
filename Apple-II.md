@@ -55,11 +55,11 @@ Normally, I would have just replaced that one broken key. [Unfortunately, the ke
 
 I took the easy way out, shelling out about $30 for a new keyboard, which was not fun. But at least it came with the Apple ][e Enhanced case, which adds a keypad. Apparently [it works out of the box without having to reflash the keyboard chip.](http://www.applefritter.com/content/apple-iie-keyboard-motherboard-compatibility)
 
-In any case, this Apple ][e did not come with a SuperSerialCard; and I wasn't willing to hunt it down The Apple ][ Pi cards were sold out anyway, and I just wasn't willing to pay the $70 cost even if it was available. 
+In any case, this Apple ][e did not come with a SuperSerialCard (costs $30-50 on eBay), and I just wasn't willing to blow another $70 on the Apple ][ Pi card; which was sold out anyway. 
 
 Off to eBay it goes. It sold for $130-200, which is a nice profit for all the troubles I went through. Heck, it even paid for my Apple ][c.
 
-## Apple ][c
+## My Apple ][c
 
 The Apple ][c is a smaller, lighter, prettier version of the Apple ][, using the "Snow White" design language. Although it has no expansion card slots, it integrates all 64K RAM, mouse ports, and SuperSerialCard features into the motherboard itself; so you've got the basics down.
 
