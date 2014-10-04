@@ -16,23 +16,31 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
 
 The Apple ][gs is final line of evolution in the Apple ][ series. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
 
-While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. In order to see the full range of color that the ][gs can offer, an Apple ][ Color Monitor is required. Thankfully, the Apple ][gs is the first Apple computer to use the ADB keyboard, so you can use any ol' Macintosh keyboard and mouse; but the Apple ][gs keyboard and mouse has a unique "Snow White" design.
+While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. Try to find bundles, even if they are expensive. Peripherals are getting rarer.
 
-Try to find bundles, even if they are expensive. Peripherals are getting rarer.
+* In order to see the full range of color that the ][gs can offer, an analog RGB **Apple ][ Color Monitor** is required. There is no alternative, due to the ][gs's analog RGB plug.
+  * [Some monitors from Hitachi, Panasonic, and Commodore (especially for the Amiga) might work](http://support.apple.com/kb/TA36688?viewlocale=en_US), but don't count on it. The Apple ][gs just doesn't look right without the correct monitor, anyway.
+* Thankfully, the Apple ][gs is the first Apple computer to use **ADB mouse and keyboard**, so you can just grab one from any ol' Macintosh. However, the Apple ][gs mouse and keyboard has a unique "Snow White" design; so if you care about the aesthetics, try to find one bundled.
+* Accelerator cards are vital for optimum system performance. These cards are extremely rare and expensive, so you'll probably only find one bundled with an Apple ][gs unit.
+* RAM Cards are also extremely important, if not as rare and expensive. If you don't have enough RAM, you won't be able to witness the very best of the Apple ][gs library.
+
+With the rarity of accelerator cards in mind, you might as well just use the Apple ][ Pi to emulate a ][gs with maximum CPU power and maximum RAM. The Apple ][ Pi can be plugged into the ][gs, through card or serial port.
 
 ## Apple II Pi
 
 ![](http://schmenk.is-a-geek.com/wordpress/wp-content/uploads/2013/10/a2pi-4.jpg)
 
+The Raspberry Pi is a $25 Linux ARM PC, which has rekindled the command-line "home computer" market in a cheap new form. When Apple ][ enthusiasts chalked up the features they wanted in a proposed modern Apple ][ successor; the Raspberry Pi fit all the criteria, 10 years later.
+
 The most important mod you can do with the Apple ][ is to plug in a Raspberry Pi through the serial port. This allows the Raspberry Pi to access the keyboard, any Apple ][ peripherals, and even use the disk drive. 
 
-The Raspberry Pi can also send disk images to the system; or run an Apple ][GS emulator instead.
+The Raspberry Pi can also send disk images to the Apple ][. Better yet, it can even emulate a max speed, max RAM Apple ][GS
 
-There are two methods to get a serial connection:
+There are three methods to get a serial connection:
 
 * **Preprinted Apple \]\[ Pi Upgrade Card** - You can buy a nice little preprinted Apple ][ Pi card from Ultimate Apple ][ for $70 ($120 bundled with RPi and all cables).
 * **Build your own Apple \]\[ Pi Upgrade Card** - Since the Apple ][ Pi card schematics are open source, you can wire your own card using a $5 Apple ][ breadboard card, the serial chip, a soldering iron, and tons of wires.
-* **SuperSerialCard to RS232 converter** - This is the cheapest method; and how Apple ][ Pi was originally developed. While the concept is not as "sexy" as literally plugging the Raspberry Pi as an expansion card, the performance is exactly the same. 
+* **SuperSerialCard to RS232 converter** - This is the cheapest method; and how Apple ][ Pi was originally developed. While the concept is not as jaw-dropping as literally plugging the Raspberry Pi as an expansion card, performance-wise, it's exactly the same. 
   * This is the only method compatible with the Apple ][c; obviously because the Apple ][c has no space for expansion cards.
 
 ## My Apple ][e
