@@ -22,6 +22,8 @@ Try to find bundles, even if they are expensive. Peripherals are getting rarer.
 
 ## Apple II Pi
 
+![](http://schmenk.is-a-geek.com/wordpress/wp-content/uploads/2013/10/a2pi-4.jpg)
+
 The most important mod you can do with the Apple ][ is to plug in a Raspberry Pi through the serial port. This allows the Raspberry Pi to access the keyboard, any Apple ][ peripherals, and even use the disk drive. 
 
 The Raspberry Pi can also send disk images to the system; or run an Apple ][GS emulator instead.
