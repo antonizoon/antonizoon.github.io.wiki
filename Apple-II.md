@@ -1,5 +1,24 @@
 The Apple ][ was the first complete home computer to hit American store shelves. It soon became historically significant as one of the longest lasting computer series, introduced in 1978 and chugging all the way to the late 80s.
 
+## How to get your own Apple ][
+
+A good price for a functional Apple ][ unit by itself (with disk drive, of course!) is $50-70. If it is bundled with extras (expansion cards, monitors, peripherals), higher prices might be a good deal. Avoid overpaying unless there are tons of extras bundled in, or it is an extremely rare unit.
+
+> **Tip:** Sometimes these old home computers have yellowed over time, due to the deterioration of the flame retardant within. But don't bother paying top dollar for a pearly white case. Just [make some Retrobright](http://retr0bright.wikispaces.com/) and spread it over the case to clean that yucky color away.
+
+* **Apple ][c** - If you're a first time buyer, the Apple ][c is strongly recommended, since it integrates all the important expansion cards into the motherboard; nowadays, those cards are rare and expensive.
+  * **Apple ][c Plus** - This was the best Apple ][ ever produced (until the ][gs). It integrated a CPU accelerator card that allowed it to run at 10MHz, along with all the Apple ][c amenities. The only downside is that it uses a built-in 3.5-inch drive, while most Apple ][ software were stuck on 5-inch drives. This means that you will have to plug in a big 5-inch drive, or use disk images from the Apple ][ Pi. 
+* **Apple \]\[e** - If you want an Apple ][ that really does look "retro", look for an Apple ][e. It is hands down the most common system, yet retains that old-timey feel.
+  * Apple ][e machines shipped with two expansion cards; the 16K of additional RAM (giving you 64K), which allows you to use most of the Apple ][ programs; and the all important Floppy Disk driver.
+* **Apple \]\[e and \]\[+** These were the very first Apple ][ machines made; and they're for collectors only. They're not as common and are hard to come across at a good price. Also, these machines require a ton of expansion cards to make them usable with most Apple ][ programs. Some of the earliest machines don't even include a floppy disk card, as Steve Wosniak hadn't invented them yet!
+
+### Apple ][gs
+
+The Apple ][gs is final line of evolution in the Apple ][ series. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
+
+While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. In order to see the full range of color that the ][gs can offer, an Apple ][ Color Monitor is required. Thankfully, the Apple ][gs is the first Apple computer to use the ADB keyboard, so you can use any ol' Macintosh keyboard and mouse; but the Apple ][gs keyboard and mouse has a unique "Snow White" design.
+
+Try to find bundles, even if they are expensive. Peripherals are getting rarer.
 
 ## Apple II Pi
 
