@@ -1,5 +1,11 @@
 ## Blog Posts
 
+### Dev Blog
+
+* Libreboot/Coreboot
+  * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
+  * [[Bricked T430 Motherboard]]
+
 ### Strange New Devices
 
 * [[Oculus Rift DK2]]
@@ -17,9 +23,6 @@
 * [[IBM Model M]]
 
 ### Experimental Projects
-
-* [[My Journey with Libreboot]]
-* [[Bricked T430 Motherboard]]
 
 ### Tips and Tricks
 
