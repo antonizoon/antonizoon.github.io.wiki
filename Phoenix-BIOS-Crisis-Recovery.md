@@ -4,6 +4,12 @@ The BIOS chip probably has a secret permanent section containing the necessary k
 
 This might be a great way to recover the vendor BIOS on Coreboot systems, if the backup was accidentally deleted. This is useful for reviving bricked ATI boards, which depend on a unique VGABIOS for Coreboot to work. It's worth a shot. 
 
+### Case Study - Restoring factory BIOS on ATI T60
+
+While experimenting with SeaBIOS and Coreboot one of my ATI T60 boards, I accidentally deleted the factory BIOS. This is problematic, since the BIOS dump is unique to the machine, and I was planning to sell it immediately afterward.
+
+But apparently, every Phoenix BIOS has a secret ability; The BIOS Crisis Recovery. Just load up a USB stick with the fresh Lenovo BIOS from the internet, and the program will not only install the BIOS; it will modify it with the machine's unique configuration IDs, effectively regenerating the original factory BIOS.
+
 ### Sources
 
 * [MyDigitalLife - T420 Possible Recovery Method](http://forums.mydigitallife.info/threads/5866-LENOVO-(IBM)-Bioses-especially-Thinkpad?p=443784&viewfull=1#post443784)
