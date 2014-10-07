@@ -18,8 +18,8 @@ The Apple ][gs is final line of evolution in the Apple ][ series. However, it is
 
 While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. Try to find bundles, even if they are expensive. Peripherals are getting rarer.
 
-* In order to see the full range of color that the ][gs can offer, an analog RGB **Apple ][ Color Monitor** is required. There is no alternative, due to the ][gs's analog RGB plug.
-  * [Some monitors from Hitachi, Panasonic, and Commodore (especially for the Amiga) might work](http://support.apple.com/kb/TA36688?viewlocale=en_US), but don't count on it. The Apple ][gs just doesn't look right without the correct monitor, anyway.
+* In order to see the full range of color that the ][gs can offer, an **AppleColor RGB Monitor** is required. There is no alternative, due to the ][gs's analog RGB plug. The similar looking Macintosh RGB monitor will not work, since it is Digital RGB.
+  * [Some monitors from Hitachi, Panasonic, and Commodore (especially for the Amiga) might work](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability), and are listed [here](http://support.apple.com/kb/TA36688?viewlocale=en_US), but some have their issues. The Apple ][gs design just doesn't look right without the correct monitor, anyway.
 * Thankfully, the Apple ][gs is the first Apple computer to use **ADB mouse and keyboard**, so you can just grab one from any ol' Macintosh. However, the Apple ][gs mouse and keyboard has a unique "Snow White" design; so if you care about the aesthetics, try to find one bundled.
 * Accelerator cards are vital for optimum system performance. These cards are extremely rare and expensive, so you'll probably only find one bundled with an Apple ][gs unit.
 * RAM Cards are also extremely important, if not as rare and expensive. If you don't have enough RAM, you won't be able to witness the very best of the Apple ][gs library.
