@@ -26,7 +26,7 @@ Make sure both the battery and power adapter are plugged in, so the machine has 
 1. Download the latest ThinkPad BIOS for your machine, from the Lenovo website.
   * Make sure to "Install" the files to an easily accessible folder, like the Desktop.
 1. Use `e_bcpvpw.exe` to unpack the `.FL1` packed BIOS. Rename it to `BIOS.WPH`.
-  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) YMMV.
+  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) YMMV. Or maybe this program simply extracts exes, so you don't have to go through the installer?
 3. Use the **HP USB Disk Storage Format Tool** to prepare your USB stick for use. (not needed for floppies)
 2. Use **WinCrisis** tool to make a bootable USB stick. Use your own machine's `BIOS.WPH`.
   * On bootable floppies, if the BIOS file is too large for the floppy, use the option **Compress the BIN File**.
