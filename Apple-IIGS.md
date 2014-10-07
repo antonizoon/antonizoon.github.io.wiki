@@ -15,4 +15,4 @@ Since the Apple ][GS is still compatible with all Apple ][ peripherals, the Appl
 * The Apple ][GS has a built in serial port, so just connect RS-232 to the Raspberry Pi and you're set. 
 * If you're willing to pay more for a more authentic looking "accelerator card", you can buy an Apple ][ Pi card (though they're currently sold out), or make your own from [the schematic](http://schmenk.is-a-geek.com/wordpress/?p=88) and an Apple ][ expansion card breadboard.
 
-Check out the ][ Pi section at the [[Apple II|Apple II#apple ii pi]] page for more information.
+Check out the ][ Pi [[section at the Apple II|Apple II#apple ii pi]] page for more information.
