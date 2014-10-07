@@ -10,6 +10,18 @@ While experimenting with SeaBIOS and Coreboot one of my ATI T60 boards, I accide
 
 But apparently, every Phoenix BIOS has a secret ability; The BIOS Crisis Recovery. Just load up a USB stick with the fresh Lenovo BIOS from the internet, and the program will not only install the BIOS; it will modify it with the machine's unique configuration IDs, effectively regenerating the original factory BIOS.
 
+### The Setup
+
+* The BIOS flasher will not run without **a fully charged battery** and **power adapter** plugged in.
+* A decent **USB Drive or USB Floppy Disk** should be used. 
+  * USB Floppy Drives are the only things that are guaranteed to work. The BIOS just doesn't like certain USB drives. Sometimes it has issues with drives larger than 2GB, other times there's no issue. A few users have found more success with SDCards, but USB sticks are often a crapshoot.
+* A **32-bit version of Windows** is required to run WinCrisis. 
+  * If you want to preserve your existing 64-bit OS, try using a Windows 8 liveCD (Windows 7 and XP liveCDs are not recommended due to their poor driver support).
+
+## Method 1: WinCrisis
+
+The Phoenix BIOS Crisis Recovery can be used on all ThinkPads from T420 and before; and maybe even HP and Acer machines (though it has only been tested on T500, T43, and X200). However, some steps and keyboard combinations may differ, so YMMV.
+
 ### The Tools
 
 * **ThinkPad Factory BIOS Installer** - You can get it from the Lenovo website. Just find the right one for your laptop.
@@ -17,22 +29,41 @@ But apparently, every Phoenix BIOS has a secret ability; The BIOS Crisis Recover
 * **WinCrisis** - The powerful tool itself, made by Phoenix for BIOS recovery by their technicians. This tool is used to create a USB flash drive, or floppy disk.
   * [University of Marburg - ThinkPad T43 WinCrisis Recovery](http://www.staff.uni-marburg.de/~schmitzr/T43_recovery.zip) - It's not restricted to the T43, it was just used with it.
 
-### The Method
-
-These steps work for all ThinkPads from T420 and before (though it has only been tested on T500, T43, and X200).
-
-Make sure both the battery and power adapter are plugged in, so the machine has two sources of power.
+### The Procedure
 
 1. Download the latest ThinkPad BIOS for your machine, from the Lenovo website.
   * Make sure to "Install" the files to an easily accessible folder, like the Desktop.
 1. Use `e_bcpvpw.exe` to unpack the `.FL1` packed BIOS. Rename it to `BIOS.WPH`.
-  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) YMMV. Or maybe this program simply extracts exes, so you don't have to go through the installer?
-3. Use the **HP USB Disk Storage Format Tool** to prepare your USB stick for use. (not needed for floppies)
-2. Use **WinCrisis** tool to make a bootable USB stick. Use your own machine's `BIOS.WPH`.
+  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) But on older machines, WinFlash16 requires uncompressed BIOS files, so YMMV.
+2. Use **WinCrisis** tool to make a bootable USB stick or floppy disk. Use your own machine's `BIOS.WPH`.
+  * When creating the stick/floppy, select from **Folder Options** to view hidden files and delete the file `config.sys` if present; which may cause recognition issues.
   * On bootable floppies, if the BIOS file is too large for the floppy, use the option **Compress the BIN File**.
-3. Insert the stick/floppy and turn on the machine. (DO NOT PRESS ANY KEYS) It will start reflashing automatically, if everything is ok. 
-  * Apparently, no keys like `Fn/Win` + `F/B/R/K/Esc` are needed (on ThinkPads). 
-4. Leave the machine alone, and wait at least 15 minutes after it stops reading from the stick/floppy.
+3. Insert the stick/floppy and turn on the machine. It will start reflashing automatically, and the stick/floppy LED indicator will flash. 
+  * Generally, if the BIOS is bricked and beeping at boot, no key combos like `Fn/Win` + `F/B/R/K/Esc` are necessary. Though YMMV. The key combo might be necessary if the BIOS is still partially functional.
+4. Leave the machine alone, and wait at least 15 minutes after the stick/floppy LED stops flashing.
+5. Reboot the machine. Go straight into BIOS setup, and set the time. The BIOS has now been recovered.
+
+## Method 2: Petar's Manual Creation
+
+If you prefer to make the USB stick/floppy without the WinCrisis tool, try this method. Obviously, there might be more issues along the way.
+
+### The Tools
+
+* [Petar's](http://forums.mydigitallife.info/threads/870-Bios-Recovery-Procedures) Phoenix Recovery RAR
+
+### The Procedure
+
+1. Download the latest ThinkPad BIOS for your machine, from the Lenovo website.
+  * Make sure to "Install" the files to an easily accessible folder, like the Desktop.
+1. Use `e_bcpvpw.exe` to unpack the `.FL1` packed BIOS. Rename it to `BIOS.WPH`.
+  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) But on older machines, WinFlash16 requires uncompressed BIOS files, so YMMV.
+3. Use the **HP USB Disk Storage Format Tool** to format the USB stick/floppy to FAT16.
+4. Copy the file `BIOS.WPH` to the root of the USB Stick/floppy.
+  * When creating the stick/floppy, select from **Folder Options** to view hidden files and delete the file `config.sys` if present; which may cause recognition issues.
+3. Insert the stick/floppy and turn on the machine. It will start reflashing automatically, and the stick/floppy LED indicator will flash. 
+  * Generally, if the BIOS is bricked and beeping at boot, no key combos like `Fn/Win` + `F/B/R/K/Esc` are necessary. Though YMMV. The key combo might be necessary if the BIOS is still partially functional.
+4. Leave the machine alone, and wait at least 15 minutes after the stick/floppy LED stops flashing.
+5. Reboot the machine. Go straight into BIOS setup, and set the time. The BIOS has now been recovered.
 
 ### Sources
 
@@ -44,3 +75,4 @@ Make sure both the battery and power adapter are plugged in, so the machine has 
   * [ThinkPad Forums - ThinkPad T43 BIOS Recovery](http://forum.thinkpads.com/viewtopic.php?f=2&t=100075)
 * [NotebookReview - BIOS Recovery Methods](http://forum.notebookreview.com/sager-clevo/326954-case-you-kill-your-phoenix-bios-bios-recovery-methods.html)
   * [NotebookReview - How to recover from bad BIOS flash (Phoenix BIOS Only)](http://forum.notebookreview.com/alienware/404987-how-recover-bad-bios-flash-phoenix-bios-only-7.html)
+* [](http://forums.mydigitalonline.com/threads/870-Bios-Recovery-Procedures?p=26249&viewfull=1#post26249)
