@@ -2,6 +2,7 @@
 
 ### Dev Blog
 
+* [[Essential Maker Skills]]
 * Libreboot/Coreboot
   * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
   * [[Bricked T430 Motherboard]]
