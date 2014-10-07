@@ -20,6 +20,7 @@
 ### Vintage Electronics
 
 * [[Apple II]]
+* [[Apple IIGS]]
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
 
