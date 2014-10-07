@@ -12,7 +12,7 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
   * Apple ][e machines shipped with two expansion cards; the 16K of additional RAM (giving you 64K), which allows you to use most of the Apple ][ programs; and the all important Floppy Disk driver.
 * **Apple \]\[e and \]\[+** These were the very first Apple ][ machines made; and they're for collectors only. They're not as common and are hard to come across at a good price. Also, these machines require a ton of expansion cards to make them usable with most Apple ][ programs. Some of the earliest machines don't even include a floppy disk card, as Steve Wosniak hadn't invented them yet!
 
-The [[Apple \]\[gs|Apple IIGS]] is the final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to seriously use a Raspberry Pi with it. 
+The Apple ][GS is the final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to seriously use a Raspberry Pi with it. 
 
 However, it is much closer to the 16-bit Amiga or later Macintoshes, than the ancient Apple ][ itself, so the ][GS gets [[it's own section.|Apple IIGS]]
 
