@@ -1,0 +1,18 @@
+The Apple ][gs is final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to use a Raspberry Pi with it. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
+
+While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. Try to find bundles, even if they are expensive. Peripherals are getting rarer.
+
+* In order to see the full range of color that the ][gs can offer, an **AppleColor RGB Monitor** is required. There is no alternative, due to the ][gs's analog RGB plug. The similar looking Macintosh RGB monitor will not work, since it is Digital RGB.
+  * [Some monitors from Hitachi, Panasonic, and Commodore (especially for the Amiga) might work](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability), and are listed [here](http://support.apple.com/kb/TA36688?viewlocale=en_US), but some have their issues. The Apple ][gs design just doesn't look right without the correct monitor, anyway.
+* Thankfully, the Apple ][gs is the first Apple computer to use **ADB mouse and keyboard**, so you can just grab one from any ol' Macintosh. However, the Apple ][gs mouse and keyboard has a unique "Snow White" design; so if you care about the aesthetics, try to find one bundled.
+* Accelerator cards are vital for optimum system performance. These cards are extremely rare and expensive, so you'll probably only find one bundled with an Apple ][gs unit.
+* RAM Cards are also extremely important, if not as rare and expensive. If you don't have enough RAM, you won't be able to witness the very best of the Apple ][gs library.
+
+### Apple ][ Pi
+
+Since the Apple ][GS is still compatible with all Apple ][ peripherals, the Apple ][ Pi mod will work here as well. With the rarity of accelerator cards in mind, you might as well just use the Apple ][ Pi to emulate a ][gs with maximum CPU power and maximum RAM.
+
+* The Apple ][GS has a built in serial port, so just connect RS-232 to the Raspberry Pi and you're set. 
+* If you're willing to pay more for a more authentic looking "accelerator card", you can buy an Apple ][ Pi card (though they're currently sold out), or make your own from [the schematic](http://schmenk.is-a-geek.com/wordpress/?p=88) and an Apple ][ expansion card breadboard.
+
+Check out the ][ Pi section at the [[Apple II|Apple II#apple ii pi]] page for more information.
