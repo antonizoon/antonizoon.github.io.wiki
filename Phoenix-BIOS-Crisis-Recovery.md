@@ -10,6 +10,30 @@ While experimenting with SeaBIOS and Coreboot one of my ATI T60 boards, I accide
 
 But apparently, every Phoenix BIOS has a secret ability; The BIOS Crisis Recovery. Just load up a USB stick with the fresh Lenovo BIOS from the internet, and the program will not only install the BIOS; it will modify it with the machine's unique configuration IDs, effectively regenerating the original factory BIOS.
 
+### The Tools
+
+* **ThinkPad Factory BIOS Installer** - You can get it from the Lenovo website. Just find the right one for your laptop.
+* `e_bcpvpw.exe` - Use this to extract a `.FL1` BIOS archive to use with WinCrisis.
+* **WinCrisis** - The powerful tool itself, made by Phoenix for BIOS recovery by their technicians. This tool is used to create a USB flash drive, or floppy disk.
+  * [University of Marburg - ThinkPad T43 WinCrisis Recovery](http://www.staff.uni-marburg.de/~schmitzr/T43_recovery.zip) - It's not restricted to the T43, it was just used with it.
+
+### The Method
+
+These steps work for all ThinkPads from T420 and before (though it has only been tested on T500, T43, and X200).
+
+Make sure both the battery and power adapter are plugged in, so the machine has two sources of power.
+
+1. Download the latest ThinkPad BIOS for your machine, from the Lenovo website.
+  * Make sure to "Install" the files to an easily accessible folder, like the Desktop.
+1. Use `e_bcpvpw.exe` to unpack the `.FL1` packed BIOS. Rename it to `BIOS.WPH`.
+  * Unpacking might not be necessary, [as described here.](https://forums.lenovo.com/t5/SL-Series-ThinkPad-Laptops/BIOS-Recovery/td-p/912391) YMMV.
+3. Use the **HP USB Disk Storage Format Tool** to prepare your USB stick for use. (not needed for floppies)
+2. Use **WinCrisis** tool to make a bootable USB stick. Use your own machine's `BIOS.WPH`.
+  * On bootable floppies, if the BIOS file is too large for the floppy, use the option **Compress the BIN File**.
+3. Insert the stick/floppy and turn on the machine. (DO NOT PRESS ANY KEYS) It will start reflashing automatically, if everything is ok. 
+  * Apparently, no keys like `Fn/Win` + `F/B/R/K/Esc` are needed (on ThinkPads). 
+4. Leave the machine alone, and wait at least 15 minutes after it stops reading from the stick/floppy.
+
 ### Sources
 
 * [MyDigitalLife - T420 Possible Recovery Method](http://forums.mydigitallife.info/threads/5866-LENOVO-(IBM)-Bioses-especially-Thinkpad?p=443784&viewfull=1#post443784)
