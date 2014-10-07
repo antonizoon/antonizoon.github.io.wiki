@@ -14,7 +14,7 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
 
 ### Apple ][gs
 
-The Apple ][gs is final line of evolution in the Apple ][ series. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
+The Apple ][gs is final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to use a Raspberry Pi with it. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
 
 While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. Try to find bundles, even if they are expensive. Peripherals are getting rarer.
 
