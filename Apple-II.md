@@ -12,23 +12,9 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
   * Apple ][e machines shipped with two expansion cards; the 16K of additional RAM (giving you 64K), which allows you to use most of the Apple ][ programs; and the all important Floppy Disk driver.
 * **Apple \]\[e and \]\[+** These were the very first Apple ][ machines made; and they're for collectors only. They're not as common and are hard to come across at a good price. Also, these machines require a ton of expansion cards to make them usable with most Apple ][ programs. Some of the earliest machines don't even include a floppy disk card, as Steve Wosniak hadn't invented them yet!
 
-The [[Apple \]\[gs|Apple IIGS]] is final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to use a Raspberry Pi with it. 
+The [[Apple \]\[gs|Apple IIGS]] is the final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to seriously use a Raspberry Pi with it. 
 
 However, it is much closer to the 16-bit Amiga or later Macintoshes, than the ancient Apple ][ itself, so the ][GS gets [[it's own section.|Apple IIGS]]
-
-### Apple ][gs
-
-The Apple ][gs is final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to use a Raspberry Pi with it. However, it is much closer to the Amiga or later Macintoshes, than the ancient Apple ][ itself.
-
-While the Apple ][gs unit itself should cost only about $50; the peripherals can easily set you back a fortune. Try to find bundles, even if they are expensive. Peripherals are getting rarer.
-
-* In order to see the full range of color that the ][gs can offer, an **AppleColor RGB Monitor** is required. There is no alternative, due to the ][gs's analog RGB plug. The similar looking Macintosh RGB monitor will not work, since it is Digital RGB.
-  * [Some monitors from Hitachi, Panasonic, and Commodore (especially for the Amiga) might work](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability), and are listed [here](http://support.apple.com/kb/TA36688?viewlocale=en_US), but some have their issues. The Apple ][gs design just doesn't look right without the correct monitor, anyway.
-* Thankfully, the Apple ][gs is the first Apple computer to use **ADB mouse and keyboard**, so you can just grab one from any ol' Macintosh. However, the Apple ][gs mouse and keyboard has a unique "Snow White" design; so if you care about the aesthetics, try to find one bundled.
-* Accelerator cards are vital for optimum system performance. These cards are extremely rare and expensive, so you'll probably only find one bundled with an Apple ][gs unit.
-* RAM Cards are also extremely important, if not as rare and expensive. If you don't have enough RAM, you won't be able to witness the very best of the Apple ][gs library.
-
-With the rarity of accelerator cards in mind, you might as well just use the Apple ][ Pi to emulate a ][gs with maximum CPU power and maximum RAM. The Apple ][ Pi can be plugged into the ][gs, through card or serial port.
 
 ## Apple II Pi
 
