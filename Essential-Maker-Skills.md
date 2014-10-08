@@ -1,6 +1,18 @@
 ## Order of Operations
 
-1. Computers/The Internet - 
+These are the five categories of critical skills for makers, by ascending order of difficulty, cost, and accessibility.
+
+1. **Computers & The Internet** - The Computer is the most powerful and prevalent tool that is available to the modern world. Computers can emulate natural models, and use basic electronic logic to solve any complex task. Best of all, the only thing a maker needs to tap into the power of the computer is a keyboard; and their mind.
+  * Programming
+2. **Electronics** - 
+  * Soldering
+3. **Carpentry** - Since the dawn of civilization, the simplest and cheapest way to build any structure, big or small; was to use wood. Whether by carving, sawing, screwing, or even a computer-controlled CNC router; wood allows makers to build structures, casings, or furniture.
+  * Saws
+4. **3D Printing** - The new category of 3D Printing allows any layman to create intricate, cheap, and strong plastic parts.
+  * CAD Design
+  * 3D Printer
+5. **Metalworking** - The final category is metal
+  * Welding
 
 ## Software / The Internet
 
