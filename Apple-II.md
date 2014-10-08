@@ -6,8 +6,8 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
 
 > **Tip:** Sometimes these old home computers have yellowed over time, due to the deterioration of the flame retardant within. But don't bother paying top dollar for a pearly white case. Just [make some Retrobright](http://retr0bright.wikispaces.com/) and spread it over the case to clean that yucky color away.
 
-* **Apple ][c** - If you're a first time buyer, the Apple ][c is strongly recommended, since it integrates all the important expansion cards into the motherboard; nowadays, those cards are rare and expensive.
-  * **Apple \]\[c Plus** - This was the best Apple ][ ever produced (until the ][gs). It integrated a CPU accelerator card that allowed it to run at 10MHz, along with all the Apple ][c amenities. The only downside is that it uses a built-in 3.5-inch drive, while most Apple ][ software were stuck on 5-inch drives. This means that you will have to plug in a big 5-inch drive, or use disk images from the Apple ][ Pi. 
+* **Apple ][c** - If you're a first time buyer, the Apple ][c is strongly recommended, since it is quite common, and integrates all the important expansion cards into the motherboard; nowadays, those cards are rare and expensive. This model also packs in [the "mousetext" graphics](http://216.168.61.85/node/24236#comment-58916) from the ][e Enhanced, making it the most graphically capable.
+  * **Apple \]\[c Plus** - This was the best Apple ][ ever produced (until the ][gs); and thus, it is an expensive collectible. It integrated a CPU accelerator card that allowed it to run at 10MHz, along with all the Apple ][c amenities. The only downside is that it uses a built-in 3.5-inch drive, while most Apple ][ software were stuck on 5-inch drives. This means that you will have to plug in a big 5-inch drive, or use disk images from the Apple ][ Pi. 
 * **Apple \]\[e** - If you want an Apple ][ that really does look "retro", look for an Apple ][e. It is hands down the most common system, yet retains that old-timey feel.
   * Apple ][e machines shipped with two expansion cards; the 16K of additional RAM (giving you 64K), which allows you to use most of the Apple ][ programs; and the all important Floppy Disk driver.
 * **Apple \]\[e and \]\[+** These were the very first Apple ][ machines made; and they're for collectors only. They're not as common and are hard to come across at a good price. Also, these machines require a ton of expansion cards to make them usable with most Apple ][ programs. Some of the earliest machines don't even include a floppy disk card, as Steve Wosniak hadn't invented them yet!
@@ -96,8 +96,23 @@ The Apple ][c is a smaller, lighter, prettier version of the Apple ][, using the
 
 Although the lack of expansion ability was scandalous at the time; Nowadays, ironically, an Apple ][c is more economical than the Apple ][e for the new collector, especially since Apple ][ expansion cards are a pain to find.
 
+### Apple ][c Power Adapter
+
+The Apple ][c uses a custom, proprietary power adapter; unlike the Apple ][, which used a plain ol' PSU plug that desktop PCs still use to this day.
+
+Thankfully, these power adapters are still being custom made for only $20. It's a godsend when Apple's 20 year old adapters are starting to fall apart. You can find them on eBay from these suppliers:
+
+* [Apple 2 Online](http://www.ebay.com/itm/331319748436)
+* [buggie4vrl](http://www.ebay.com/itm/c221294478704)
+
+In case these sellers go defunct, you want to try using camcorder batteries, or you just want to make your own adapter; [here](ftp://ftp.apple.asimov.net/pub/apple_II/documentation/hardware/misc/Apple%20II%20pinout.txt) are [the schematics](http://support.apple.com/kb/TA30794?viewlocale=en_US) for the Apple IIc Power Adapter.
+
 ### AppleColor RGB Monitor
 
 This is a very nice Trinitron monitor that came with the Apple ][GS; it also works with and fits with the style of the Apple ][c. I'm still looking for one under $50.
 
 If I ever get it, I will also try and obtain an Apple ][GS unit, so that my Apple ][ Pi will be able to use all the amazing 16-bit colors instead of the Apple ]['s 8-bit.
+
+## Sources
+
+* [Raphnet - My Apple IIc](http://www.raphnet.net/divers/appleIIc/appleIIc_en.php)
