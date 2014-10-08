@@ -1,3 +1,5 @@
+Mankind's most exceptional ability is it's aptitude for creating and using tools to improve our lives. Yet relatively few people in our modern world actually understand the process of creating
+
 ## Order of Operations
 
 These are the five categories of critical skills for makers, by ascending order of difficulty, cost, and accessibility.
@@ -7,6 +9,7 @@ These are the five categories of critical skills for makers, by ascending order 
   * Intermediate Computer Interaction (CLI, Shell Scripting, )
   * CLI Programming (Python -> C -> Java -> C++)
   * GUI Programming (Qt, .NET/Mono, Android SDK, iPhone)
+  * Maintenence
 2. **Electronics** - Electronics drive the machines that make up our modern lives. Many electronic peripherals can be hooked up to a computer to add extra sensors and functionality. Nowadays, it is significantly easier to get into electronic prototyping thanks to the introduction of the Arduino, which emulates electronic logic in software.
   * Breadboards
   * Arduino
@@ -73,7 +76,7 @@ Here are some other useful tools that will significantly assist in your programm
   * **KDE Dolphin + Konsole** - One interesting capability of KDE apps is tight API integration. Just press F4 in any Dolphin File Manager session, and a Konsole will pop out on the bottom. In fact, you can navigate using the file manager, and the terminal will follow it around; no need to use `cd` or `pwd` any more. This is the most interesting fusion of GUI and CLI I have ever seen.
 * **Git/Github** - Share your open source code on the internet for free. Github also provides wiki, documentation, binary release storage, and website hosting capabilities. Also free.
 
-### Graphical Programs
+### Graphical Programming
 
 Once you've learned the basics of programming, it's time to make some lovely graphical user interfaces for typical users to enjoy. Here are some of our recommended libraries:
 
@@ -92,6 +95,21 @@ Once you've learned the basics of programming, it's time to make some lovely gra
   * **Qt Creator** - Simple, easy, beautiful IDE for Qt and C++.
     * **Qt Designer** Amazingly, PyQt/PySide is simple enough to make with just a text editor. But for more complex designs, you should probably use Qt Designer. Tutorials for [PyQt](http://pyqt.sourceforge.net/Docs/PyQt4/designer.html) and [PySide](http://qt-project.org/wiki/QtCreator_and_PySide)
   * **Eclipse** - A horrifyingly complex and performance intensive IDE. It supports every language, in theory. If you can ever figure out how to use this monstrosity, you might be able to unlock it's full potential.
+
+### Maintenance
+
+Basic computer maintenance should be as easy as repairing a bike; you just disassemble, replace parts, and put it back together. 
+
+While this was not hard with desktop computers (pop the lid open), the smaller, thinner size of laptops and smartphones have made computer maintenance a specialized skill, akin to watchmaking. In addition, modern laptops and smartphones have increasingly less standardized parts. Worse, the manufacturer often resorts to soldering CPU, GPU, RAM, and even storage to the motherboard to decrease thickness, cut costs, and introduce planned obsolescence to keep the consumer cycle flowing. 
+
+It's almost like the car industry with laptops and smartphones these days.
+
+* **Desktop Maintenance** - The basic unit of the PC is the Desktop tower. This is still used today for gaming rigs, since powerful CPUs and GPUs demand 
+* **Laptop Maintenance** - Laptops are thinner, more proprietary, and somewhat less serviceable than desktops. The result is that consumers almost always buy new laptops, and never upgrade old ones. Generally, switching the Hard Drive, RAM, MiniPCI slot, and keyboard is just a matter of removing a few screws. However, the CPU and GPU are often soldered onto the motherboard. The board and screens themselves are no easy task to replace, and are usually custom built for the model.
+  * Many ThinkPads have similar motherboards, and a few can be cobbled together into a FrankenPad with some difficulty. Older ThinkPads have the ability to use Libreboot/Coreboot, and a beautiful IPS Flexview display with high resolution still unheard of on computers (which have not budged from 1366x768). However, most ThinkPads usually did not come with such screens by default, so ThinkPad fans often replace their screens.
+* **Smartphone Maintenance** - The smallest, thinnest computer form factor of them all. Smartphones are infamous for their difficulty of maintenance, about as hard as fixing a watch.
+  * **Screen Replacement** - Almost every smartphone uses glass, and smartphones are usually carried in hand. This is a recipe for disaster; if the phone drops onto concrete, the screen will shatter. Thus, the most common and lucrative repair is screen replacement.
+    * Usually, the LCD doesn't break, and the glass digitizer still works fine despite cracks. Unfortunately, to 
 
 ## Electronics
 
