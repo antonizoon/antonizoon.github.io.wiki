@@ -3,10 +3,11 @@
 These are the five categories of critical skills for makers, by ascending order of difficulty, cost, and accessibility.
 
 1. **Computers & The Internet** - The Computer is the most powerful and prevalent tool that is available to the modern world. Computers can emulate natural models, and use basic electronic logic to solve any complex task. Best of all, the only thing a maker needs to tap into the power of the computer is a keyboard; and their mind.
-  * Basic Computer Interaction
-  * Intermediate Computer Interaction
-  * Programming
-2. **Electronics** - 
+  * Basic Computer Interaction (GUI, Google, Forums)
+  * Intermediate Computer Interaction (CLI, Shell Scripting, )
+  * CLI Programming (Python -> C -> Java -> C++)
+  * GUI Programming (Qt, .NET/Mono, Android SDK, iPhone)
+2. **Electronics** - Electronics drive the machines that make up our modern lives. Many electronic peripherals can be hooked up to a computer to add extra sensors and functionality. Nowadays, it is significantly easier to get into electronic prototyping thanks to the introduction of the Arduino, which emulates electronic logic in software.
   * Breadboards
   * Arduino
   * Soldering
@@ -16,7 +17,7 @@ These are the five categories of critical skills for makers, by ascending order 
   * Carving
 4. **3D Printing** - The new category of 3D Printing allows any layman to create cheap, intricate, and strong plastic parts; right from their desktop.
   * CAD Design
-  * 3D Printer
+  * 3D Printer (PLA, ABS, Liquid, Professional)
 5. **Metalworking** - A logical extension of carpentry; just replace wood with metal, screws with bolts, and glue with welding. Metalworking is useful for creating durable, strong, production casings and structures for projects; as well as durable tips and gears.
   * Bolts and Steel Plates
   * Welding
