@@ -18,6 +18,7 @@ These are the five categories of critical skills for makers, by ascending order 
 4. **3D Printing** - The new category of 3D Printing allows any layman to create cheap, intricate, and strong plastic parts; right from their desktop.
   * CAD Design
   * 3D Printer (PLA, ABS, Liquid, Professional)
+  * Threaded Rod Structures
 5. **Metalworking** - A logical extension of carpentry; just replace wood with metal, screws with bolts, and glue with welding. Metalworking is useful for creating durable, strong, production casings and structures for projects; as well as durable tips and gears.
   * Bolts and Steel Plates
   * Welding
