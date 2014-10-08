@@ -1,4 +1,3 @@
-
 ## Order of Operations
 
 1. Computers/The Internet - 
@@ -29,8 +28,26 @@ These skills are easy pickings with adequate practice
 
 ### Programming
 
-* **Programming **
+The 
+
+* **Programming Languages** - There are four critical programming languages that you should learn, in order; Python, C, Java, C++. We chose this order since it gives a natural "stepping stone"-like progression, each language fits a different field, and each of them are cross-platform.
+  * **Python** - A modern programming language that is great for beginners and advanced devs alike, since it looks the most like pseudocode; cutting down on the syntax, and laying bare the logic. This way, you learn the basics of programming, not the intricacies of a language. It also has a nice little IDLE for testing statements in real time. Most of all, it is cross platform.
+  * **C** - After you've got a good grip on Python, C is the next step. The C Programming Language is the most popular and most fundamental language for modern operating systems, since it is a good mix of low level memory manipulation and higher-level logic. The vast majority of programming languages are based on C's 80's style syntax.
+    * We recommend learning C before Java, since we consider Object-Oriented Programming a topic for advanced users. OOP easily gets confusing for the beginner, and is unnecessary in most cases.
+    * For the most part, you should use Python for most tasks and interfaces; C should be used when maximum performance is paramount, since it is a lower-level language. In fact, you can call C modules from Python itself, so you only code in C for the calculation functions.
+  * **Java** - After learning C, jump into the Object Oriented Java Programming Language. Java's syntax and OOP design is based on C++. However, like Python, Java is a high-level programming language that runs everything in a garbage-collected virtual machine, so no need to deal with pointers (for better or for worse). This cross-platform virtual machine has made Java the language of choice for Android smartphones.
+  * **C++** - Java was designed as a simplified version of C++, the ultimate object-oriented beast. Most games and graphical user interfaces use C++, since it combines low-level memory manipulation, native compiled code, and object-oriented programming. However, it's OOP capabilities can result in horrific spaghetti code, so get acquainted with Java before jumping into C++.
+    * **Objective-C** - Alternatively, if you plan to develop for Mac OS X or iPhone, it's worth looking into Objective-C. This C variant uses Smalltalk style communication between modules, which makes for more elegant code. Though that is a matter of preference.
 * **Git/Github** - Share your open source code on the internet for free. Github also provides wiki, documentation, binary release storage, and website hosting capabilities. Also free.
+
+### Graphical Programs
+
+Once you've learned the basics of programming, it's time to make some lovely graphical user interfaces for typical users to enjoy. Here are some of our recommended libraries:
+
+* **Cross-Platform** - It is very important to choose cross-platform libraries for development. Why repeat your work 
+  * **Qt** (Python, C++) - 
+* Mobile Apps
+  * Android+Java - Obviously, there's not much other than Java on this platform. Though it does have some nice Form builders.
 
 ## Electronics
 
