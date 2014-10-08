@@ -7,9 +7,13 @@ These are the five categories of critical skills for makers, by ascending order 
   * Intermediate Computer Interaction
   * Programming
 2. **Electronics** - 
+  * Breadboards
+  * Arduino
   * Soldering
 3. **Carpentry** - Since the dawn of civilization, the simplest and cheapest way to build any structure, big or small; was to use wood. Whether by carving, sawing, screwing, or even a computer-controlled CNC router; wood allows makers to build nice structures, casings, or furniture.
   * Screws and 2x4s
+  * Sawing
+  * Carving
 4. **3D Printing** - The new category of 3D Printing allows any layman to create cheap, intricate, and strong plastic parts; right from their desktop.
   * CAD Design
   * 3D Printer
