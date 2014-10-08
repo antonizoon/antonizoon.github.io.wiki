@@ -8,6 +8,15 @@ While the Apple ][gs unit itself should cost only about $50; the peripherals can
 * Accelerator cards are vital for optimum system performance. These cards are extremely rare and expensive, so you'll probably only find one bundled with an Apple ][gs unit.
 * RAM Cards are also extremely important, if not as rare and expensive. If you don't have enough RAM, you won't be able to witness the very best of the Apple ][gs library.
 
+## ADTPro and A2Server
+
+ADTPro makes it possible to communicate or send disk images to the Apple ][e or ][gs over a serial cable or a network connection. A2Server extends this by using a Raspberry Pi and it's serial port to initiate connection.
+
+Since floppy disks are getting rarer and are beginning to fall apart, this is probably the best way to run software on your good ol' Apple ][gs.
+
+* [ADTPro](http://adtpro.sourceforge.net/index.html)
+* [A2Server](http://appleii.ivanx.com/a2server/)
+
 ### Apple ][ Pi
 
 Since the Apple ][GS is still compatible with all Apple ][ peripherals, the Apple ][ Pi mod will work here as well. With the rarity of accelerator cards in mind, you might as well just use the Apple ][ Pi to emulate a ][gs with maximum CPU power and maximum RAM.
