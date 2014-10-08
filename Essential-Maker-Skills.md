@@ -1,4 +1,6 @@
-Mankind's most exceptional ability is it's aptitude for creating and using tools to improve our lives. Yet relatively few people in our modern world actually understand the process of creating
+Mankind's most exceptional ability is it's aptitude for creating and using tools to improve our lives. Yet relatively few people in our modern world actually understand the process of creating or improving upon these tools.
+
+Civilization advanced when the laymen learned how to read and write. Wouldn't our people be better off if everyone knew how to repair existing machines, and make new tools? Maker Literacy is important to our modern age, and it is a shame that most people lack such skills.
 
 ## Order of Operations
 
