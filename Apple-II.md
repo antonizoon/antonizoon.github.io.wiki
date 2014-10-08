@@ -6,7 +6,7 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
 
 > **Tip:** Sometimes these old home computers have yellowed over time, due to the deterioration of the flame retardant within. But don't bother paying top dollar for a pearly white case. Just [make some Retrobright](http://retr0bright.wikispaces.com/) and spread it over the case to clean that yucky color away.
 
-* **Apple ][c** - If you're a first time buyer, the Apple ][c is strongly recommended, since it is quite common, and integrates all the important expansion cards into the motherboard; nowadays, those cards are rare and expensive. This model also packs in [the "mousetext" graphics](http://216.168.61.85/node/24236#comment-58916) from the ][e Enhanced, making it the most graphically capable.
+* **Apple \]\[c** - If you're a first time buyer, the Apple ][c is strongly recommended, since it is quite common, and integrates all the important expansion cards into the motherboard; nowadays, those cards are rare and expensive. This model also packs in [the "mousetext" graphics](http://216.168.61.85/node/24236#comment-58916) from the ][e Enhanced, making it the most graphically capable.
   * **Apple \]\[c Plus** - This was the best Apple ][ ever produced (until the ][gs); and thus, it is an expensive collectible. It integrated a CPU accelerator card that allowed it to run at 10MHz, along with all the Apple ][c amenities. The only downside is that it uses a built-in 3.5-inch drive, while most Apple ][ software were stuck on 5-inch drives. This means that you will have to plug in a big 5-inch drive, or use disk images from the Apple ][ Pi. 
 * **Apple \]\[e** - If you want an Apple ][ that really does look "retro", look for an Apple ][e. It is hands down the most common system, yet retains that old-timey feel.
   * Apple ][e machines shipped with two expansion cards; the 16K of additional RAM (giving you 64K), which allows you to use most of the Apple ][ programs; and the all important Floppy Disk driver.
@@ -15,6 +15,15 @@ A good price for a functional Apple ][ unit by itself (with disk drive, of cours
 The Apple ][GS is the final line of evolution in the Apple ][ series. It came with a very nice multi-color Trinitron display (while most Apple ][ systems had green screens), so this is probably the better bet if you want to seriously use a Raspberry Pi with it. 
 
 However, it is much closer to the 16-bit Amiga or later Macintoshes, than the ancient Apple ][ itself, so the ][GS gets [[it's own section.|Apple IIGS]]
+
+## ADTPro and A2Server
+
+ADTPro makes it possible to communicate or send disk images to the Apple ][e or ][gs over a serial cable or a network connection. A2Server extends this by using a Raspberry Pi and it's serial port to initiate connection.
+
+Since floppy disks are getting rarer and are beginning to fall apart, this might be the only real way to run software on your good ol' Apple ][.
+
+* [ADTPro](http://adtpro.sourceforge.net/index.html)
+* [A2Server](http://appleii.ivanx.com/a2server/)
 
 ## Apple II Pi
 
@@ -28,10 +37,57 @@ The Raspberry Pi can also send disk images to the Apple ][. Better yet, it can e
 
 There are three methods to get a serial connection:
 
-* **Preprinted Apple \]\[ Pi Upgrade Card** - You can buy a nice little preprinted Apple ][ Pi card from Ultimate Apple ][ for $70 ($120 bundled with RPi and all cables).
-* **Build your own Apple \]\[ Pi Upgrade Card** - Since the Apple ][ Pi [card schematics are open source](http://schmenk.is-a-geek.com/wordpress/?p=88), you can wire your own card using a $5 Apple ][ breadboard card, the serial chip, a soldering iron, and tons of wires.
-* **SuperSerialCard to RS232 converter** - This is the cheapest method; and how Apple ][ Pi was originally developed. You just plug the RPi into the Apple ][ with a serial cable. While the concept is not as jaw-dropping as literally plugging the Raspberry Pi as an expansion card, all the features and performance is exactly the same.
-  * This is the only method compatible with the Apple ][c; obviously because the Apple ][c has no space for expansion cards.
+### Preprinted Apple \]\[ Pi Upgrade Card
+
+> **Note:** Unfortunately, the Apple ][ Pi card manufacturer is sold out of cards, and is in the process of redesigning the cards to work with the RPi Model B+.
+
+You can buy a nice little preprinted Apple ][ Pi card from Ultimate Apple ][ for $70 ($120 bundled with RPi and all cables).
+
+### Build your own Apple \]\[ Pi Upgrade Card
+
+Since the Apple ][ Pi [card schematics are open source](http://schmenk.is-a-geek.com/wordpress/?p=88), you can wire your own card using a $5 Apple ][ breadboard card, the serial chip, a soldering iron, and tons of wires.
+
+
+### SuperSerialCard to RS232 Serial 
+
+This is the cheapest method; and how Apple ][ Pi was originally developed. You just plug the RPi into the Apple ][ with a serial cable. While the concept is not as jaw-dropping as literally plugging the Raspberry Pi as an expansion card, all the features and performance is exactly the same.
+
+This is the only method compatible with the Apple ][c; obviously because the Apple ][c has no space for expansion cards.
+
+#### Serial Port Output
+
+[See the ADTPro documentation for more information](http://adtpro.sourceforge.net/connectionsserial.html); the cables required are exactly the same. Also, you'll probably need to use ADTPro to create the A2Pi floppy boot disk.
+
+* **Super Serial Card** (Apple ][, Apple ][+, Apple ][e) - These models require the Super Serial Card for serial output. This card uses the DB-25 jack, so you might need a coupler.
+  * RS-232 DB-9 Male to DB-25 Male cable (or) DB-9 cable + DB-9 to DB-25 coupler.
+* **Apple ][c** - This model has the SuperSerialCard built right into the motherboard. However, it uses a DE-9/DIN-5 jack for serial output, so you need to find a special cable.
+  * RS-232 DB-9 Male to DE-9/DIN-5 Female - [The first entry on Retrofloppy](http://retrofloppy.com/products.html)
+* **Apple ][gs and ][c+** - These models use MiniDIN8 jacks
+
+The best place to buy cables that are known to work on the Apple ][ is [Retrofloppy.](http://retrofloppy.com/products.html)
+
+#### RPi MAX3232 Serial Module
+
+All you need to connect the Raspberry Pi to the serial port is [a MAX3232 module](http://www.davidhunt.ie/add-a-9-pin-serial-port-to-your-raspberry-pi-in-10-minutes/); which can be found for just $3-5 on eBay. Make sure you get one with the serial port attached, and some GPIO wires bundled. 
+
+If you purchase it straight from the manufacturer in China, it will take several weeks to ship; so look for [a US seller.](http://www.ebay.com/itm/231288833077). 
+
+* $4 - [nyplatform](http://www.ebay.com/itm/231288833077)
+* $6 - [timbo-0012](http://www.ebay.com/itm/251274151412)
+* $6 - [chesr_2013](http://www.ebay.com/itm/131297394854)
+* [Search for more US sellers on eBay...](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=MAX3232&rt=nc&LH_PrefLoc=1)
+
+After that, you need to buy an RS-232 DB-9 Male to Male cable (find the shortest one possible). Or coupler, if you plan to stuff the whole thing into the Apple ][. You can easily find one of these cables in the junkyard on the cheap; if not, buy one from eBay or Amazon for $5.
+
+#### Connecting the RPi
+
+Once you've received the card, follow [this diagram](http://i.imgur.com/iNetODo.jpg) to plug the serial module into the RPi. Then plug the RS-232 DB-9 Male to Male cable into the Apple ]['s serial port.
+
+### Apple ][ Pi Software
+
+Follow [the manual provided here.](http://schmenk.is-a-geek.com/tarfiles/UserManual.pdf)
+
+The Apple ][ Pi software can be [downloaded from here.](https://github.com/dschmenk/apple2pi)
 
 ## My Apple ][e
 
@@ -112,6 +168,12 @@ In case these sellers go defunct, you want to try using camcorder batteries, or 
 This is a very nice Trinitron monitor that came with the Apple ][GS; it also works with and fits with the style of the Apple ][c. I'm still looking for one under $50.
 
 If I ever get it, I will also try and obtain an Apple ][GS unit, so that my Apple ][ Pi will be able to use all the amazing 16-bit colors instead of the Apple ]['s 8-bit.
+
+### Apple ][c Flat Panel Display
+
+It would also be awesome to use the Apple ][c with it's original flat-panel display. Games are not really easy here, but this calculator style LCD is for work on the go, not play.
+
+Unfortunately these screens are rare and go for $150.
 
 ## Sources
 
