@@ -60,8 +60,8 @@ This is the only method compatible with the Apple ][c; obviously because the App
 
 * **Super Serial Card** (Apple ][, Apple ][+, Apple ][e) - These models require the Super Serial Card for serial output. This card uses the DB-25 jack, so you might need a coupler.
   * RS-232 DB-9 Male to DB-25 Male cable (or) DB-9 cable + DB-9 to DB-25 coupler.
-* **Apple ][c** - This model has the SuperSerialCard built right into the motherboard. However, it uses a DE-9/DIN-5 jack for serial output, so you need to find a special cable.
-  * RS-232 DB-9 Male to DE-9/DIN-5 Female - [The first entry on Retrofloppy](http://retrofloppy.com/products.html)
+* **Apple ][c** - This model has the SuperSerialCard built right into the motherboard. However, it uses a DE-9/DIN-5 jack for serial output, so you need to find a special cable. This cable must also give off a null modem output, so it has to be specially made. 
+  * RS-232 DB-9 Male to DE-9/DIN-5 Female (with null modem output) - [The first entry on Retrofloppy](http://retrofloppy.com/products.html)
 * **Apple ][gs and ][c+** - These models use MiniDIN8 jacks
 
 The best place to buy cables that are known to work on the Apple ][ is [Retrofloppy.](http://retrofloppy.com/products.html)
