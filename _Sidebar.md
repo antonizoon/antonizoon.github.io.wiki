@@ -14,6 +14,7 @@
 ### Devices that Time Forgot
 
 * [[Nokia Lumia 1020]]
+* [[OpenPandora]]
 * [[HTC HD2]]
 * [[Nokia N900]]
 
