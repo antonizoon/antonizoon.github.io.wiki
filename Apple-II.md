@@ -20,7 +20,7 @@ However, it is much closer to the 16-bit Amiga or later Macintoshes, than the an
 
 ADTPro makes it possible to communicate or send disk images to the Apple ][e or ][gs over a serial cable or a network connection. A2Server extends this by using a Raspberry Pi and it's serial port to initiate connection.
 
-Since floppy disks are getting rarer and are beginning to fall apart, this might be the only real way to run software on your good ol' Apple ][.
+Since floppy disks are getting rarer and are beginning to fall apart, this is probably the best way to run software on your good ol' Apple ][ (though of course you could use the good ol' cassette input, but that was discontinued after the Apple ][e).
 
 * [ADTPro](http://adtpro.sourceforge.net/index.html)
 * [A2Server](http://appleii.ivanx.com/a2server/)
