@@ -16,15 +16,17 @@ These are the five categories of critical skills for makers, by ascending order 
   * Breadboards
   * Arduino
   * Soldering
-3. **Carpentry** - Since the dawn of civilization, the simplest and cheapest way to build any structure, big or small; was to use wood. Whether by carving, sawing, screwing, or even a computer-controlled CNC router; wood allows makers to build nice structures, casings, or furniture.
+3. **Robotics** - This category combines electronics and computers with moving machinery, to complete physical tasks with electronic logic.
+  * **LEGO Mindstorms** - If anyone can build a house with LEGO; couldn't everyone build a robot with LEGO? What if we applied the solid LEGO brick and Technic stick structure to machine prototyping? The result is LEGO Mindstorms. This robot building hobby kit is the best way to reduce the complex methods and expense of building robot machines to it's most basic form.
+4. **Carpentry** - Since the dawn of civilization, the simplest and cheapest way to build any structure, big or small; was to use wood. Whether by carving, sawing, screwing, or even a computer-controlled CNC router; wood allows makers to build nice structures, casings, or furniture.
   * Screws and 2x4s
   * Sawing
   * Carving
-4. **3D Printing** - The new category of 3D Printing allows any layman to create cheap, intricate, and strong plastic parts; right from their desktop.
+5. **3D Printing** - The new category of 3D Printing allows any layman to create cheap, intricate, and strong plastic parts; right from their desktop.
   * CAD Design
   * 3D Printer (PLA, ABS, Liquid, Professional)
   * Threaded Rod Structures
-5. **Metalworking** - A logical extension of carpentry; just replace wood with metal, screws with bolts, and glue with welding. Metalworking is useful for creating durable, strong, production casings and structures for projects; as well as durable tips and gears.
+6. **Metalworking** - A logical extension of carpentry; just replace wood with metal, screws with bolts, and glue with welding. Metalworking is useful for creating durable, strong, production casings and structures for projects; as well as durable tips and gears.
   * Bolts and Steel Plates
   * Welding
 
