@@ -14,7 +14,8 @@ But apparently, every Phoenix BIOS has a secret ability; The BIOS Crisis Recover
 
 * The BIOS flasher will not run without **a fully charged battery** and **power adapter** plugged in.
 * A decent **USB Drive or USB Floppy Disk** should be used. 
-  * USB Floppy Drives are the only things that are guaranteed to work. The BIOS just doesn't like certain USB drives. Sometimes it has issues with drives larger than 2GB, other times there's no issue. A few users have found more success with SDCards, but USB sticks are often a crapshoot.
+  * USB Floppy Drives are the only things that are guaranteed to work.
+  * The BIOS just doesn't like certain USB drives. The general rule of thumb is that if you can boot to Linux with the USB stick, it should work. But sometimes it has issues with drives larger than 2GB, other times there's no issue. A few users have found more success with SDCards, but USB sticks are often a crapshoot.
 * A **32-bit version of Windows** is required to run WinCrisis. 
   * If you want to preserve your existing 64-bit OS, try using a Windows 8 liveCD (Windows 7 and XP liveCDs are not recommended due to their poor driver support).
 
