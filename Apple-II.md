@@ -185,6 +185,8 @@ The first step is to fix the current keyswitches, as described in these [guides.
 
 Alternatively, it's a relatively simple matter to desolder the bad keyswitches, and replace them with [Alps SKBL/SKBM switches.](http://deskthority.net/wiki/Alps_SKBL/SKBM_series). It's not easy to find these switches a la carte, (though [Matias](http://deskthority.net/wiki/Matias_switch#Matias_Quiet_switch) [switches](http://www.hktdc.com/suppliers-products/Keyboard-Switch/en/1X07UB30/2148559/) should work) but they are so common that I might as well grab an old Alps keyboard and strip it for switches. Since even the keys that do work are a little dodgy and sticky, I might as well replace all of them; though one step at a time.
 
+For a bonus mod, make the switches clickier b[y bending some pins.](https://github.com/cfenollosa/aekii)
+
 ### AppleColor RGB Monitor
 
 This is a very nice Trinitron monitor that came with the Apple ][GS; it also works with and fits with the style of the Apple ][c. I'm still looking for one under $50.
