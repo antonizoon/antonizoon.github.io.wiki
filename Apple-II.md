@@ -163,6 +163,22 @@ Thankfully, these power adapters are still being custom made for only $20. It's 
 
 In case these sellers go defunct, you want to try using camcorder batteries, or you just want to make your own adapter; [here](ftp://ftp.apple.asimov.net/pub/apple_II/documentation/hardware/misc/Apple%20II%20pinout.txt) are [the schematics](http://support.apple.com/kb/TA30794?viewlocale=en_US) for the Apple IIc Power Adapter.
 
+### Initial Condition
+
+![corroded serial ports]()
+
+![corroded capacitor]()
+
+The Apple ][c I purchased cost only $20 plus $30 shipping. However, I paid the price for cheaping out: The Apple ][c was extremely dusty, and dirty, and the serial ports were rusted. The capacitor on the internal power card, and the floppy drive motor cover seems to be somewhat corroded; this seems to be a common issue and the ][c still powers up; but I have my doubts. The original owner must have left it in the garage.
+
+![clean motherboard photo]()
+
+After dusting off decades of fluff off the motherboard, (which you can see in the beautiful photo above) Unfortunately, the keyboard also had 6 nonfunctioning keyswitches. Thankfully, the ][c's broken keyswitches don't repeat; which crippled my ][e. I could have lived with it, except for one serious issue: the Return keyswitch doesn't work. This means I cannot even enter a single complete command.
+
+Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://deskthority.net/wiki/Alps_SKCL/SKCM_series), which are extremely common in keyboards of the 1980's. It's a relatively simple matter to desolder the bad keyswitches, and replace them with [cheap Alps SKBL/SKBM switches.](http://deskthority.net/wiki/Alps_SKBL/SKBM_series). It's not easy to find these switches a la carte, (though [Matias switches](http://www.hktdc.com/suppliers-products/Keyboard-Switch/en/1X07UB30/2148559/) should work) but they are so common that I might as well grab an old Alps keyboard and strip it for switches. Since even the keys that do work are a little dodgy and sticky, I might as well replace all of them; though one step at a time.
+
+I've seen an Apple ][c keyboard sold for just $20, so if I see a good deal I'll catch it.
+
 ### AppleColor RGB Monitor
 
 This is a very nice Trinitron monitor that came with the Apple ][GS; it also works with and fits with the style of the Apple ][c. I'm still looking for one under $50.
