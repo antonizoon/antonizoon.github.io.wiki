@@ -179,9 +179,9 @@ After dusting off decades of fluff off the motherboard, (which you can see in th
 
 Unfortunately, the keyboard also had 6 nonfunctioning keyswitches. Thankfully, the ][c's broken keyswitches don't repeat; which crippled my ][e. I could have lived with it, except for one serious issue: the Return keyswitch doesn't work. This means I cannot even enter a single complete command.
 
-Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://deskthority.net/wiki/Alps_SKCL/SKCM_series), which are extremely common in keyboards of the 1980's. 
+Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://deskthority.net/wiki/Alps_SKCL/SKCM_series), which are extremely common in keyboards of the 1980's. These are also well documented, and have known repair methods.
 
-The first step is to try and fix the current keyswitches, as described in these [guides.](https://68kmla.org/forums/index.php?/topic/13901-how-to-repair-an-alps-keyswitch-in-15-steps/) This blogger has done [a similar repair for his Apple \]\[c.](http://projectfed.blogspot.com/2012/12/repairing-omron-and-alps-buttons.html)
+The first step is to fix the current keyswitches, as described in these [guides.](https://68kmla.org/forums/index.php?/topic/13901-how-to-repair-an-alps-keyswitch-in-15-steps/) Since the keyswitches' metal prongs probably aren't hitting the contacts well, the problem is easily solved by bending the prongs. This blogger has done [a similar repair for his Apple \]\[c.](http://projectfed.blogspot.com/2012/12/repairing-omron-and-alps-buttons.html) Not sure if this repair requires desoldering the keyswitch...
 
 Alternatively, it's a relatively simple matter to desolder the bad keyswitches, and replace them with [cheap Alps SKBL/SKBM switches.](http://deskthority.net/wiki/Alps_SKBL/SKBM_series). It's not easy to find these switches a la carte, (though [Matias](http://deskthority.net/wiki/Matias_switch#Matias_Quiet_switch) [switches](http://www.hktdc.com/suppliers-products/Keyboard-Switch/en/1X07UB30/2148559/) should work) but they are so common that I might as well grab an old Alps keyboard and strip it for switches. Since even the keys that do work are a little dodgy and sticky, I might as well replace all of them; though one step at a time.
 
