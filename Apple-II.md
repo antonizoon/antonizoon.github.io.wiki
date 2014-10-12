@@ -183,7 +183,7 @@ Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://
 
 The first step is to fix the current keyswitches, as described in [these](http://imgur.com/a/elAFF) [guides.](https://68kmla.org/forums/index.php?/topic/13901-how-to-repair-an-alps-keyswitch-in-15-steps/) Since the keyswitches' metal prongs probably aren't hitting the contacts well, the problem is easily solved by bending the prongs. This blogger has done [a similar repair for his Apple \]\[c.](http://projectfed.blogspot.com/2012/12/repairing-omron-and-alps-buttons.html) This repair requires no desoldering, just use two flathead screwdrivers [to pick off the keystem.](http://imgur.com/a/elAFF)
 
-First, use a tweezer (or two credit cards) to pull apart the latches, just enough to pull the keystem out.
+First, pull out the Alps keycaps. You may need to use one of these [Macguyver switch pullers](http://imgur.com/a/DyaCf) (or just buy one from $5) Then, use a tweezer (or two credit cards) to pull apart the latches, just enough to pull the keystem out.
 
 The keystem will come apart into four pieces: the cover, the keystem, the spring, and the metal contacts. Left on the board is the soldered contact.
 
