@@ -187,7 +187,7 @@ First, use a tweezer (or two credit cards) to pull apart the latches, just enoug
 
 The keystem will come apart into four pieces: the cover, the keystem, the spring, and the metal contacts. Left on the board is the soldered contact.
 
-Usually, the metal contacts have been bent out of shape, such that they fail to touch the soldered contact. Just bent the contact tips back and it should be good.
+First, wash the cover and the keystem, if the key tends to be a little "sticky". And usually, the metal contacts have been bent out of shape, such that they fail to touch the soldered contact. Just bent the contact tips back and it should be good.
 
 Reassembly can be a challenge. Just put the spring and the metal contact on the board, and push the keystem/cover down on top of it, until it clicks. Make sure that the key feels right; otherwise, the spring might be caught on a contact, and you'll need to disassemble it again.
 
