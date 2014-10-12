@@ -175,11 +175,11 @@ The Apple ][c I purchased cost only $20 plus $30 shipping. However, I paid the p
 
 After dusting off decades of fluff off the motherboard, (which you can see in the beautiful photo above) I finally managed to plug it in, turn it on with the TV, and it worked. At least it runs the disk drive correctly. 
 
-### Repairing the Keyboard
+### Repairing the (Alps) Keyboard
 
 Unfortunately, the keyboard also had 6 nonfunctioning keyswitches. Thankfully, the ][c's broken keyswitches don't repeat; which crippled my ][e. I could have lived with it, except for one serious issue: the Return keyswitch doesn't work. This means I cannot even enter a single complete command.
 
-Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://deskthority.net/wiki/Alps_SKCL/SKCM_series), which are extremely common in keyboards of the 1980's. Generally, Alps switches don't age well (especially when put in poor conditions), but they are very common, are well documented, and have known repair methods.
+Thankfully, the Apple ][c uses the [Alps SKCL/SKCM "Salmon" keyswitches](http://deskthority.net/wiki/Alps_SKCL/SKCM_series), which are extremely common in keyboards of the 1980's. Generally, Alps switches don't age well (especially when put in poor conditions), but they are very common, are well documented, and [have known repair methods.](http://www.reddit.com/r/MechanicalKeyboards/wiki/modifications_alps#wiki_alps_switch_repair)
 
 The first step is to fix the current keyswitches, as described in [these](http://imgur.com/a/elAFF) [guides.](https://68kmla.org/forums/index.php?/topic/13901-how-to-repair-an-alps-keyswitch-in-15-steps/) Since the keyswitches' metal prongs probably aren't hitting the contacts well, the problem is easily solved by bending the prongs. This blogger has done [a similar repair for his Apple \]\[c.](http://projectfed.blogspot.com/2012/12/repairing-omron-and-alps-buttons.html) This repair requires no desoldering, just use two flathead screwdrivers [to pick off the keystem.](http://imgur.com/a/elAFF)
 
