@@ -60,3 +60,27 @@ A very nice little 13" IPS portable HDMI display, with it's own battery, USB key
 Though at this point, you might as well use a real laptop. But in the future, if laptops ever get consigned to the past (quite likely in the decade of smartphones and tablets); maybe people will need this setup to bring back the experience.
 
 For playing modern games in full color and high resolution.
+
+## Other Setups
+
+### Daisywheel Teletype Casing
+
+A casing; of sorts. Unlike the others, this system should be a daisywheel printer, connected to a Raspberry Pi for serial terminal/teletype/printer usage. It is particularly amazing to go back to an older time where the mechanical and electronic came together as one; in the teletypewriter, which used a roll of paper instead of a TV tube to display output from a mainframe. 
+
+Normally, I would prefer the IBM Wheelwriter itself for a teletype system. Unfortunately, very few of those machines came with the "PC Printer Option", which added a serial card. A random keyboard with an IBM/Xerox/Commodore/Apple ][ daisywheel printer (which works exactly like a typewriter, just no built in keyboard) is the next best thing. Might need to set it up with a driver that types in real time...
+
+### IBM Wheelwriter Teletype/Printer
+
+The IBM Wheelwriter is the last, and greatest typewriter of it's day. It has buckling springs that are designed to recall the mechanical feel of the IBM Selectric. It has word erasure, and word processing capabilities; more expensive models have page reprint, form filling and floppy storage capabilities. Others have handy LCD displays, and the 5000 series even has VGA monitor output!
+
+IBM Wheelwriters are generally incredibly cheap at liquidation stores (since they are in low demand), but surprisingly expensive on eBay ($100-300) and elsewhere ($500-1000) due to shipping and markup for a specific (rich federal/lawyer) audience. It's for hardcore collectors only; or lucky laymen.
+
+You can buy your own reconditioned models (for hundreds of dollars!) at [Heaster and Lawson](http://www.heasterlawson.com/ibmtypewriters2.html) or from [Batchelor Business Machines.](http://www.ibmtypewriters.com) Extra ribbons and correction tape are extremely common and dirt cheap, at $8 apiece.
+
+Unfortunately, Wheelwriters that came with a PC Printer Option installed were rare and expensive in their day, though they did sometimes come as default with the more expensive Wheelwriter 3000 or 5000 models. Apparently, most Wheelwriter models support the Printer Option expansion (check the Lexmark manuals for more info); The schematics for the Printer Option have not yet appeared online, and we don't know how it connects to the Wheelwriter as a result (it might need to be soldered in). Someone who is handy with an Arduino might be able to set up something.
+
+Generally, the good ol' PostScript Daisywheel printer drivers on Windows and Linux should work fine. Also, you will have to figure out how to interface a serial terminal to it on your own, since there is little documentation and few people have tried it.
+
+### IBM Selectric Teletype
+
+If you really want to get vintage and mechanical, it is possible to convert a 1960's IBM Selectric into a teletype/printer. It takes a little bit of wiring and juryrigging to set up (but not as much as you might imagine, thanks to the Selectric's mechanical binary arms). However, the result is simply amazing; plunging you into an earlier time of mainframes and telex terminals.
