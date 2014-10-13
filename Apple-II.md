@@ -99,17 +99,16 @@ I bought my Apple ][e from a liquidation auction, with a monitor and a single di
 
 Unfortunately, when I finally managed to bring it home, I found that the `5` keystem was broken. Perhaps it was damaged during transit. Worse yet, the 5-key was held down by the broken switch, making it impossible to type in any commands.
 
-Normally, I would have just replaced that one broken key. [Unfortunately, the keys are soldered in and are difficult to remove](http://www.applefritter.com/content/restoring-apple-iie-keyboard); and it is [a white keystem](http://www.classic-computers.org.nz/blog/2011-04-28-apple-iie-adventures2.htm), which I can't even find. 
-
-I was also unable to remove the keystem by itself, in an attempt to disable the `5` key, since I didn't have a soldering iron at hand.
+Normally, I would have just replaced that one broken key. [Unfortunately, the keys are soldered in and are difficult to remove](http://www.applefritter.com/content/restoring-apple-iie-keyboard); and it is [a weak, white, thin keystem](http://www.classic-computers.org.nz/blog/2011-04-28-apple-iie-adventures2.htm), which I can't even find on eBay and is physically pin-incompatible with the improved black keystem. 
 
 ### Replacing the keyboard
 
 I took the easy way out, shelling out about $30 for a new keyboard + case, which was not fun.
 
 * Apparently the Apple ][e Enhanced/Platinum keyboard (the one with the numpad) [[works out of the box without having to reflash the keyboard chip.](http://www.applefritter.com/content/apple-iie-keyboard-motherboard-compatibility)
-* However, I lost that auction, so I bought a conventional Apple ][ keyboard + case from the exact same model.
-* Maybe I could use Retrobright on the case I replaced, and sell it as "Like New White" to recoup the cost. I mean, everyone would pay a premium for a nice white case. And then I could sell the broken Apple ][ keyboard as a complete set, or keycaps only.
+* However, I lost that auction, so I bought a conventional Apple ][e keyboard + case from the exact same model. It was an easy replacement.
+
+Later on, I actually found a soldering iron, and was able to 3D Print a replacement keystem to repair the `5` key (the wonders of technology!). Thus, the empty, but spacious Apple ][e case and working keyboard gave me an idea for a conceptual [[Accurate Emulation Arcade]].
 
 ### SuperSerialCard with Apple ][ Pi
 
@@ -134,17 +133,6 @@ To bump up it's value, I advertised it with the following:
 * Comes with 1 Apple Monitor 2, 1 Apple floppy disk drive, component cable, power cable.
 
 In the end, it sold for $130-200, which is a nice profit for all the troubles I went through. Heck, it even paid for my Apple ][c.
-
-I also sold off the original case, which had also been cleaned to white with Retrobright:
-
-* Like new white case! No Yellowing.
-* Great for replacing your old, yellowed case.
-* Keyboard not included, just bring your own. 
-
-Finally, I sold the keyboard:
-
-* Broken `5` key, needs to be replaced.
-* All the other keys work perfectly.
 
 ## My Apple ][c
 
@@ -187,15 +175,13 @@ First, pull out the Alps keycaps. You may need to use one of these [Macguyver sw
 
 The keystem will come apart into four pieces: the cover, the keystem, the spring, and the metal contacts. Left on the board is the soldered contact.
 
-First, wash the cover and the keystem, if the key tends to be a little "sticky". Then, dust off the contacts And usually, the metal contacts have been bent out of shape, such that they fail to touch the soldered contact. Just bend the metal actuator [forward a bit](http://img814.imageshack.us/img814/9972/img1345l.jpg) (not too much, or the key will be hard to press) and it should be good.
+First, wash the cover and the keystem, if the key tends to be a little "sticky". Then, dust off the contacts And usually, the metal contacts have been bent out of shape, such that they fail to touch the soldered contact. Just bend the metal actuator [forward a bit](http://img814.imageshack.us/img814/9972/img1345l.jpg) (not too much, or the key will be hard to press) and it should be good. For a bonus mod, make the switches clickier [by bending some pins.](https://github.com/cfenollosa/aekii)
 
 Reassembly can be a challenge. Just put the spring and the metal contact on the board, and push the keystem/cover down on top of it, until it clicks. Make sure that the key feels right (not too easy to yield, not to hard to press); if not, you'll need to disassemble it again.
 
 ---
 
-Alternatively, it's a relatively simple matter to desolder the bad keyswitches, and replace them with [Alps SKBL/SKBM switches.](http://deskthority.net/wiki/Alps_SKBL/SKBM_series). It's not easy to find these switches a la carte, (though [Matias](http://deskthority.net/wiki/Matias_switch#Matias_Quiet_switch) [switches](http://www.hktdc.com/suppliers-products/Keyboard-Switch/en/1X07UB30/2148559/) should work) but they are so common that I might as well grab an old Alps keyboard and strip it for switches. Since even the keys that do work are a little dodgy and sticky, I might as well replace all of them; though one step at a time.
-
-For a bonus mod, make the switches clickier [by bending some pins.](https://github.com/cfenollosa/aekii)
+If you really need to (this is the absolute last resort), you could desolder the bad keyswitches, and replace them with [Alps SKBL/SKBM switches.](http://deskthority.net/wiki/Alps_SKBL/SKBM_series). It's not easy to find these switches a la carte, (though [Matias](http://deskthority.net/wiki/Matias_switch#Matias_Quiet_switch) [switches](http://www.hktdc.com/suppliers-products/Keyboard-Switch/en/1X07UB30/2148559/) should work) but they are so common that I might as well grab an old Alps keyboard and strip it for switches. Since even the keys that do work are a little dodgy and sticky, I might as well replace all of them; though one step at a time.
 
 ### AppleColor RGB Monitor
 
