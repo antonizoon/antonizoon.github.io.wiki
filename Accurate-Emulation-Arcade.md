@@ -1,0 +1,62 @@
+Amazingly, almost every home computer, arcade machine, and video game console under the PSOne can be emulated; even on a cheap little Raspberry Pi. However, while software and hardware can be easily emulated, the magical experience of using a buzzing CRT monitor, mechanical keyboards, a nice Atari joystick, and a case that looks the part for the 80's just can't be replicated. 
+
+However, collecting every single one of these machines is incredibly expensive, and you'll also have to suffering through all of their unsavory downsides (rare and slow floppy disks, weak CPUs); modern workarounds are absolutely not cheap (CFFA cards, Apple ][Pi, etc).
+
+Thus, I had a concept of an "Accurate Emulation Arcade", which would recapture the experience of using an 80's home computer, video game console, or even a tabletop arcade all in one; but emulate all the software and hardware with a Raspberry Pi, so there's no need to suffer through the incredible cost and maintenence issues of ancient hardware. You could run anything from Atari to Apple ][ to NES to Amiga to PSX; but retaining that CRT buzz and the joystick.
+
+Since I had a spare Apple ][e case with keyboard, I made it into a (bizarre, but spacious) case for my Raspberry Pi, which emulates good ol' 8-bit computer and arcade games in an authentic Monochrome Green screen Monitor ][ CRT and mechanical-keyswitch environment. It even supports Atari joysticks through a USB adapters (since Apple ][ joysticks were hard to wire and weren't as good anyway).
+
+## Inception
+
+The $35 Raspberry Pi is surprisingly powerful enough to emulate any system under the PSOne. I had already heard of similar projects, such as the PortaPi for Arcades; but there was no equivalent for home computers. There were projects to retrofit the Apple ][ or Amiga with the Raspberry Pi for floppy disk emulation, but it relied on expensive, collectible, functioning machines.
+
+It all started when I found an Apple ][e (with monitor and floppy drive) at a liquidation auction for $80. Unfortunately, when I brought it home, apparently I accidentally snapped one of the keystems during delivery. I had to pay another $30 for an entire keyboard, since the keystems had to be desoldered, and they did not sell my weak, white keystems on eBay (only improved black barrel ones which don't fit). The keyboard just happened to come with an entire case.
+
+### Repairing the keyboard
+
+Since I now had a leftover Apple ][e Case and Keyboard, the moment I found a spare soldering iron, I decided to try and fix the keyboard.
+
+The first step was to to desolder the broken `5` keystem and see what's wrong. After just barely managing to fumble through my first desolder job, I managed to free the keystem. After disassembly, I discovered that the keystem had snapped into three pieces. It was a surprisingly fragile, almost flat single piece of plastic. (The black keystem is significantly in improved, such that this kind of crap is less likely to happen)
+
+Thankfully, at my college we had a 3D printing club just for this purpose. I just scanned it and designed an exact copy of the keystem, printed it on the cheap (with ABS), and put it into the switch. After soldering the keystem back on the board, the `5`-key worked perfectly.
+
+Due to an accidental slip, I accidentally shaved some of the silicon off the board; but I patched the hole up with electrical tape, and the keyboard still worked for the most part.
+
+To get the keyboard working with the Raspberry Pi, I purchased the Retroconnector Apple ][e Arduino USB Keyboard interface. It worked right out of the box.
+
+## Casings
+
+Different kinds of casings (and displays) give completely different kinds of experiences. I decided to make three, to fit each specific era of computing and gaming. 
+
+### Apple ][e** (8-bit)
+
+The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emulate early home computers and video game consoles, generally from around the 70's; such as the Apple ][ (of course), the Commodore 64, the Atari 800, Atari 7800. It also functions as an awesome authentic green-screen terminal, for Linux. However, the monochrome monitor, while awesome, makes it suitable only for games and programs that don't use color.
+
+* **Apple ][e Keyboard** (no keypad) A moderately good mechanical keyboard. There's no click and it's silent, so it's more akin to Cherry MX Red than the buckling springs I prefer. However, gamers usually prefer the smooth Red switches anyway. I use the Retroconnector to USB adapter to plug this in.
+* **Apple Monitor ][** - A green screen Monochrome CRT monitor used for that classic 80's terminal look. It uses NTSC Component output and flashes quickly for it's time; compatible with the Raspberry Pi (though Model B+ units will need a camcorder to RCA jack adapter). It's great for the basic Pong, but also the 80's "haxx" feel of a terminal. The FISH Shell on Linux fits well with it. However, it obviously has no color, so look to the next generation for 
+* **Atari Joysticks** - These analog joysticks are cheap, but amazing. It's for games that only needed one button. Thanks to a USB adapter, you can plug in two joysticks.
+  * While we could use an Apple ][ joystick to fit with the style, they simply weren't as good, aren't as common, and require more expensive USB adapters.
+* **Accessories Storage** - The Apple ][e's extremely spacious, "luggable" case allows it to hold a ton of accessories along with the tiny Raspberry Pi board; making it a perfect all-in-one emulation station (though you should take out most of the stuff, since the monitor is sitting on top of the box!). The PSU slot even makes a great place to mount a surge protector, to power anything inside. The expansion card holes can be used for letting extra wires out. The Raspberry Pi's ports can be mounted in the Cassette tape/Video out slot.
+
+### IBM Personal Wheelwriter 2 - Gutted (16-bit)
+
+The IBM Personal Wheelwriter casing (with Sony Trinitron) is designed to emulate rich, vibrant color graphics for the amazing Amiga, Atari ST, and Apple ][GS 16-bit home computers, and any video game console that was primarily used before the advent of LCD flat panel displays (NES, SNES, N64, Genesis, Saturn, PSX).
+
+---
+
+I found this thing for $10 at a liquidation store. Unfortunately, the typewriter mechanism was clogged up, and I had no idea how to fix it, so I stripped it all out. Neither did I have the will or need to; the store just happened to have fully-functional Wheelwriter 1000 for $20. What this thing did have was an amazing buckling-spring keyboard, just like the legendary IBM Model M; so it was a no brainer. 
+
+It's a little larger than the Apple ][e, 
+
+* **IBM Buckling Spring Keyboard** - This typewriter came with a very nice buckling-spring keyboard that recalls the IBM Selectrics of old.  We need to figure out how to obtain the key scan codes, and use it as a USB keyboard with [this Arduino mod.](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
+* **Sony Trinitron** (NTSC Colors) - The same kind of beautiful Color CRT Trintron display used on the Apple ][gs (but it was far easier to find and had more ports). The Trinitron-type Monitors are some of the very best CRT tubes ever produced, so they are the go-to TV if you want vibrant colors. I obtained this specific model since it came with the elusive Analog RGB ports that the ][GS and Amiga required; just in case I ever wanted to collect them in the future. The Wheelwriter has a flip top door and should hold a nice CRT monitor on top (may need some plating and stabilizers though).
+* **PS3 Controller** - While we could try to get expensive NES/SNES USB controller adapters; why bother when you can use a PS3 Controller? Sure, it might seem anachronistic, but it's cheap and common, has the best buttons, has rumble features, and comes with two integrated analog joysticks.
+* **Accessories Storage** - "It's even got a door! What is this, a console, or a walk-in closet?" - AVGN. Like the Apple ][e, the massive space in the gutted Wheelwriter makes it great for holding accessories or wires in (for packing and lugging, obviously). However, the door may need to be strengthened, and set up with a latching mechanism to make it practical to lug around.
+
+### Motorola Lapdock (HDMI)
+
+A very nice little 13" IPS portable HDMI display, with it's own battery, USB keyboard, and touchpad for on-the-go usage. It turns your Raspberry Pi into a laptop! Due to the serious failure of Motorola's Webtop initiative, these nice builds can be found for just $50 or so on eBay. 
+
+Though at this point, you might as well use a real laptop. But in the future, if laptops ever get consigned to the past (quite likely in the decade of smartphones and tablets); maybe people will need this setup to bring back the experience.
+
+For playing modern games in full color and high resolution.
