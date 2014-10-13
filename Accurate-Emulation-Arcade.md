@@ -69,7 +69,7 @@ Before CRT monitors became cheap and useful enough for text, computer terminals 
 
 A casing; of sorts. Unlike the others, this system should be a daisywheel printer, connected to a Raspberry Pi for serial terminal/teletype/printer usage. It is particularly amazing to go back to an older time where the mechanical and electronic came together as one; in the teletypewriter, which used a roll of paper instead of a TV tube to display output from a mainframe. 
 
-Normally, I would prefer the IBM Wheelwriter itself for a teletype system. Unfortunately, very few of those machines came with the "PC Printer Option", which added a serial card. A random keyboard with an IBM/Xerox/Commodore/Apple ][ daisywheel printer (which works exactly like a typewriter, just no built in keyboard) is the next best thing. Might need to set it up with a driver that types in real time...
+Normally, I would prefer the IBM Wheelwriter itself for a teletype system. Unfortunately, very few of those machines came with the "PC Printer Option", which added a serial card. A keyboard + Raspberry Pi with an IBM/Xerox/Commodore/Apple ][ daisywheel printer (which works exactly like a typewriter, just no built in keyboard, and remove the top cover for viewing) is the next best thing. Might need to set it up with a driver that types in real time...
 
 ### IBM Wheelwriter Teletype/Printer
 
