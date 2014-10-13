@@ -1,8 +1,9 @@
 ## Blog Posts
 
-### Dev Blog
+### Personal Groundbreaking Projects
 
 * [[Essential Maker Skills]]
+* [[Accurate Emulation Arcade]]
 * Libreboot/Coreboot
   * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
   * [[Bricked T430 Motherboard]]
