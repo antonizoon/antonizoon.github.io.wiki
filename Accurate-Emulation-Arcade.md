@@ -61,7 +61,9 @@ Though at this point, you might as well use a real laptop. But in the future, if
 
 For playing modern games in full color and high resolution.
 
-## Other Setups
+## Teletype Setups
+
+Before CRT monitors became cheap and useful enough for text, computer terminals for mainframes usually used typewriters to print output and commands right onto text. It was magical; and slow and clunky.
 
 ### Daisywheel Teletype Casing
 
