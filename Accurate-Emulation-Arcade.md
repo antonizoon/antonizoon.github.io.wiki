@@ -2,7 +2,7 @@ Amazingly, almost every home computer, arcade machine, and video game console un
 
 However, collecting every single one of these machines is incredibly expensive, and you'll also have to suffering through all of their unsavory downsides (rare and slow floppy disks, weak CPUs); modern workarounds are absolutely not cheap (CFFA cards, Apple ][Pi, etc).
 
-Thus, I had a concept of an "Accurate Emulation Arcade", which would recapture the experience of using an 80's home computer, video game console, or even a tabletop arcade all in one; but emulate all the software and hardware with a Raspberry Pi, so there's no need to suffer through the incredible cost and maintenence issues of ancient hardware. You could run anything from Atari to Apple ][ to NES to Amiga to PSX; but retaining that CRT buzz and the joystick.
+Thus, I had a concept of an "Accurate Emulation Arcade", which would recapture the experience of using an 80's home computer, video game console, or even a tabletop arcade all in one; but emulate all the software and hardware with a Raspberry Pi, so there's no need to suffer through the incredible cost and maintenence issues of ancient hardware. You could run anything from Atari to Apple ][ to NES to Amiga to PSX; but retaining that CRT buzz and the joystick. Retro games simply feel right on a [Trinitron CRT.](https://www.youtube.com/watch?v=v3SZkjF1RDI)
 
 Since I had a spare Apple ][e case with keyboard, I made it into a (bizarre, but spacious) case for my Raspberry Pi, which emulates good ol' 8-bit computer and arcade games in an authentic Monochrome Green screen Monitor ][ CRT and mechanical-keyswitch environment. It even supports Atari joysticks through a USB adapters (since Apple ][ joysticks were hard to wire and weren't as good anyway).
 
