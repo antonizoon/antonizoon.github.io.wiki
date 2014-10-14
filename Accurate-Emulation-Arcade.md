@@ -28,6 +28,23 @@ To get the keyboard working with the Raspberry Pi, I purchased the Retroconnecto
 
 Different kinds of casings (and displays) give completely different kinds of experiences. I decided to make three, to fit each specific era of computing and gaming. 
 
+### Series
+
+There are three 
+
+* **70's Computing** (Monochrome CRT)
+  * **Apple ][** - I chose an Apple ][e casing since it was cheap, common, and extremely spacious. It also was bundled with a nice little green screen monitor that fit well with the style.
+  * **Commodore 64/VIC-20** - Another great alternative is a C64 or VIC-20 (both used the same style of casing). Just remember to bring in the Retrobright.
+* **Early 80's Computing** (Basic Color CRT)
+  * **Amiga 500** - Amigas look quite nice (after you apply retrobright on them, anyway). And if you're frustrated with fumbling around on an NTSC machine, might as well repurpose it for something else.
+  * **Atari ST** or **Atari XE**  - The Amiga's primary competitor, with that winning slanted design.
+* **Late 80's/90's Computing** (Trinitron Color CRT)
+  * **Apple ][c** - The Apple ][c might be a far more portable fit for the Raspberry Pi. Just put it in place of the floppy drive.
+  * **Apple ][GS** - Cheap, and looks great with that Snow White design.
+  * **IBM Personal Wheelwriter 2** - I used this broken typewriter as a casing thanks to it's Model M-style buckling spring keyboard, and (generally) flat cover.
+* **Laptop Era** (HDMI) - The day we currently live in. Maybe in the future, when smartphones and tablets have taken over, we might need a Laptop casing to get a feel for the past.
+  * Motorola Lapdock
+
 ### Apple ][e** (8-bit)
 
 The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emulate early home computers and video game consoles, generally from around the 70's; such as the Apple ][ (of course), the Commodore 64, the Atari 800, Atari 7800. It also functions as an awesome authentic green-screen terminal, for Linux. However, the monochrome monitor, while awesome, makes it suitable only for games and programs that don't use color.
@@ -49,7 +66,8 @@ I found this thing for $10 at a liquidation store. Unfortunately, the typewriter
 It's a little larger than the Apple ][e, 
 
 * **IBM Buckling Spring Keyboard** - This typewriter came with a very nice buckling-spring keyboard that recalls the IBM Selectrics of old.  We need to figure out how to obtain the key scan codes, and use it as a USB keyboard with [this Arduino mod.](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
-* **Sony Trinitron** (NTSC Colors) - The same kind of beautiful Color CRT Trintron display used on the Apple ][gs (but it was far easier to find and had more ports). The Trinitron-type Monitors are some of the very best CRT tubes ever produced, so they are the go-to TV if you want vibrant colors. I obtained this specific model since it came with the elusive Analog RGB ports that the ][GS and Amiga required; just in case I ever wanted to collect them in the future. The Wheelwriter has a flip top door and should hold a nice CRT monitor on top (may need some plating and stabilizers though).
+* **Sony Trinitron KV-1311CR** (NTSC Colors) - The same kind of beautiful Color CRT Trintron display used on the Apple ][gs (but it was far easier to find and had more ports). The Trinitron-type Monitors are some of the very best CRT tubes ever produced, so they are the go-to TV if you want vibrant colors. I obtained this specific model since it came with the elusive Analog RGB ports that the ][GS and Amiga required; just in case I ever wanted to use them in full color in the future. The Wheelwriter has a flip top door and should hold a nice CRT monitor on top (may need some plating and stabilizers though).
+  * [On Page 3.2 of this guide,](http://www.tinaja.com/glib/hackar1.pdf) there is a schematic showing exactly how to connect it's Analog RGB port to a ][GS. This monitor doesn't work well with the 80 character Apple ][, though; but that's why I kept the Apple ][ green screen monitor.
 * **PS3 Controller** - While we could try to get expensive NES/SNES USB controller adapters; why bother when you can use a PS3 Controller? Sure, it might seem anachronistic, but it's cheap and common, has the best buttons, has rumble features, and comes with two integrated analog joysticks.
 * **Accessories Storage** - "It's even got a door! What is this, a console, or a walk-in closet?" - AVGN. Like the Apple ][e, the massive space in the gutted Wheelwriter makes it great for holding accessories or wires in (for packing and lugging, obviously). However, the door may need to be strengthened, and set up with a latching mechanism to make it practical to lug around.
 
