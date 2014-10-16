@@ -23,6 +23,7 @@
 
 * [[Apple II]]
 * [[Apple IIGS]]
+* [[Amiga]]
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
 
