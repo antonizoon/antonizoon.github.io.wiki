@@ -17,6 +17,8 @@ Currently, the best Amigas that can still be used in the modern day are the foll
 * Amiga 1200 - Able to use an IDE Hard drive of CompactFlash card out of the box. Has enough RAM and processing power to play almost all Amiga games
 * Amiga 4000 - A larger, "tower" style Amiga.
 
+As one amiga fan says, the rest are little more than curiosities.
+
 ### List of Cards
 
 In case you can't find an Amiga 1200 (at a good price, anyway); not to worry. Some modders make new Accelerator cards that push the CPU up to maximum speed, add enough RAM to play most games, and add an SDCard and compactflash slot for data storage. Thus, you can use a dirt-cheap Amiga 500 at full performance.
