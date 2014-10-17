@@ -16,6 +16,16 @@ The Apple ][GS is the final line of evolution in the Apple ][ series. It came wi
 
 However, it is much closer to the 16-bit Amiga or later Macintoshes, than the ancient Apple ][ itself, so the ][GS gets [[it's own section.|Apple IIGS]]
 
+## Cassette Tape Audio Floppy
+
+Since the Apple ][ was invented before the advent of floppy disks, all Apple ][, ][+, and ][e models came with two 3.5mm audio jacks for recording and importing data from an audio file.
+
+Nowadays, floppy disks are rare and difficult to collect, so crafty Apple ][ fans have invented the [Apple II Game Server](), whereby you connect your computer or iPhone to the cassette jack, and play audio files to send games to the Apple ][. 
+
+You can even write floppy disk software, such as ProDOS, to blank 360K 5.25-inch floppies (which [you can find here](http://floppydisk.com/) for a dollar per disk) using the [Apple II Disk Server.](http://www.bbc.com/news/world-middle-east-29510994) Amazing.
+
+And don't forget that you can double the space of your 5.25-inch floppies by punching a hole on the left, and flipping it over. Though that's not without it's risks...
+
 ## ADTPro and A2Server
 
 ADTPro makes it possible to communicate or send disk images to the Apple ][e or ][gs over a serial cable or a network connection. A2Server extends this by using a Raspberry Pi and it's serial port to initiate connection.
