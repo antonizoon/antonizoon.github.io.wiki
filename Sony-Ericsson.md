@@ -1,5 +1,7 @@
 ## Recommended Models
 
+> **Note:** Most Sony Ericsson phones need a [$5 converter](http://smile.amazon.com/Earphone-Adapter-Sony-Ericsson-MICROPHONE/dp/B004DYSQ96) to use 3.5mm audio jack headphones. It plugs into the charging port.
+
 Unfortunately, space is limited to a $40 16GB M2 card on Sony Ericsson phones, since Sony tried to push it's proprietary M2 format through these phones. M2 cards are incompatible with microSD cards, and are too small to be converted.
 
 * **First Generation** - The very first Sony Ericsson phones on the market. Since they were forerunners, these have many shortcomings, and it might be better to look for a 2nd or 3rd gen phone instead (unless you're a collector). Adds Walkman and Mega Bass.
@@ -10,7 +12,7 @@ Unfortunately, space is limited to a $40 16GB M2 card on Sony Ericsson phones, s
   * **W595** ($50-80) - Improved version of the W580. Unfortunately, I've never tested it, but I bet it's great.
 * **Third Generation** - The very best phones that Sony Ericsson ever made. Can be found for $80-130.  Adds Clear Bass.
   * C902
-  * **C905/W995** - The C905 packs in an 8.1MP camera with Xenon flash. The W995 adds Walkman with gapless playback, and even a 3.5mm audio jack (in other phones, you need to use a $5 converter that blocks the charging port).
+  * **C905/W995** - The C905 packs in an 8.1MP camera with Xenon flash. The W995 adds Walkman with gapless playback, and even a 3.5mm audio jack, so no more converters.
 
 ## K750i/W800i
 
