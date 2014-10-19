@@ -110,3 +110,4 @@ The downside is that while the TV sets are common (especially in California), th
 But the display is what really makes a game great. The experience is worth every penny; it's the very best CRT display you can ever get, and it's worth playing games in their original environment.
 
 * [Sony Trinitron PVM](http://retrorgb.com/rgbmonitors.html)
+* [Best CRT and RGB systems for Retro Gaming](http://www.tested.com/tech/gaming/456719-best-crt-retro-games/)
