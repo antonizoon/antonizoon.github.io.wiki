@@ -18,6 +18,7 @@
 * [[OpenPandora]]
 * [[HTC HD2]]
 * [[Nokia N900]]
+* [[Sony Ericsson]] Series
 
 ### Vintage Electronics
 
