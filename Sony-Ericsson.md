@@ -2,15 +2,15 @@
 
 Unfortunately, space is limited to a $40 16GB M2 card on Sony Ericsson phones, since Sony tried to push it's proprietary M2 format through these phones. M2 cards are incompatible with microSD cards, and are too small to be converted.
 
-* First Generation - Adds Walkman and Mega Bass.
-  * K750i/W800i - These phones use Memory Stick Duo, which can be easily converted into microSD card. Unfortunately, even with the Walkman mod and new acoustics, the Second Generation outshines it in file management and sound quality. Not that these phones are bad; they are almost equal to a Wolfson DAC on a Samsung Exynos. 
-* Second Generation - These phones are in the middle range, and can be found for $30-50.
+* **First Generation** - The very first Sony Ericsson phones on the market. Since they were forerunners, these have many shortcomings, and it might be better to look for a 2nd or 3rd gen phone instead (unless you're a collector). Adds Walkman and Mega Bass.
+  * **K750i/W800i** - These phones use Memory Stick Duo, which can be easily converted into microSD card. Unfortunately, even with the Walkman mod and new acoustics, the Second Generation outshines it in file management and sound quality. Not that these phones are bad; they are almost equal to a Wolfson DAC on a Samsung Exynos. 
+* **Second Generation** - These phones are in the middle range, and can be found for $30-50.
   * K850i - The only phone that supports microSD card. Unfortunately, this one was a bit buggy, so mods are required just to keep it stable.
-  * W580 ($30) - This phone is probably the best value, since it comes with a Walkman player with perfect acoustics out of the box. All the other phones require some difficult modding to fix bugs in the acoustics...
-  * W595 () - Improved version of the W580. Unfortunately, I've never tested it, but I bet it's great.
-* Third Generation - The very best phones that Sony Ericsson ever made. Can be found for $80-130.  Adds Clear Bass.
+  * **W580** ($30) - This phone is probably the best value, since it comes with a Walkman player with perfect acoustics out of the box. All the other phones require some difficult modding to fix bugs in the acoustics...
+  * **W595** ($50-80) - Improved version of the W580. Unfortunately, I've never tested it, but I bet it's great.
+* **Third Generation** - The very best phones that Sony Ericsson ever made. Can be found for $80-130.  Adds Clear Bass.
   * C902
-  * C905/W995 - The W995 adds Walkman with gapless playback, and even a 3.5mm audio jack (in other phones, you need to use a $5 converter that blocks the charging port).
+  * **C905/W995** - The C905 packs in an 8.1MP camera with Xenon flash. The W995 adds Walkman with gapless playback, and even a 3.5mm audio jack (in other phones, you need to use a $5 converter that blocks the charging port).
 
 ## K750i/W800i
 
