@@ -10,17 +10,9 @@ Since I had a spare Apple ][e case with keyboard, I made it into a (bizarre, but
 
 The $35 Raspberry Pi is surprisingly powerful enough to emulate any system under the PSOne. I had already heard of similar projects, such as the PortaPi for Arcades; but there was no equivalent for home computers. There were projects to retrofit the Apple ][ or Amiga with the Raspberry Pi for floppy disk emulation, but it relied on expensive, collectible, functioning machines.
 
-It all started when I found an Apple ][e (with monitor and floppy drive) at a liquidation auction for $80. Unfortunately, when I brought it home, apparently I accidentally snapped one of the keystems during delivery. I had to pay another $30 for an entire keyboard, since the keystems had to be desoldered, and they did not sell my weak, white keystems on eBay (only improved black barrel ones which don't fit). The keyboard just happened to come with an entire case.
+It all started when I found an Apple ][e (with monitor and floppy drive) at a liquidation auction for $80. Unfortunately, when I brought it home, apparently I accidentally snapped one of the keystems during delivery. I had to pay another $30 for an entire keyboard, since the keystems had to be desoldered, and they did not sell my weak, white keystems on eBay (only improved black barrel ones which don't fit). 
 
-### Repairing the keyboard
-
-Since I now had a leftover Apple ][e Case and Keyboard, the moment I found a spare soldering iron, I decided to try and fix the keyboard.
-
-The first step was to to desolder the broken `5` keystem and see what's wrong. After just barely managing to fumble through my first desolder job, I managed to free the keystem. After disassembly, I discovered that the keystem had snapped into three pieces. It was a surprisingly fragile, almost flat single piece of plastic. (The black keystem is significantly in improved, such that this kind of crap is less likely to happen)
-
-Thankfully, at my college we had a 3D printing club just for this purpose. Although there was an existing keystem [design for Datanetics keyswitches](http://www.thingiverse.com/thing:480528), mine was an ALPS 5F. I designed my own simplified copy of the keystem, printed it on the cheap (with ABS), and put it into the switch. After soldering the keystem back on the board, the `5`-key worked perfectly.
-
-Due to an accidental slip, I accidentally shaved some of the silicon off the board; but I patched the hole up with electrical tape, and the keyboard still worked for the most part.
+The spare keyboard just happened to come with an entire Apple ][e case. Later on, I managed to desolder and repair the snapped keystem (by 3D printing a replacement), so now I had an extra, empty Apple ][e with a working keyboard.
 
 To get the keyboard working with the Raspberry Pi, I purchased the Retroconnector Apple ][e Arduino USB Keyboard interface. It worked right out of the box.
 
