@@ -75,6 +75,11 @@ The components:
   * **Small Copper Wires** - You'll need a few of these.
   * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
 
+---
+
+* Source: [Deskthority Forums - Model M Matrix Teensy](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
+* Source: [Deskthority Forums - Need a part for a connector on IBM Model M Controller Board](http://deskthority.net/workshop-f7/i-need-a-part-for-a-connector-on-an-ibm-model-m-controller-board-t8863.html)
+
 ## Motorola Lapdock (HDMI)
 
 A very nice little 13" IPS portable HDMI display, with it's own battery, USB keyboard, and touchpad for on-the-go usage. It turns your Raspberry Pi into a laptop! Due to the serious failure of Motorola's Webtop initiative, these nice builds can be found for just $50 or so on eBay. 
