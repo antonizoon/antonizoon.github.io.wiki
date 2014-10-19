@@ -103,7 +103,7 @@ Unlike lame old NTSC component broadcast signals, RGB sends the raw color info t
 
 Unfortunately, in the US, RGB output systems never gained a foothold in the consumer market. On the other hand, you can find high quality Sony Trinitron PVM and, better yet, BVM television sets on eBay quite easily. These incredibly expensive sets were commonly used by newscasters, hospitals, video production, and other professional venues.
 
-In fact, if you are using a Raspberry Pi; you can even buy a SCART to HDMI adapter from the UK for the best emulation quality on a CRT TV. 
+In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can even buy a SCART to HDMI adapter from the UK for the best emulation quality on a CRT TV. 
 
 The downside is that while the TV sets are common (especially in California), the costs of all the converters can strain your budget. Not to mention that  the TVs are heavy and fragile, so make sure you take out insurance and prepare to pay a lot for decent shipping.
 
