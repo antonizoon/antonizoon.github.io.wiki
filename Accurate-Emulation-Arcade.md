@@ -20,10 +20,6 @@ To get the keyboard working with the Raspberry Pi, I purchased the Retroconnecto
 
 Different kinds of casings (and displays) give completely different kinds of experiences. I decided to make three, to fit each specific era of computing and gaming. 
 
-### Series
-
-There are three 
-
 * **70's Computing** (Monochrome CRT)
   * **Apple ][** - I chose an Apple ][e casing since it was cheap, common, and extremely spacious. It also was bundled with a nice little green screen monitor that fit well with the style.
   * **Commodore 64/VIC-20** - Another great alternative is a C64 or VIC-20 (both used the same style of casing). Just remember to bring in the Retrobright.
@@ -37,7 +33,7 @@ There are three
 * **Laptop Era** (HDMI) - The day we currently live in. Maybe in the future, when smartphones and tablets have taken over, we might need a Laptop casing to get a feel for the past.
   * Motorola Lapdock
 
-### Apple ][e** (8-bit)
+## Apple ][e (8-bit)
 
 The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emulate early home computers and video game consoles, generally from around the 70's; such as the Apple ][ (of course), the Commodore 64, the Atari 800, Atari 7800. It also functions as an awesome authentic green-screen terminal, for Linux. However, the monochrome monitor, while awesome, makes it suitable only for games and programs that don't use color.
 
@@ -47,7 +43,7 @@ The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emul
   * While we could use an Apple ][ joystick to fit with the style, they simply weren't as good, aren't as common, and require more expensive USB adapters.
 * **Accessories Storage** - The Apple ][e's extremely spacious, "luggable" case allows it to hold a ton of accessories along with the tiny Raspberry Pi board; making it a perfect all-in-one emulation station (though you should take out most of the stuff, since the monitor is sitting on top of the box!). The PSU slot even makes a great place to mount a surge protector, to power anything inside. The expansion card holes can be used for letting extra wires out. The Raspberry Pi's ports can be mounted in the Cassette tape/Video out slot.
 
-### IBM Personal Wheelwriter 2 - Gutted (16-bit)
+## IBM Personal Wheelwriter 2 - Gutted (16-bit)
 
 The IBM Personal Wheelwriter casing (with Sony Trinitron) is designed to emulate rich, vibrant color graphics for the amazing Amiga, Atari ST, and Apple ][GS 16-bit home computers, and any video game console that was primarily used before the advent of LCD flat panel displays (NES, SNES, N64, Genesis, Saturn, PSX).
 
@@ -63,7 +59,23 @@ It's a little larger than the Apple ][e,
 * **PS3 Controller** - While we could try to get expensive NES/SNES USB controller adapters; why bother when you can use a PS3 Controller? Sure, it might seem anachronistic, but it's cheap and common, has the best buttons, has rumble features, and comes with two integrated analog joysticks.
 * **Accessories Storage** - "It's even got a door! What is this, a console, or a walk-in closet?" - AVGN. Like the Apple ][e, the massive space in the gutted Wheelwriter makes it great for holding accessories or wires in (for packing and lugging, obviously). However, the door may need to be strengthened, and set up with a latching mechanism to make it practical to lug around.
 
-### Motorola Lapdock (HDMI)
+### Building a USB Controller for Buckling-Spring IBM Keyboards
+
+Now that I gutted the case, I needed to build a USB controller, so I could use the keyboard on a Raspberry Pi.
+
+The components:
+
+* **Arduino Teensy** - A cheap, tiny, and simple Arduino board with GPIO headers. The Teensy is used because it can report to the computer as a USB HID device, so it works just like any USB keyboard.
+* $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or `6-520415-6` - The keyboard membrane connects to the controller using these common, cheap Trio-Mate sockets. You can find them on Mouser: [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) / [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d) or RS-Components.
+  * Unfortunately, even though the IBM Keyboards use 15-pin, [Mouser's lead time for them](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-5/?qs=sGAEpiMZZMvYKGyZxp8jxvrxjPj342tt) is 17 weeks! You might as well use a [16-pin socket](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) instead, and just leave the extra pin unconnected. Alternatively, if you have a Wheelwriter, you can slice off the first (unused) pin and connect it to a [14-pin socket.](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-4/?qs=sGAEpiMZZMvYKGyZxp8jxpnI3GWE%2ferf) 
+* $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the keyboard plugs into an 8-pin Trio-mate socket. Note that on a Wheelwriter 1000, there are extra pins which loop back: just carefully cut them off (or use another full 15-pin socket). These come in `5-120628-8` locking and `5-520314-8` non-locking variants.
+  * These are produced by [TE Connectivity](http://www.te.com/catalog/pn/en/5-120628-8) and can be found on [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/5-520314-8/?qs=sGAEpiMZZMs7i6cT6ogu497nLt%252bdXnOsrQcigHqKGQA%3d), RS-Components, or [Master Components.](http://www.masterelectronics.com/te-connectivity-amp-brand/5-120628-8.html?p=10396912)
+* **Electronics** - We need to build a no-solder prototype board to test out the system. Later on, you can solder them in or build an integrated circuit for a permanent setup.
+  * **Breadboard** - A simple plastic setup where all the vertical wires are connected.
+  * **Small Copper Wires** - You'll need a few of these.
+  * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
+
+## Motorola Lapdock (HDMI)
 
 A very nice little 13" IPS portable HDMI display, with it's own battery, USB keyboard, and touchpad for on-the-go usage. It turns your Raspberry Pi into a laptop! Due to the serious failure of Motorola's Webtop initiative, these nice builds can be found for just $50 or so on eBay. 
 
