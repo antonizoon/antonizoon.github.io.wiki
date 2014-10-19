@@ -108,3 +108,5 @@ In fact, if you are using a Raspberry Pi; you can even buy a SCART to HDMI adapt
 The downside is that while the TV sets are common (especially in California), the costs of all the converters can strain your budget. Not to mention that  the TVs are heavy and fragile, so make sure you take out insurance and prepare to pay a lot for decent shipping.
 
 But the display is what really makes a game great. The experience is worth every penny; it's the very best CRT display you can ever get, and it's worth playing games in their original environment.
+
+* [Sony Trinitron PVM](http://retrorgb.com/rgbmonitors.html)
