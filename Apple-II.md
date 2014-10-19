@@ -119,7 +119,18 @@ I took the easy way out, shelling out about $30 for a new keyboard + case, which
 * Apparently the Apple ][e Enhanced/Platinum keyboard (the one with the numpad) [[works out of the box without having to reflash the keyboard chip.](http://www.applefritter.com/content/apple-iie-keyboard-motherboard-compatibility)
 * However, I lost that auction, so I bought a conventional Apple ][e keyboard + case from the exact same model. It was an easy replacement.
 
-Later on, I actually found a soldering iron, and was able to 3D Print a replacement keystem to repair the `5` key (the wonders of technology!). Thus, the empty, but spacious Apple ][e case and working keyboard gave me an idea for a conceptual [[Accurate Emulation Arcade]].
+Later on, I actually found a soldering iron, and was able to 3D Print a replacement keystem to repair the `5` key (the wonders of technology!).
+
+### Repairing the keyboard
+
+Since I now had a leftover Apple ][e Case and Keyboard, the moment I found a spare soldering iron, I decided to try and fix the keyboard.
+
+The first step was to to desolder the broken `5` keystem and see what's wrong. After just barely managing to fumble through my first desolder job, I managed to free the keystem. After disassembly, I discovered that the keystem had snapped into three pieces. It was a surprisingly fragile, almost flat single piece of plastic. (The black keystem is significantly in improved, such that this kind of crap is less likely to happen)
+
+Thankfully, at my college we had a 3D printing club just for this purpose. Although there was an existing keystem [design for Datanetics keyswitches](http://www.thingiverse.com/thing:480528), mine was an ALPS 5F. I designed my own simplified copy of the keystem, printed it on the cheap (with ABS), and put it into the switch. After soldering the keystem back on the board, the `5`-key worked perfectly.
+
+Due to an accidental slip, I accidentally shaved some of the silicon off the board; but I patched the hole up with electrical tape, and the keyboard still worked for the most part.
+
 
 ### SuperSerialCard with Apple ][ Pi
 
