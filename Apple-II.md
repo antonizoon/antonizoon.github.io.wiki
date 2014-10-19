@@ -110,7 +110,7 @@ I bought my Apple ][e from a liquidation auction, with a monitor and a single di
 
 Unfortunately, when I finally managed to bring it home, I found that the `5` keystem was broken. Perhaps it was damaged during transit. Worse yet, the 5-key was held down by the broken switch, making it impossible to type in any commands.
 
-Normally, I would have just replaced that one broken key. [Unfortunately, the keys are soldered in and are difficult to remove](http://www.applefritter.com/content/restoring-apple-iie-keyboard); and it is [a weak, white, thin keystem](http://www.classic-computers.org.nz/blog/2011-04-28-apple-iie-adventures2.htm), which I can't even find on eBay and is physically pin-incompatible with the improved black keystem. 
+Normally, I would have just replaced that one broken key. [Unfortunately, the keys are soldered in and are difficult to remove](http://www.applefritter.com/content/restoring-apple-iie-keyboard); and it is [a weak, rare ALPs keystem](http://www.classic-computers.org.nz/blog/2011-04-28-apple-iie-adventures2.htm), which I can't even find on eBay and is physically pin-incompatible with the improved SMK black keystem. 
 
 ### Replacing the keyboard
 
