@@ -45,6 +45,8 @@ The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emul
 
 ## IBM Personal Wheelwriter 2 - Gutted (16-bit)
 
+![Wheelwriter 2 + Sony Trinitron KV-1311CR](http://i.imgur.com/UBdZyyL.jpg)
+
 The IBM Personal Wheelwriter casing (with Sony Trinitron) is designed to emulate rich, vibrant color graphics for the amazing Amiga, Atari ST, and Apple ][GS 16-bit home computers, and any video game console that was primarily used before the advent of LCD flat panel displays (NES, SNES, N64, Genesis, Saturn, PSX).
 
 ---
