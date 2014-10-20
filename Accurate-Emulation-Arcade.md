@@ -124,7 +124,7 @@ Unlike lame old NTSC component broadcast signals, RGB sends the raw color info t
 
 Unfortunately, in the US, RGB output systems never gained a foothold in the consumer market. On the other hand, you can find high quality Sony Trinitron PVM and, better yet, BVM television sets on eBay quite easily. These incredibly expensive sets were commonly used by newscasters, hospitals, video production, and other professional venues.
 
-In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can even buy a SCART to HDMI adapter from the UK for the best emulation quality on a CRT TV. 
+Since VGA is an analog output that is basically a condensed version of RGB, you can just plug in any random computer into a Trinitron PVM/BVM (perhaps even your gaming rig), by using a [BNC adapter.](http://www.cablestogo.com/category/vga/vga-adapters/vga-bnc-adapters-cables) In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can set up an active HDMI to VGA converter, and then a BNC converter.  <s>for the best emulation quality on a CRT TV.</s> Though the tiny bit of lag might not be so awesome... if only it supported direct VGA.
 
 The downside is that while the TV sets are common (especially in California), the costs of all the converters can strain your budget. Not to mention that  the TVs are heavy and fragile, so make sure you take out insurance and prepare to pay a lot for decent shipping.
 
