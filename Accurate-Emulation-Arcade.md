@@ -35,6 +35,8 @@ Different kinds of casings (and displays) give completely different kinds of exp
 
 ## Apple ][e (8-bit)
 
+![Apple IIe](http://i.imgur.com/BUCpBG2.jpg)
+
 The Apple ][ casing (with green monochrome Apple Monitor ][) is designed to emulate early home computers and video game consoles, generally from around the 70's; such as the Apple ][ (of course), the Commodore 64, the Atari 800, Atari 7800. It also functions as an awesome authentic green-screen terminal, for Linux. However, the monochrome monitor, while awesome, makes it suitable only for games and programs that don't use color.
 
 * **Apple ][e Keyboard** (no keypad) A moderately good mechanical keyboard. There's no click and it's silent, so it's more akin to Cherry MX Red than the buckling springs I prefer. However, gamers usually prefer the smooth Red switches anyway. I use the Retroconnector to USB adapter to plug this in.
