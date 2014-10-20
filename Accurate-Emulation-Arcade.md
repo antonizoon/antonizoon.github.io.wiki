@@ -133,6 +133,6 @@ But the display is what really makes a game great. The experience is worth every
 
 ### BNC Converters
 
-Don't let the BNC plugs scare you away, they are simply more secure, high quality jacks. You can even connect an RCA component cable to the "Scan" jack, by using an RCA to BNC adapter.
+Don't let the BNC plugs scare you away, they are simply more secure, high quality jacks, but can be converted to RCA and VGA jacks with no loss. You can even connect an NTSC component cable to the "Scan" jack, by using an RCA to BNC adapter.
 
 Since VGA is an analog output that is basically a condensed version of RGB, you can just plug in any random computer into a Trinitron PVM/BVM (perhaps even your gaming rig), by using a [BNC adapter.](http://www.cablestogo.com/category/vga/vga-adapters/vga-bnc-adapters-cables) In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can set up an active HDMI to VGA converter, and then a BNC converter.  <s>for the best emulation quality on a CRT TV.</s> Though the tiny bit of lag might not be so awesome... if only it supported direct VGA.
