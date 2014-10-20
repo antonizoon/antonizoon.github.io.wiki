@@ -122,9 +122,7 @@ If you really want to get vintage and mechanical, it is possible to convert a 19
 
 Unlike lame old NTSC component broadcast signals, RGB sends the raw color info to the TV. This results in the clearest picture quality possible. In Europe, nearly every TV came with a SCART input.
 
-Unfortunately, in the US, RGB output systems never gained a foothold in the consumer market. On the other hand, you can find high quality Sony Trinitron PVM and, better yet, BVM television sets on eBay quite easily. These incredibly expensive sets were commonly used by newscasters, hospitals, video production, and other professional venues.
-
-Since VGA is an analog output that is basically a condensed version of RGB, you can just plug in any random computer into a Trinitron PVM/BVM (perhaps even your gaming rig), by using a [BNC adapter.](http://www.cablestogo.com/category/vga/vga-adapters/vga-bnc-adapters-cables) In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can set up an active HDMI to VGA converter, and then a BNC converter.  <s>for the best emulation quality on a CRT TV.</s> Though the tiny bit of lag might not be so awesome... if only it supported direct VGA.
+Unfortunately, in the US, RGB output systems never gained a foothold in the consumer market. On the other hand, you can find high quality Sony Trinitron PVM and, better yet, BVM television sets on eBay quite easily. These (once) incredibly expensive sets were commonly used by newscasters, hospitals, video production, and other professional venues
 
 The downside is that while the TV sets are common (especially in California), the costs of all the converters can strain your budget. Not to mention that  the TVs are heavy and fragile, so make sure you take out insurance and prepare to pay a lot for decent shipping.
 
@@ -132,3 +130,9 @@ But the display is what really makes a game great. The experience is worth every
 
 * [Sony Trinitron PVM](http://retrorgb.com/rgbmonitors.html)
 * [Best CRT and RGB systems for Retro Gaming](http://www.tested.com/tech/gaming/456719-best-crt-retro-games/)
+
+### BNC Converters
+
+Don't let the BNC plugs scare you away, they are simply more secure, high quality jacks. You can even connect an RCA component cable to the "Scan" jack, by using an RCA to BNC adapter.
+
+Since VGA is an analog output that is basically a condensed version of RGB, you can just plug in any random computer into a Trinitron PVM/BVM (perhaps even your gaming rig), by using a [BNC adapter.](http://www.cablestogo.com/category/vga/vga-adapters/vga-bnc-adapters-cables) In fact, [if you are using a Raspberry Pi](http://hackaday.com/2012/12/17/using-arcade-monitors-with-the-raspberry-pi/); you can set up an active HDMI to VGA converter, and then a BNC converter.  <s>for the best emulation quality on a CRT TV.</s> Though the tiny bit of lag might not be so awesome... if only it supported direct VGA.
