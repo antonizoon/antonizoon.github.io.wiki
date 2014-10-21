@@ -4,8 +4,8 @@ The IBM Buckling Spring keyboards are widely regarded as the best keyboards ever
 
 However, the Model M's PS/2 keyboard socket is an aging format, long since superseded by the all-purpose USB port. You need an active PS/2 converter to USB, a passive one will not work. The Model Ms are getting rarer and more expensive with every passing year. And that's *if* your keyboard is lucky enough to have a PS/2 socket: 
 
-* The **AT/XT keyboards** require a special adapter to PS/2 jacks.
-* The **IBM Model F Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
+* The **AT Model F keyboards** require a special adapter to PS/2 jacks. They also have a secret full NKRO ability, that simply cannot be realized through the PS/2 jack.
+* The **Model M Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
 * The **IBM Wheelwriter Series** of typewriters don't even have keyboard output of any kind. They're typewriters.
 
 Most important of all, the old keyboard controller inside is beginning to show it's age, and the keymaps are not customizable.
@@ -40,6 +40,10 @@ The components should cost about $40:
   * **Breadboard Jumper Wires** - Easy to use; just plug them in and go.
   * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
 
+## Model M and Wheelwriter Keyboards
+
+
+
 ## Mass Production
 
 If I felt like mass-producing these Model M USB controller boards, I could choose to hand-wire and solder onto a bunch of Adafruit PCB Breadboards. One great coincidental feature of these breadboards is that they slide right into [the existing Model M standoffs.](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
@@ -47,6 +51,16 @@ If I felt like mass-producing these Model M USB controller boards, I could choos
 Alternatively, I could have silicon PCB boards with the wires custom printed. This way, I don't have to use any large wires, and it takes less work. Just solder in the Triomates, plug in a Teensy with header, and you're good to go.
 
 I bet they will be popular around geekhack for a definitive and easy USB conversion for IBM Model M devices.
+
+### IBM Model F
+
+The IBM Model F does not use a flat membrane Trio-mate connector, unlike the Model M and Wheelwriter boards. Unfortunately, it's keyboard ribbon is soldered directly to the board itself.
+
+XWhatit has a Grand Unified IBM Capsense USB Controller board just for this purpose. Just desolder the Model F membrane connector, solder it to this connector, and you're done. Though that's if you can even obtain one, or if you can build one (through the difficult processor of soldering tiny resistors).
+
+There has to be a Teensy-based Alternative... It replaces all the little electronics with just one $15 board.
+
+* [Deskthority - Xwhatit: Grand Unified IBM Capsense USB Controller Thread](http://deskthority.net/for-sale-f55/xwhatsit-s-grand-unified-ibm-capsense-usb-controller-thread-t7993.html)
 
 ### Schematic
 
