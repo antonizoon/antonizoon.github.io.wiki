@@ -14,6 +14,8 @@ Thus, this project aims to build, test, and mass produce a Teensy/Arduino USB Ke
 
 This way, you can buy a dirt cheap RJ-45 IBM Terminal keyboard for $10-25, and pop in this $40 USB controller board, giving you a buckling spring keyboard for half the price of a comparable Model M. 
 
+A custom USB Controller board for the Model M ranks as one of the [top 10 most wanted mods for the IBM Buckling Spring Keyboards.](http://nerdlypleasures.blogspot.com/2010/02/perfecting-ibm-model-m-keyboard.html)
+
 ## Inspirations
 
 [The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-shelf Trio-mate membrane socket. You can even set your own custom keys by modifying the firmware.
@@ -52,7 +54,13 @@ I bet they will be popular around geekhack for a definitive and easy USB convers
 
 ## Advanced NKRO Mod
 
-If you really want to get deep into the workings of the keyboard for a difficult, but rewarding mod; the No-key RollOver Mod (NKRO) is for you.
+The earliest IBM Buckling Spring keyboards, the Model F, had full NKRO; you could press every key on the keyboard and it would register. (nowadays, it requires this USB controller to unlock that ability) 
+
+Unfortunately, with the Model M keyboard, [IBM decided to cut costs and only allow two to three characters to be printed at a time,](http://deskthority.net/workshop-f7/soarers-mod-or-nkro-on-usb-t2735.html) regardless of how many keys you press. 
+
+While most typists won't notice the difference, the lack of NKRO can hamper the fastest typists. NKRO is also incredibly important for gamers, who use the WASD combination to move around.
+
+If you already have a Model M, and really want to get deep into the workings of the keyboard for a difficult, but rewarding mod; the No-key RollOver Mod (NKRO) is for you. But if you're just a random guy wanting a buckling spring keyboard with NKRO, just buy a Terminal Model F RJ-45 board, and drop in our USB Controller.
 
 * Source: [Geekhack - NKRO/Rollover Explanation](http://geekhack.org/index.php?topic=10063.0)
 
