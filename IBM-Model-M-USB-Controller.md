@@ -5,7 +5,7 @@ The IBM Buckling Spring keyboards are widely regarded as the best keyboards ever
 However, the Model M's PS/2 keyboard socket is an aging format, long since superseded by the all-purpose USB port. You need an active PS/2 converter to USB, a passive one will not work. The Model Ms are getting rarer and more expensive with every passing year. And that's *if* your keyboard is lucky enough to have a PS/2 socket: 
 
 * The **AT/XT keyboards** require a special adapter to PS/2 jacks.
-* The **IBM Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
+* The **IBM Model F Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
 * The **IBM Wheelwriter Series** of typewriters don't even have keyboard output of any kind. They're typewriters.
 
 Most important of all, the old keyboard controller inside is beginning to show it's age, and the keymaps are not customizable.
