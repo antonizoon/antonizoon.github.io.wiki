@@ -4,13 +4,13 @@ The IBM Buckling Spring keyboards are widely regarded as the best keyboards ever
 
 However, the Model M's PS/2 keyboard socket is an aging format, long since superseded by the all-purpose USB port. You need an active PS/2 converter to USB, a passive one will not work. The Model Ms are getting rarer and more expensive with every passing year. And that's *if* your keyboard is lucky enough to have a PS/2 socket: 
 
-* The AT/XT keyboards require a special adapter to PS/2 jacks.
-* The IBM Terminal keyboards (which can be found for dirt cheap at $25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
+* The **AT/XT keyboards** require a special adapter to PS/2 jacks.
+* The **IBM Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
 * The IBM Wheelwriter typewriters don't even have keyboard output of any kind. They're typewriters.
 
 Most important of all, the keyboard controller is beginning to show it's age, and the keymaps are not customizable.
 
-Thus, this project aims to build, test, and mass produce a Teensy/Arduino USB Keyboard controller, for use as a drop in replacement into any IBM Buckling Spring keyboard. This way, you can buy a dirt cheap RJ-45 IBM Terminal keyboard for $25, and pop in this $40 USB controller board, giving you a buckling spring keyboard for less than the price of a Model M.
+Thus, this project aims to build, test, and mass produce a Teensy/Arduino USB Keyboard controller, for use as a drop in replacement into any IBM Buckling Spring keyboard. This way, you can buy a dirt cheap RJ-45 IBM Terminal keyboard for $10-25, and pop in this $40 USB controller board, giving you a buckling spring keyboard for half the price of a comparable Model M. Not to mention that a modern controller board removes all the overhead of a PS/2 converter, and allows customizable key layouts.
 
 ## Inspirations
 
