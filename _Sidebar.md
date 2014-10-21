@@ -4,6 +4,7 @@
 
 * [[Essential Maker Skills]]
 * [[Accurate Emulation Arcade]]
+   * [[IBM Model M USB Controller]]
 * Libreboot/Coreboot
   * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
   * [[Bricked T430 Motherboard]]
