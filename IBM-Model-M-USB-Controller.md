@@ -1,12 +1,15 @@
-Now that I gutted the case, I needed to build a USB controller, so I could use the keyboard on a Raspberry Pi, or any other computer. 
+> A drop-in Teensy USB replacement controller for the aging IBM Model M, F/AT/XT/Terminal, and Wheelwriter Buckling Spring Keyboards. 
 
-[The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-s.
+[The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-shelf Trio-mate membrane socket. You can even set your own custom keys by modifying the firmware.
+
+I modified his controller to work with a gutted IBM Personal Wheelwriter 2, that I bought for $10 and gutted for an [[Accurate Emulation Arcade]].
 
 ## Parts
 
 The components should cost about $40:
 
 * $15 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple Arduino board with GPIO headers. The Teensy is used because it can report to the computer as a USB HID device, so it works just like any USB keyboard.
+  * $3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could use a Pro Micro](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html), which is significantly cheaper than a Teensy. However, you get what you pay for; there's fewer outputs and it requires some pin shorting and command line tools to program with. But it's good for cost cutting.
 * $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or `6-520415-6` - The keyboard membrane connects to the controller using these common, cheap Trio-Mate sockets. You can find them on Mouser: [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) / [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d) or RS-Components.
   * Unfortunately, even though the IBM Keyboards use 15-pin, [Mouser's lead time for them](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-5/?qs=sGAEpiMZZMvYKGyZxp8jxvrxjPj342tt) is 17 weeks! You might as well use a [16-pin socket](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) instead, and just leave the extra pin unconnected. Alternatively, if you have a Wheelwriter, you can slice off the first (unused) pin and connect it to a [14-pin socket.](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-4/?qs=sGAEpiMZZMvYKGyZxp8jxpnI3GWE%2ferf) 
 * $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the keyboard plugs into an 8-pin Trio-mate socket. These come in `5-120628-8` locking and `5-520314-8` non-locking variants. Note that on most Wheelwriters, there are 7 extra pins on the right which uselessly loop back: just carefully cut them off (or use another full 15-pin socket).
@@ -34,4 +37,8 @@ I bet they will be popular around geekhack for a definitive and easy USB convers
 ## Sources
 
 * [Deskthority Forums - Model M Matrix Teensy](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
+  * [Deskthority Forums - Matt3o: How to build your very own Keyboard Firmware](http://deskthority.net/workshop-f7/how-to-build-your-very-own-keyboard-firmware-t7177.html)
+  * [Deskthority Forums - Matt3o: Pro Micro for Keyboards (cheaper alternative to Teensy)](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html)
+* [Deskthority Forums - Matt3o: Workshop Threads](http://deskthority.net/workshop-f7/workshop-threads-of-interest-t7192.html)
+* [Deskthority Forums - Soarer's Controller](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html)
 * [Deskthority Forums - Need a part for a connector on IBM Model M Controller Board](http://deskthority.net/workshop-f7/i-need-a-part-for-a-connector-on-an-ibm-model-m-controller-board-t8863.html)
