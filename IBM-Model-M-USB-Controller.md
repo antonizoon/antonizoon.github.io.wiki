@@ -22,7 +22,18 @@ A custom USB Controller board for the Model M ranks as one of the [top 10 most w
 
 I modified his controller to work with a gutted IBM Personal Wheelwriter 2, that I bought for $10 and gutted for an [[Accurate Emulation Arcade]].
 
-## Parts
+## Model M and Wheelwriter Keyboards
+
+This controller is for IBM Buckling Spring keyboards that use a membrane Trio-mate connector. No soldering required, just unplug it from the old controller and plug it into our USB Controller.
+
+Supported Models:
+
+* **IBM Model M** (PS/2 Port) - The standard Model M keyboard that everyone knows and loves. It was bundled with the IBM Personal/System 2.
+* **IBM Model M** (RJ-45 Port) - A Terminal variant of the Model M which looks exactly the same, but has a RJ-45 jack that cannot be used with a computer, and has no Caps Lock/Num Lock LEDs. But just plug in this USB Controller and it's rescued from obsolescence. You can usually find one of these for $10-25, since nobody wants them.
+* **IBM Wheelwriter** - The best typewriter ever made in the 80's and 90's. It's keyboard uses the same kind of Trio-mate membrane connector, with 14 pins and 8pins (and two 15 pin sockets due to useless loopback leads). I grabbed a broken Wheelwriter, stripped out the broken parts, and used the massive space within as a base for an [[Accurate Emulation Arcade]]. I could even convert it into a gaming rig case, with lots of room; and put the monitor on top of it.
+  * PLEASE, FOR THE LOVE OF GOD, DO NOT RIP OPEN A WORKING WHEELWRITER. If you find a working one at a thrift shop, sell it on eBay for $100-250. Don't reduce the supply of these valuable typewriters. You can get a broken one for dirt cheap on eBay, and the keyboard will _always work_, regardless of whether the carriage is broken or the silicon is toast. 
+
+### Parts
 
 The components should cost about $40:
 
@@ -40,10 +51,6 @@ The components should cost about $40:
   * **Breadboard Jumper Wires** - Easy to use; just plug them in and go.
   * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
 
-## Model M and Wheelwriter Keyboards
-
-
-
 ## Mass Production
 
 If I felt like mass-producing these Model M USB controller boards, I could choose to hand-wire and solder onto a bunch of Adafruit PCB Breadboards. One great coincidental feature of these breadboards is that they slide right into [the existing Model M standoffs.](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
@@ -52,7 +59,7 @@ Alternatively, I could have silicon PCB boards with the wires custom printed. Th
 
 I bet they will be popular around geekhack for a definitive and easy USB conversion for IBM Model M devices.
 
-### IBM Model F
+## IBM Model F
 
 The IBM Model F does not use a flat membrane Trio-mate connector, unlike the Model M and Wheelwriter boards. Unfortunately, it's keyboard ribbon is soldered directly to the board itself.
 
