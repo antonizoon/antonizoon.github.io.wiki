@@ -1,5 +1,19 @@
 > A drop-in Teensy USB replacement controller for the aging IBM Model M, F/AT/XT/Terminal, and Wheelwriter Buckling Spring Keyboards. 
 
+The IBM Buckling Spring keyboards are widely regarded as the best keyboards ever built. They were designed to emulate the feel and sounds of an IBM Selectric typewriter, and were bundled with every IBM PC (AT, XT, PS/2) as well as IBM Terminals.
+
+However, the Model M's PS/2 keyboard socket is an aging format, long since superseded by the all-purpose USB port. You need an active PS/2 converter to USB, a passive one will not work. The Model Ms are getting rarer and more expensive with every passing year. And that's *if* your keyboard is lucky enough to have a PS/2 socket: 
+
+* The AT/XT keyboards require a special adapter to PS/2 jacks.
+* The IBM Terminal keyboards (which can be found for dirt cheap at $25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
+* The IBM Wheelwriter typewriters don't even have keyboard output of any kind. They're typewriters.
+
+Most important of all, the keyboard controller is beginning to show it's age, and the keymaps are not customizable.
+
+Thus, this project aims to build, test, and mass produce a Teensy/Arduino USB Keyboard controller, for use as a drop in replacement into any IBM Buckling Spring keyboard. This way, you can buy a dirt cheap RJ-45 IBM Terminal keyboard for $25, and pop in this $40 USB controller board, giving you a buckling spring keyboard for less than the price of a Model M.
+
+## Inspirations
+
 [The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-shelf Trio-mate membrane socket. You can even set your own custom keys by modifying the firmware.
 
 I modified his controller to work with a gutted IBM Personal Wheelwriter 2, that I bought for $10 and gutted for an [[Accurate Emulation Arcade]].
@@ -33,6 +47,12 @@ I bet they will be popular around geekhack for a definitive and easy USB convers
 ### Schematic
 
 * Should be very similar to the Retroconnector, just using a Teensy 2.0 instead, and Triomate sockets.
+
+## Advanced NKRO Mod
+
+If you really want to get deep into the workings of the keyboard for a difficult, but rewarding mod; the No-key RollOver Mod (NKRO) is for you.
+
+* Source: [Geekhack - NKRO/Rollover Explanation](http://geekhack.org/index.php?topic=10063.0)
 
 ## Sources
 
