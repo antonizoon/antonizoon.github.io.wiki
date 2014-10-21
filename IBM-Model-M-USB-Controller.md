@@ -42,7 +42,7 @@ The components should cost about $40:
 
 ## Mass Production
 
-If I felt like mass-producing these Model M USB controller boards, I could choose to hand-wire and solder onto a bunch of Adafruit PCB Breadboards. 
+If I felt like mass-producing these Model M USB controller boards, I could choose to hand-wire and solder onto a bunch of Adafruit PCB Breadboards. One great coincidental feature of these breadboards is that they slide right into [the existing Model M standoffs.](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
 
 Alternatively, I could have silicon PCB boards with the wires custom printed. This way, I don't have to use any large wires, and it takes less work. Just solder in the Triomates, plug in a Teensy with header, and you're good to go.
 
@@ -72,3 +72,4 @@ If you already have a Model M, and really want to get deep into the workings of 
 * [Deskthority Forums - Matt3o: Workshop Threads](http://deskthority.net/workshop-f7/workshop-threads-of-interest-t7192.html)
 * [Deskthority Forums - Soarer's Controller](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html)
 * [Deskthority Forums - Need a part for a connector on IBM Model M Controller Board](http://deskthority.net/workshop-f7/i-need-a-part-for-a-connector-on-an-ibm-model-m-controller-board-t8863.html)
+* [Adafruit - Convert IBM Model M Keyboard to Bluetooth](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
