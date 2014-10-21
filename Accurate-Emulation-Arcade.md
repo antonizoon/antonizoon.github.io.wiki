@@ -57,37 +57,11 @@ I found this thing for $10 at a liquidation store. Unfortunately, the typewriter
 
 It's a little larger than the Apple ][e, 
 
-* **IBM Buckling Spring Keyboard** - This typewriter came with a very nice buckling-spring keyboard that recalls the IBM Selectrics of old.  We need to figure out how to obtain the key scan codes, and use it as a USB keyboard with [this Arduino mod.](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
+* **IBM Buckling Spring Keyboard** - This typewriter came with a very nice buckling-spring keyboard that recalls the IBM Selectrics of old. I've developed a [[USB Controller|IBM Model M USB Controller]] for the Wheelwriter keyboard, adapted from [PhosphorGlow's IBM Model M Teensy USB Keyboard.](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
 * <s>**Sony Trinitron KV-1311CR**</s> Arrived Damaged. (NTSC Colors) - The Trinitron-type Monitors are some of the very best CRT tubes ever produced, so they are the go-to TV if you want vibrant colors. The Raspberry Pi [seems to work great on it.](http://raspberrypinovice.files.wordpress.com/2012/08/finish.png) It was showcased on [LGR's Amiga review.](http://youtu.be/XVZrL4k1los?t=6m7s)  The Wheelwriter has a flip top door and should hold a nice CRT monitor on top (may need some plating and stabilizers though). I obtained this specific model since it was a nice fit with the Wheelwriter's design. Unfortunately, the TV was poorly packed and was delivered by rabid gorillas, so it arrived with it's tube smashed in... I'm still waiting on eBay for the same kind of model to show up, sadly.
   * It also came with the elusive [IDC-34 Analog RGB ports](https://docs.sony.com/release/KV1311CR.PDF) that the ][GS and Amiga required; just in case I ever wanted [to use them in full color in the future.](http://imgur.com/a/QY9NY) Though the cables are hard to find, and probably have to be custom made ([Redmond Cable](http://redcab.com) is a good place to [get one](http://mirrors.apple2.org.za/apple.cabi.net/FAQs.and.INFO/VIDEO.MISC.INFO/IIgs.Compat.monitors.txt))... [On Page 3.2 of this guide,](http://www.tinaja.com/glib/hackar1.pdf) there is a [schematic](http://www.textfiles.com/magazines/ZNET/0049.txt) showing exactly how to connect it's Analog RGB port to a ][GS. This monitor doesn't work well with the 80 character Apple ][, though; but that's why I kept the Apple ][ green screen monitor.
 * **PS3 Controller** - While we could try to get expensive NES/SNES USB controller adapters; why bother when you can use a PS3 Controller? Sure, it might seem anachronistic, but it's cheap and common, has the best buttons, has rumble features, and comes with two integrated analog joysticks.
 * **Accessories Storage** - "It's even got a door! What is this, a console, or a walk-in closet?" - AVGN. Like the Apple ][e, the massive space in the gutted Wheelwriter makes it great for holding accessories or wires in (for packing and lugging, obviously). However, the door may need to be strengthened, and set up with a latching mechanism to make it practical to lug around.
-
-### Building a USB Controller for Buckling-Spring IBM Keyboards
-
-Now that I gutted the case, I needed to build a USB controller, so I could use the keyboard on a Raspberry Pi, or any other computer. 
-
-[The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-s.
-
-For quick and dirty prototyping, I first designed and debugged the setup on a solderless breadboard. Later on, I can use Adafruit's solder board, or I can get a PCB printed for $9 apiece. The components should cost about $40:
-
-* $15 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple Arduino board with GPIO headers. The Teensy is used because it can report to the computer as a USB HID device, so it works just like any USB keyboard.
-* $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or `6-520415-6` - The keyboard membrane connects to the controller using these common, cheap Trio-Mate sockets. You can find them on Mouser: [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) / [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d) or RS-Components.
-  * Unfortunately, even though the IBM Keyboards use 15-pin, [Mouser's lead time for them](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-5/?qs=sGAEpiMZZMvYKGyZxp8jxvrxjPj342tt) is 17 weeks! You might as well use a [16-pin socket](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) instead, and just leave the extra pin unconnected. Alternatively, if you have a Wheelwriter, you can slice off the first (unused) pin and connect it to a [14-pin socket.](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-4/?qs=sGAEpiMZZMvYKGyZxp8jxpnI3GWE%2ferf) 
-* $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the keyboard plugs into an 8-pin Trio-mate socket. These come in `5-120628-8` locking and `5-520314-8` non-locking variants. Note that on most Wheelwriters, there are 7 extra pins on the right which uselessly loop back: just carefully cut them off (or use another full 15-pin socket).
-  * These are produced by [TE Connectivity](http://www.te.com/catalog/pn/en/5-120628-8) and can be found on [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/5-520314-8/?qs=sGAEpiMZZMs7i6cT6ogu497nLt%252bdXnOsrQcigHqKGQA%3d), RS-Components, or [Master Components.](http://www.masterelectronics.com/te-connectivity-amp-brand/5-120628-8.html?p=10396912)
-  * Note that IBM XT or Terminal keyboards use .
-* **Electronics** - We need to build a no-solder prototype board to test out the system. Later on, you can solder them in or build an integrated circuit for a permanent setup.
-  * $5 - **Breadboard** - A simple plastic setup where all the vertical wires are connected.
-    * $5 - **Adafruit PCB Breadboard** (Alternative) - A more permanent, thinner, professional looking PCB-style breadboard, where you solder in the wires. All the thin permanence of a PCB, with the freedom of a solderless breadboard.
-    * $9 apiece - **Custom-printed PCB** (Alternative) - This is beyond my ability, but you can send a PCB design to small-run manufacturers for resale. I might actually try to sell some IBM Model M USB controllers if I figure everything out. Though it might just be better to use the Adafruit PCB, since the wiring is so simple...
-  * **Small Copper Wires** - You'll need a few of these.
-  * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
-
----
-
-* Source: [Deskthority Forums - Model M Matrix Teensy](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
-* Source: [Deskthority Forums - Need a part for a connector on IBM Model M Controller Board](http://deskthority.net/workshop-f7/i-need-a-part-for-a-connector-on-an-ibm-model-m-controller-board-t8863.html)
 
 ## Motorola Lapdock (HDMI)
 
