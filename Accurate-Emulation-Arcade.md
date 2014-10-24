@@ -1,3 +1,6 @@
+> **Note:** The Accurate Emulation Arcade is best enjoyed by those who are totally new to retro gaming. It is designed to portray an idealized experience of early computing with the best CRTs and (comparatively) infinite storage space, mulling over historical frustrations and limitations.
+
+
 Amazingly, almost every home computer, arcade machine, and video game console under the PSOne can be emulated; even on a cheap little Raspberry Pi. However, while software and hardware can be easily emulated, the magical experience of using a buzzing CRT monitor, mechanical keyboards, a nice Atari joystick, and a case that looks the part for the 80's just can't be replicated. 
 
 However, collecting every single one of these machines is incredibly expensive, and you'll also have to suffering through all of their unsavory downsides (rare and slow floppy disks, weak CPUs); modern workarounds are absolutely not cheap (CFFA cards, Apple ][Pi, etc).
