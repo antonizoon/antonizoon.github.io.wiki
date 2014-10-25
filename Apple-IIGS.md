@@ -33,7 +33,12 @@ The
 
 ### Aftermarket Upgrade
 
-If you feel like performing the upgrade yourself for some reason,
+If you feel like performing the upgrade yourself for some reason, it's quite easy, just follow these steps.
 
-*Don't waste your money paying extra for motherboards with the keyboard pins soldered in.** Some dishonest sellers try to pass these off as rare or special, which they are not! These were the most common ][GS motherboards around. All ROM01 motherboards (the most common kind) have the keyboard contacts, and the socket is an extremely common GPIO type, which costs less than a buck. Learn how to use a soldering iron, it will unlock a whole new world.
-  * The minor downside is that the Apple ][e PSU socket is not as common. Just use a ][GS power supply, or hack together a connector using an IBM XT socket and one extra header pin.
+> **Note:** Don't bother trying to make a fake Apple ][GS upgrade. The base costs of the vintage parts far outweigh the possible profit, and unless you have the metalworking skills to make a custom ][e power supply jack, ][GS sticker, serial sticker, and baseboard (adding to the expense), you'll easily be found out.
+
+* The ][GS has different output ports than the ][e. The original upgrade kit included [a new baseboard which fit these ports](http://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/Computers/Apple%20II/Apple%20IIGS/Photos/Apple%20IIe%20to%20IIGS%20Upgrade%20-%20Back.jpg) but you'll have to cut them out yourself with a Dremel in your aftermarket build.
+* You will need a ROM01 (not ROM03) Motherboard, which has ][e keyboard contacts.
+  * **Don't waste your money paying extra for motherboards with the keyboard pins soldered in.** Some dishonest sellers try to pass these off as rare or special, which they are not! These were the most common ][GS motherboards around. All ROM01 motherboards (the most common kind) have the keyboard contacts, and the socket is an extremely common GPIO type, which costs less than a buck. Learn how to use a soldering iron, it will unlock a whole new world.
+  * The minor downside is that the Apple ][e PSU socket is not as common. Just use a ][GS power supply (it screws in perfectly), or hack together a connector using an [IBM XT socket and one extra header pin.](https://groups.google.com/forum/m/#!topic/comp.sys.apple2/5uKuvluxOO0)
+* If you want, you can try to replace the ][e sticker with a ][GS upgrade sticker. However, you'll have to print one yourself.
