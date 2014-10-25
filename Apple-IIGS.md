@@ -26,3 +26,14 @@ Since the Apple ][GS is still compatible with all Apple ][ peripherals, the Appl
 * If you're willing to pay more for a more authentic looking "accelerator card", you can buy an Apple ][ Pi card (though they're currently sold out), or make your own from [the schematic](http://schmenk.is-a-geek.com/wordpress/?p=88) and an Apple ][ expansion card breadboard.
 
 Check out the ][ Pi [[section at the Apple II|Apple II#apple ii pi]] page for more information.
+
+## Apple ][e to ][GS Upgrade
+
+The 
+
+### Aftermarket Upgrade
+
+If you feel like performing the upgrade yourself for some reason,
+
+*Don't waste your money paying extra for motherboards with the keyboard pins soldered in.** Some dishonest sellers try to pass these off as rare or special, which they are not! These were the most common ][GS motherboards around. All ROM01 motherboards (the most common kind) have the keyboard contacts, and the socket is an extremely common GPIO type, which costs less than a buck. Learn how to use a soldering iron, it will unlock a whole new world.
+  * The minor downside is that the Apple ][e PSU socket is not as common. Just use a ][GS power supply, or hack together a connector using an IBM XT socket and one extra header pin.
