@@ -17,10 +17,10 @@
 ### Devices that Time Forgot
 
 * [[Nokia Lumia 1020]]
+* [[Wolfson DAC]]
 * [[OpenPandora]]
 * [[HTC HD2]]
 * [[Nokia N900]]
-* [[Wolfson DAC Devices]]
 * [[Sony Ericsson]] Series
 
 ### Vintage Electronics
