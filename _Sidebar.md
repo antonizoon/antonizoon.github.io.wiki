@@ -12,6 +12,7 @@
 ### Strange New Devices
 
 * [[Oculus Rift DK2]]
+  * Kinect + Oculus Rift
 
 ### Devices that Time Forgot
 
@@ -19,6 +20,7 @@
 * [[OpenPandora]]
 * [[HTC HD2]]
 * [[Nokia N900]]
+* [[Wolfson DAC Devices]]
 * [[Sony Ericsson]] Series
 
 ### Vintage Electronics
