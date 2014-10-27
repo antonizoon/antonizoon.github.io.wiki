@@ -88,7 +88,23 @@ If you purchase it straight from the manufacturer in China, it will take several
 * $6 - [chesr_2013](http://www.ebay.com/itm/131297394854)
 * [Search for more US sellers on eBay...](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=MAX3232&rt=nc&LH_PrefLoc=1)
 
-After that, you need to buy an RS-232 DB-9 Male to Male cable (find the shortest one possible). Or coupler, if you plan to stuff the whole thing into the Apple ][. You can easily find one of these cables in the junkyard on the cheap; if not, buy one from eBay or Amazon for $5.
+After that, you need to buy an RS-232 DB-9 Male to DB-25 Male cable (find the shortest one possible). Or coupler, if you plan to stuff the whole thing into the Apple ][. You can easily find one of these cables in the junkyard on the cheap; if not, buy one from eBay or Amazon for $5.
+
+![Example](http://adtpro.sourceforge.net/images/superSerialCable.jpg)
+
+![Pinout](http://www.lammertbies.nl/picture/db9_25_converter.png)
+
+However, I happened to find something even better: a DB-9 Male Serial ribbon to 10 pin jumper, which replaces the existing jumper on the serial card itself. These were often used on old PC clones as a serial extension that would plug straight into the motherboard.
+
+![Full view of extender card](http://i.imgur.com/VUC6pA7.jpg)
+
+You can just unscrew the side screws with an adjustable wrench, as depicted below:
+
+![](http://i.imgur.com/OhkVxl2.jpg)
+
+And then, just plug the DB-9 ribbon into the card itself. One interesting thing is that the Super Serial Card itself has the 10th pin 
+
+Then, you should first [set up the Apple IIe with ADTPro](http://adtpro.sourceforge.net/connectionsserial.html), so you can
 
 #### Connecting the RPi
 
@@ -137,7 +153,7 @@ This leftover, spacious Apple ][e case and working keyboard gave me an idea for 
 
 In any case, this Apple ][e did not come with a SuperSerialCard (costs $30-50 on eBay), and I just wasn't willing to blow another $70 on the Apple ][ Pi card; which was sold out anyway. 
 
-If the SuperSerialCard ever comes up for $15, I might consider buying it. The Apple ][ Pi mod would definitely bump up the value.
+There was a SuperSerialCard that came up for $15, so I bought it. The Apple ][ Pi mod would definitely bump up the value.
 
 Off to eBay it goes. 
 
