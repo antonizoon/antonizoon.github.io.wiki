@@ -21,11 +21,11 @@ Surprisingly, Samsung uses Wolfson DACs with their vertically integrated **Exyno
 
 ## iPods
 
-> **Note:** If you must have an iPod, we recommend that you buy one from [RetroSonicFidelity](https://retrosonicfidelity.com/diymod-guides/), which hacks the iPods up for a direct line to DAC and adds flash storage. You could do it DIY for cheaper, but it's a lot more work.
+> **Note:** If you must have an iPod, we recommend that you buy one from [RetroSonicFidelity](https://retrosonicfidelity.com/diymod-guides/), which hacks the iPods up for a direct line to DAC and adds flash storage. You could do it DIY for cheaper, but it's a lot more work. But if you're no Apple fanboy, the dirt-cheap **Samsung Exynos Android phones** have _an improved direct DAC circuit (which sounds better) and a real OS._
 
 **All iPods up to the 5th generation** used a Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case.
 
-But if you're no Apple fanboy, the dirt-cheap **Samsung Exynos Android phones** have _an improved direct DAC circuit (which sounds better) and a real OS._ Newer iPods and iPhones just don't use the Wolfson DAC, and fans are still split on whether Cirrus DACs are anywhere as good.
+Newer iPods and iPhones just don't use the Wolfson DAC, and fans are still split on whether Cirrus DACs are anywhere as good.
 
 > **Note:** Unfortunately, one major Achilles heel is that Apple used a cheap 3.5mm circuit that increases cross talk, instead of a direct line to the DAC. This can be fixed with the $250 [Red Wine iMod](http://redwineaudio.com/mods/imod), or [RetroSonicFidelity's DIY Audiophile Mod](https://retrosonicfidelity.com/diymod-guides/) (not published yet).
 
