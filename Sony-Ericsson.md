@@ -1,3 +1,7 @@
+Sony Ericsson made some of the best cell phones of their time. 
+
+Even today, the audio fidelity of their Walkman phones is unmatched, even rivaling the [[Wolfson DAC]] (though I'm very biased towards Sony's Mega BASS technology, as a bassist).
+
 ## Recommended Models
 
 > **Note:** Most Sony Ericsson phones need a [$5 converter](http://smile.amazon.com/Earphone-Adapter-Sony-Ericsson-MICROPHONE/dp/B004DYSQ96) to use 3.5mm audio jack headphones. It plugs into the charging port.
