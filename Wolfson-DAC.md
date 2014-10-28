@@ -2,19 +2,26 @@ The **Wolfson DAC** is a unique *Digital to Audio* converter that is universally
 
 ## Samsung Exynos Processor
 
-Surprisingly, Samsung uses Wolfson DACs with their Exynos SoC phones and tablets.
+Surprisingly, Samsung uses Wolfson DACs with their vertically integrated Exynos SoC Android phones and tablets. These DACs have a direct line to the 3.5mm jacks, so no more crosstalk (like on iPods). The old Galaxy S units are dirt cheap at just $30 used, and Note 2 prices are dropping.
 
-* **Galaxy S** (Original)
-  * **Sprint Epic 4G** `SPH-D700` - The best Galaxy S phone in my opinion. It has an SDCard slot, and even a keyboard. Downside is that it only supports Sprint CDMA, but I only use it for note taking and music anyway. 
-  * **Nexus S** - Comes with Android 4.3 out of the box. Unfortunately, Nexus devices don't have an SDCard slot.
+* **Galaxy S** (Original) - These phones may be dirt-cheap and ugly, but they have a direct line to the Wolfson DAC. Thanks to the influence of the Nexus S, these work great with Android 4.4. See the XDA Wiki for a full list of Galaxy S phones.
+  * $30 - **Sprint Epic 4G** `SPH-D700` - The best Galaxy S phone in my opinion. It has an SDCard slot, and even a full keyboard with number rows (great for notetaking, texting, or Linux chroots). Downside is that it only supports Sprint CDMA, but I only use it for typing and music anyway. 
+  * $30-50 - **T-Mobile Galaxy Vibrant** `SGH-T959` - The best Galaxy S phone with GSM in the US (easily SIM-Unlocked).
+  * $50-80 - **Nexus S** - Comes with Android 4.3 out of the box. Unfortunately, Nexus devices don't have an SDCard slot, which is a problem when most phones only came with 8/16GBs of storage.
   * Unfortunately, all Galaxy SII units used a (relatively) inferior Yamaha chip. It can also be difficult to distinguish between the two, so stick to the list above.
-* **Galaxy SIII** (International Exynos) - Unfortunately, Samsung uses Qualcomm SoCs for North American SGS3 units (for 4G LTE bands), so Exynos phones are only available internationally. 
-* **Nexus 10** - Best audio comes together with best visuals.
+* **Galaxy S III** (International Exynos) - The new Exynos SGS3 phones use a somewhat improved Wolfson DAC. Unfortunately, Samsung uses Qualcomm 4G LTE SoCs for North American SGS3 units, so Exynos phones are only available internationally.
+  * **Note 2** - All Galaxy Note units use the Exynos SoC, and thus the Wolfson DAC. This is the one to get in North America.
+* **Galaxy S IV** (International)
+* **Nexus 10** - Best audio comes together with best visuals. Still no SDcard slot, but at least there's 
   * **Samsung ARM Chromebook** - Even ARM laptops can get in on the action. You can install Linux to it easily for a full desktop experience.
+* **Galaxy S V** (International)
+
+
+> **Note:** The Android app [Voodoo Sound](http://project-voodoo.org/android-apps) unlocks the full power of the Wolfson DAC, by allowing you to fine tune all aspects of the acoustics.
 
 ## iPods
 
-All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them.
+All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. But if you're no Apple fanboy, the dirt-cheap Samsung Exynos Android phones have an improved direct DAC circuit (which sounds better) and a real OS.
 
 > **Note:** Unfortunately, one major Achilles heel is that Apple used a cheap 3.5mm circuit that increases cross talk, instead of a direct line to the DAC. This can be fixed with the $250 [Red Wine iMod.](http://redwineaudio.com/mods/imod)
 
