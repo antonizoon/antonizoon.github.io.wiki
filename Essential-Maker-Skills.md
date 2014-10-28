@@ -37,7 +37,9 @@ These are the five categories of critical skills for makers, by ascending order 
   * Flat UI Gripping Video Presentation
 8. Graphical Design - As a main course. This gets into the art field, though we try to make it accessible to all and easy to do.
   * 2D Pixel Art - Easy to start, hard to master.
-  * Idea
+  * Easy Animation - GoAnimate, stick animator
+  * 3D Movie making - Garry's Mod, Source Filmmaker
+  * 3D Modeling for Anyone - Spore/Sims, Kerbal Space Program, MMD/3D Custom ****
 
 ## Software / The Internet
 
