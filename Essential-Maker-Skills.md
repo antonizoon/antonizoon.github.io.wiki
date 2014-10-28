@@ -29,6 +29,15 @@ These are the five categories of critical skills for makers, by ascending order 
 6. **Metalworking** - A logical extension of carpentry; just replace wood with metal, screws with bolts, and glue with welding. Metalworking is useful for creating durable, strong, production casings and structures for projects; as well as durable tips and gears.
   * Bolts and Steel Plates
   * Welding
+7. Blueprinting - Draw out your designs, to convey your concepts, and maybe others can replicate them.
+  * Concept Sketching
+  * Multiple Angles
+  * Flowcharts
+  * Quick 3D Design (Use simulations?)
+  * Flat UI Gripping Video Presentation
+8. Graphical Design - As a main course. This gets into the art field, though we try to make it accessible to all and easy to do.
+  * 2D Pixel Art - Easy to start, hard to master.
+  * Idea
 
 ## Software / The Internet
 
