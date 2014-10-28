@@ -2,11 +2,13 @@ The **Wolfson DAC** is a unique *Digital to Audio* converter that is universally
 
 ## Samsung Exynos Processor
 
-* Galaxy S (Original)
-  * ****
+Samsung uses 
+
+* **Galaxy S** (Original)
+  * **Sprint Epic 4G** `SPH-D700` - The best Galaxy S phone in my opinion. It has an SDCard slot, and even a keyboard. Downside is that it only supports Sprint CDMA, but I only use it for note taking and music anyway. 
   * **Nexus S** - Comes with Android 4.3 out of the box. Unfortunately, Nexus devices don't have an SDCard slot.
   * Unfortunately, all Galaxy SII units used a (relatively) inferior Yamaha chip. It can also be difficult to distinguish between the two, so stick to the list above.
-* 
+* Galaxy SIII - Unfortunately, since 
 
 ## iPods
 
@@ -16,12 +18,14 @@ You probably want to install the Rockbox custom firmware to add more EQ acoustic
 
 * **iPod Classic** - The original hard drive iPods that started it all.
   * 5.5th Generation `A1136` - Uses a `Wolfson WM8758`. This model has a brighter screen, and is thinner due to the single platter hard drive. An easy way to tell the difference is to see if there is a *Search* function in the *Music* section.
-  * 5th Generation `A1136` - Uses a `Wolfson WM8758`. [Rockbox](http://phoxis.org/2011/03/05/rockbox-in-ipod-video-5g/)
+  * 5th Generation `A1136` - Uses a `Wolfson WM8758`. [Install Rockbox from Linux](http://phoxis.org/2011/03/05/rockbox-in-ipod-video-5g/)
   * 4th Generation `A1059` and `A1099` - Uses a `Wolfson WM8975`.
 * **iPod Nano**
   * 1st Generation
 
-> **Tip:** Eventually, one day the hard drive will go bad. Especially if you dropped the iPod. You also might want larger storage space for your FLAC collection. The hard drive can easily be replaced [with a CompactFlash card,](http://www.apartmenttherapy.com/how-to-convert-an-ipod-hard-dr-127584) or for larger capacities, a ZIF SSD.
+> **Tip:** The Red Wine Audio Components company makes [a special iMod](http://www.stereomojo.com/Red%20Wine%20IMOD%20Review/RedWineImodreview.htm) for 4G/5G/5.5G iPods, to reduce crosstalk from the Wolfson DAC to the 3.5mm jack. If you're a serious audiophile, check this out.  
+
+> **Tip:** Hard drives are loud, fragile, and will go bad sooner or later. You also might want larger storage space for your FLAC collection. The hard drive can easily be replaced [with a CompactFlash card,](http://www.apartmenttherapy.com/how-to-convert-an-ipod-hard-dr-127584) or for larger capacities, a ZIF SSD.
 
 ## Sources
 
