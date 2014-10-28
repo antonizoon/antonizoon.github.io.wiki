@@ -40,6 +40,8 @@ You probably want to install the Rockbox custom firmware to add more EQ acoustic
 
 > **Tip:** Hard drives are loud, fragile, and will go bad sooner or later. You also might want larger storage space for your FLAC collection. The hard drive can easily be replaced [with a CompactFlash card,](http://www.apartmenttherapy.com/how-to-convert-an-ipod-hard-dr-127584) or for larger capacities, a ZIF SSD.
 
+> **Tip:** Used iPods usually have metal backs that are carpeted with scratches. However, you can [polish them off easily by using $5 Nail Buffing Blocks](http://www.instructables.com/id/Buffing-Your-Ipod/?ALLSTEPS), which you can find at your local drugstore. The back will get nice and shiny, but this time you should put a case on it.
+
 ## Sources
 
 * [Macintosh HowTo - Which iPod has the best audio quality](http://macintoshhowto.com/ipod/which-ipod-has-the-best-audio-quality.html)
