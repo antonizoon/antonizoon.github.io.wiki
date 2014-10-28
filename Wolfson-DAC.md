@@ -2,13 +2,15 @@ The **Wolfson DAC** is a unique *Digital to Audio* converter that is universally
 
 ## Samsung Exynos Processor
 
-Samsung uses 
+Surprisingly, Samsung uses Wolfson DACs with their Exynos SoC phones and tablets.
 
 * **Galaxy S** (Original)
   * **Sprint Epic 4G** `SPH-D700` - The best Galaxy S phone in my opinion. It has an SDCard slot, and even a keyboard. Downside is that it only supports Sprint CDMA, but I only use it for note taking and music anyway. 
   * **Nexus S** - Comes with Android 4.3 out of the box. Unfortunately, Nexus devices don't have an SDCard slot.
   * Unfortunately, all Galaxy SII units used a (relatively) inferior Yamaha chip. It can also be difficult to distinguish between the two, so stick to the list above.
-* Galaxy SIII - Unfortunately, since 
+* **Galaxy SIII** (International Exynos) - Unfortunately, Samsung uses Qualcomm SoCs for North American SGS3 units (for 4G LTE bands), so Exynos phones are only available internationally. 
+* **Nexus 10** - Best audio comes together with best visuals.
+  * **Samsung ARM Chromebook** - Even ARM laptops can get in on the action. You can install Linux to it easily for a full desktop experience.
 
 ## iPods
 
