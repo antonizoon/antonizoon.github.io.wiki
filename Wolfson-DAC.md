@@ -12,7 +12,7 @@ Samsung uses
 
 ## iPods
 
-Only a few select iPods had the Wolfson DAC. These are often prized by iPod users, so you will pay about $50-80 for most of them. 
+All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. 
 
 You probably want to install the Rockbox custom firmware to add more EQ acoustics tweaking, play FLAC files, and transfer music without iTunes (just dump it in a folder). However, [the iPod must be formatted to FAT32](http://www.rockbox.org/wiki/IpodConversionToFAT32#The_Easy_Way) first (make sure to back up your files). The easiest way is to find a Windows computer, install iTunes, and have iTunes format it for you.
 
@@ -23,7 +23,7 @@ You probably want to install the Rockbox custom firmware to add more EQ acoustic
 * **iPod Nano**
   * 1st Generation
 
-> **Tip:** The Red Wine Audio Components company makes [a special iMod](http://www.stereomojo.com/Red%20Wine%20IMOD%20Review/RedWineImodreview.htm) for 4G/5G/5.5G iPods, to reduce crosstalk from the Wolfson DAC to the 3.5mm jack. If you're a serious audiophile, check this out.  
+> **Tip:** The Red Wine Audio Components company makes [a special iMod](http://www.stereomojo.com/Red%20Wine%20IMOD%20Review/RedWineImodreview.htm) for 4G/5G/5.5G iPods, to reduce crosstalk from the Wolfson DAC to the 3.5mm jack, due to [the cheap circuitry used instead of a direct line to DAC.](http://www.head-fi.org/t/579308/ipod-classic-7th-gen-specifics/15#post_7882213) If you're a serious audiophile, check this out.  
 
 > **Tip:** Hard drives are loud, fragile, and will go bad sooner or later. You also might want larger storage space for your FLAC collection. The hard drive can easily be replaced [with a CompactFlash card,](http://www.apartmenttherapy.com/how-to-convert-an-ipod-hard-dr-127584) or for larger capacities, a ZIF SSD.
 
