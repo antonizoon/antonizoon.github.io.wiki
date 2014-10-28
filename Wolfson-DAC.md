@@ -23,7 +23,7 @@ Surprisingly, Samsung uses Wolfson DACs with their vertically integrated Exynos 
 
 All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. 
 
-But if you're no Apple fanboy, the dirt-cheap Samsung Exynos Android phones have an improved direct DAC circuit (which sounds better) and a real OS.
+But if you're no Apple fanboy, the dirt-cheap Samsung Exynos Android phones have _an improved direct DAC circuit (which sounds better) and a real OS._ Newer iPods and iPhones just don't use the Wolfson DAC, and fans are still split on whether Cirrus DACs are anywhere as good.
 
 > **Note:** Unfortunately, one major Achilles heel is that Apple used a cheap 3.5mm circuit that increases cross talk, instead of a direct line to the DAC. This can be fixed with the $250 [Red Wine iMod.](http://redwineaudio.com/mods/imod)
 
