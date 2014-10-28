@@ -2,7 +2,7 @@ The **Wolfson DAC** is a unique *Digital to Audio* converter that is universally
 
 ## Samsung Exynos Processor
 
-Surprisingly, Samsung uses Wolfson DACs with their vertically integrated Exynos SoC Android phones and tablets. These DACs have a direct line to the 3.5mm jacks, so no more crosstalk (like on iPods). The old Galaxy S units are dirt cheap at just $30 used, and Note 2 prices are dropping.
+Surprisingly, Samsung uses Wolfson DACs with their vertically integrated **Exynos SoC Android phones and tablets.** These DACs have a direct line to the 3.5mm jacks, so no more crosstalk (like on iPods). The old Galaxy S units are dirt cheap at just $30 used, and Note 2 prices are dropping.
 
 * **Galaxy S** (Original) - These phones may be dirt-cheap and ugly, but they have a direct line to the Wolfson DAC. Thanks to the influence of the Nexus S, these work great with Android 4.4. See the XDA Wiki for a full list of Galaxy S phones.
   * $30 - **Sprint Epic 4G** `SPH-D700` - The best Galaxy S phone in my opinion. It has an SDCard slot, and even a full keyboard with number rows (great for notetaking, texting, or Linux chroots). Downside is that it only supports Sprint CDMA, but I only use it for typing and music anyway. 
@@ -21,9 +21,9 @@ Surprisingly, Samsung uses Wolfson DACs with their vertically integrated Exynos 
 
 ## iPods
 
-All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. 
+**All iPods up to the 5th generation** used a Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. 
 
-But if you're no Apple fanboy, the dirt-cheap Samsung Exynos Android phones have _an improved direct DAC circuit (which sounds better) and a real OS._ Newer iPods and iPhones just don't use the Wolfson DAC, and fans are still split on whether Cirrus DACs are anywhere as good.
+But if you're no Apple fanboy, the dirt-cheap **Samsung Exynos Android phones** have _an improved direct DAC circuit (which sounds better) and a real OS._ Newer iPods and iPhones just don't use the Wolfson DAC, and fans are still split on whether Cirrus DACs are anywhere as good.
 
 > **Note:** Unfortunately, one major Achilles heel is that Apple used a cheap 3.5mm circuit that increases cross talk, instead of a direct line to the DAC. This can be fixed with the $250 [Red Wine iMod.](http://redwineaudio.com/mods/imod)
 
