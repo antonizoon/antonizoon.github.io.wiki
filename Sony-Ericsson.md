@@ -1,4 +1,4 @@
-Sony Ericsson made some of the best cell phones of their time. 
+Sony Ericsson made some of the best cell phones of their time. They introduced the CyberShot camera phone series which stuffed in a digital camera, and a Walkman phone which brought MP3 player capability (which was sensational at the time),
 
 Even today, the audio fidelity of their Walkman phones is unmatched, even rivaling the [[Wolfson DAC]] (though I'm very biased towards Sony's Mega BASS technology, as a bassist).
 
