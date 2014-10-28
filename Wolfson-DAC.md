@@ -12,7 +12,9 @@ Samsung uses
 
 ## iPods
 
-All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them. 
+All iPods up to the 5th generation had the Wolfson DAC. These are often prized by iPod users, and are pieces of computing history in any case; so you will pay about $50-80 for most of them.
+
+> **Note:** Unfortunately, one major Achilles heel is that Apple used a cheap 3.5mm circuit that increases cross talk, instead of a direct line to the DAC. This can be fixed with the Red Line iMod.
 
 You probably want to install the Rockbox custom firmware to add more EQ acoustics tweaking, play FLAC files, and transfer music without iTunes (just dump it in a folder). However, [the iPod must be formatted to FAT32](http://www.rockbox.org/wiki/IpodConversionToFAT32#The_Easy_Way) first (make sure to back up your files). The easiest way is to find a Windows computer, install iTunes, and have iTunes format it for you.
 
