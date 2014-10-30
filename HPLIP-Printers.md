@@ -6,9 +6,11 @@ It's all you expect from a printer. To burn text and graphics to paper. Is that 
 
 ## What is HPLIP
 
-Hewlett-Packard is a major backer of UNIX, and now Linux. It's HP-UNIX, and now Linux operating systems were essential staples of the workplace. As a result, they were one of the few manufacturers to make Linux drivers for almost all HP Printers.
+Hewlett-Packard is a major backer of UNIX, and now Linux; since those operating systems were staples of the corporate workplace. As a result, almost all HP Printers have high quality Linux drivers made by HP in the [HPLIP Project.](http://hplipopensource.com) 
 
-Best of all, these drivers were made open source, and can still be used today. Even if the Windows drivers have gone bad, the Linux drivers are guaranteed to work out of the box. This is a big deal when most printers barely work correctly with Windows, let alone Linux.
+Best of all, these drivers were made open source, and can still be used today. Even if Windows no longer supports the printer, the Linux drivers are guaranteed to work out of the box on any computer. 
+
+This is a big deal when most printers barely work correctly with Windows, let alone Linux.
 
 ## What kind of Printer to Get
 
@@ -19,7 +21,7 @@ HP made several different types of printers:
 * **LaserJet** - A run of the mill, black-and-white laser printer. Perfect if you only need to print text and vector graphics (such as office paperwork). You only need one black toner for this thing, making prints incredibly cheap.
 * **Color LaserJet** - This printer series is particularly desirable, as it combines all the durability, speed, and cost benefits of a laser printer with the beauty of color prints. The only downside is that you know have four toner cartridges to replace, and all printers plaster the paper with tiny, ugly yellow government-mandated dots.
 * **Photo** - These printers produce picture perfect, high resolution photos, just like vintage film would make. The downside is that photo paper costs a lot more, and it uses some expensive ink cartridges. 
-* **InkJet** - These are supported by HPLIP. But avoid ink printers at all costs.
+* **InkJet** - These are supported by HPLIP. But avoid ink printers at all costs (see below).
 
 > **Note:** Unlike B&W laser printers and inkjets, almost all Color LaserJet printers paste [tiny, ugly, identifiable yellow dots](https://www.eff.org/issues/printers) onto the paper. These are government-mandated forensic signatures, to see if two prints originated from the same printer. At the very least, they're ugly. At most, they're a violation of citizen privacy.
 
