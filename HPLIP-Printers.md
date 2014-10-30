@@ -32,3 +32,22 @@ If you're looking for a used printer, make sure to avoid Inkjet printers as much
 Laser printer toner is incredibly cheap and lasts a long time. If you can't find a genuine toner, generic toners should work just fine. Laser heads burn text/graphics right onto the paper. Most of all, laser printers are many times more durable than ink sprayers.
 
 On the other hand, printer ink cartridges are infamous for being fragile, wasteful and excessively expensive. Many inkjet printers have been damaged by exploded ink cartridges. One must wonder why printer ink is worth more (per liter) than gasoline and human blood. 
+
+## Recommended HP Printers
+
+* **LaserJet** (Post-2000)
+  * **1000** - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which might take some work on Linux. Not to mention that the drivers no longer work on Vista/7/8.
+  * **1200/1300** - These two printers are no-frills, high performance, nice and reliable, and work out of the box with HPLIP. Probably HP's best, most memorable printer series. Both 1200 and 1300 models work with basic PostScript, even with DOS, and both have expandable RAM. The 1200 model is strongly recommended, since it prints in 1200dpi.
+* Color LaserJet
+* **InkJet** - Ink printers can stay in the scrapyard for all I care.
+
+## Brother Printers
+
+These Brother Printers are an honorable mention, for their reliability and low cost. Unfortunately, unlike HPLIP, most of them use proprietary drivers, though there are a few that work with open-source foomatic drivers.
+
+* Black and White Laser Printer ([open-source](http://f-node.org) foomatic Linux drivers)
+  * **HL-2030**
+  * **HL-2130**
+* Black and White Laser Printer (proprietary Linux drivers)
+  * **HL-1440** - A nice, reliable laser printer. It just prints! Quickly, in fact. Works at 1200 x 600 dpi
+  * **HL-2220** - The modern successor to the old Brother Printer. Now works at 2400 x 600 dpi
