@@ -48,10 +48,11 @@ On the other hand, printer ink cartridges are infamous for being fragile, wastef
 All LaserJet printers work with cardstock (it has to be inserted through a special paper feed). A few special models have duplex double sided printing, especially if they came from an office. All these printers use fully open-source drivers unless otherwise noted.
 
 * **LaserJet** (Post-2000) - These printers all have some kind of USB input, and print at 600dpi or more.
-  * **1000** (600dpi, *Proprietary ZJStream*) - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the proprietary [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which isn't fully open source. Not to mention that the drivers no longer work on Vista/7/8.
   * **1200/1300** (1200dpi) - These two printers are no-frills, high performance, nice and reliable, and work out of the box with HPLIP. Probably HP's best, most memorable printer series. Both 1200 and 1300 models work with basic PostScript, even with DOS, and both have expandable RAM. The 1200 model is strongly recommended, since it prints in 1200dpi.
   * **4200/4300** (1200dpi) - These larger, taller printers are just as good, though you might prefer the more compact size of the 1200/1300 printers these days. The 4300 is a bit faster.
 * **Color LaserJet**
+* **LaserJet** (Proprietary ZJStream) - These printers require proprietary HP firmware to be uploaded to the printer, so they aren't open source.
+  * **1000** (600dpi) - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the proprietary [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which isn't fully open source. Not to mention that the drivers no longer work on Vista/7/8.
 * **LaserJet** (1990s) - These vintage printers print at only 300-600dpi, and require Serial printer cables, since few have USB input. But if you manage to get the right adapters, they will work out of the box with Linux.
   * **LaserJet II and III** (300dpi) - These only print at 300dpi, which is pretty grainy. But if you have no other choice, just grab one.
   * **4** (600dpi) - The first series of 600dpi printers. Quite reliable, and toner can still be found cheaply to this day. Just avoid the 4L series, which only prints at 300dpi. 
