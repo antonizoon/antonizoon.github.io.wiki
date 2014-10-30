@@ -4,6 +4,7 @@ These are great for Libreboot laptops, Raspberry Pis, and printing Bitcoin paper
 
 * They are "dumb". Just integrated circuits with RAM that prints documents onto paper, no tiny computers to siphon data from.
 * They work out of the box with HPLIP open-source Linux drivers. Plug-and-play. Why aren't other printers this easy?
+  * A few HP printers require proprietary blobs, so [check this list](http://hplipopensource.com/hplip-web/supported_devices/index.html) to see if your printer is completely open-source.
 * They can print on thick cardstock, weird paper, transparencies, and even envelopes in some cases.
 * They have a tiny amount of RAM, which gets overwritten within a few prints for anonymity.
 
