@@ -35,7 +35,7 @@ On the other hand, printer ink cartridges are infamous for being fragile, wastef
 
 ## Recommended HP Printers
 
-All LaserJet printers work with cardstock (it has to be inserted through a special paper feed).
+All LaserJet printers work with cardstock (it has to be inserted through a special paper feed). A few special models have duplex double sided printing, especially if they came from an office.
 
 * **LaserJet** (Post-2000) - These printers all have some kind of USB input, and print at 600dpi or more.
   * **1000** (600dpi) - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which might take some work on Linux. Not to mention that the drivers no longer work on Vista/7/8.
