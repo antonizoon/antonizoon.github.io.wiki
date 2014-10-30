@@ -1,6 +1,6 @@
 The **HP Printers** are a huge, diverse family of common and cheap printers, that you can probably find from the junkyard. All of them use open source drivers, and work out of the box with Linux and HPLIP. 
 
-These are great for Libreboot laptops, Raspberry Pis, and printing Bitcoin paper wallets:
+These are great for Libreboot laptops, Raspberry Pis, and printing Bitcoin paper wallets because:
 
 * They are "dumb". Just integrated circuits with RAM that burn toner onto paper, no tiny computers to siphon data from.
 * They have open-source Linux drivers were made by HP to work out of the box
