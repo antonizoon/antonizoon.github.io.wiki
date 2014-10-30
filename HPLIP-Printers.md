@@ -46,6 +46,7 @@ All LaserJet printers work with cardstock (it has to be inserted through a speci
   * **LaserJet II and III** (300dpi) - These only print at 300dpi, which is pretty grainy. But if you have no other choice, just grab one.
   * **4** (600dpi) - The first series of 600dpi printers. Quite reliable, and toner can still be found cheaply to this day. Just avoid the 4L series, which only prints at 300dpi. 
   * **5** (600dpi) - Avoid the 5L variant, which had tons of problems with document infeeds.
+  * **6** (600dpi)
   * **4000/4100** (600dpi) - These have print servers which work with Ethernet! Very handy.
 * **InkJet** - Ink printers can stay in the scrapyard for all I care.
 
