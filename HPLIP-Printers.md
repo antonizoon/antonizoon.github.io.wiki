@@ -1,6 +1,6 @@
 The **HP Printers** are a huge, diverse family of common and cheap printers, that you can probably find from the junkyard. All of them use open source drivers, and work out of the box with Linux and HPLIP. 
 
-These are great for printing Bitcoin paper wallets, since they are "dumb", the open-source Linux drivers were made by HP to work out of the box, and they have a tiny amount of RAM (which will quickly get overwritten in a matter of a few more prints).
+These are great for printing Bitcoin paper wallets, since they are "dumb", have open-source Linux drivers were made by HP to work out of the box, and have a tiny amount of RAM (which gets overwritten within a few prints).
 
 It's all you expect from a printer. To burn text and graphics to paper. Is that so hard?
 
