@@ -5,9 +5,6 @@
 * [[Essential Maker Skills]]
 * [[Accurate Emulation Arcade]]
    * [[IBM Model M USB Controller]]
-* Libreboot/Coreboot
-  * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
-  * [[Bricked T430 Motherboard]]
 
 ### Strange New Devices
 
@@ -22,6 +19,13 @@
 * [[HTC HD2]]
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
+
+### Open-Source Hardware
+
+* Libreboot/Coreboot
+  * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
+  * [[Bricked T430 Motherboard]]
+* [[HPLIP Printers]] - A massive family of common and cheap printers, that you can probably find from the junkyard. All of them use open source drivers, and work out of the box with Linux and HPLIP. Great for printing Bitcoin paper wallets.
 
 ### Vintage Electronics
 
