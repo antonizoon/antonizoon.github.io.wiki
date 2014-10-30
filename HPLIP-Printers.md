@@ -4,7 +4,7 @@ These are great for Libreboot laptops, Raspberry Pis, and printing Bitcoin paper
 
 * They are "dumb". Just integrated circuits with RAM that burn toner onto paper, no tiny computers to siphon data from.
 * They work out of the box with HPLIP open-source Linux drivers.
-* They work with thick cardstock and even envelopes in some cases 
+* They can print on thick cardstock, weird paper, transparencies, and even envelopes in some cases.
 * They have a tiny amount of RAM, which gets overwritten within a few prints for anonymity.
 
 It's all you expect from a printer. To burn text and graphics to paper. Is that so hard?
