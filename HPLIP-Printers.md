@@ -4,7 +4,8 @@ These are great for Libreboot laptops, Raspberry Pis, and printing Bitcoin paper
 
 * They are "dumb". Just integrated circuits with RAM that prints documents onto paper, no tiny computers to siphon data from.
 * They work out of the box with HPLIP open-source Linux drivers. Plug-and-play. Why aren't other printers this easy?
-  * **A few HP printers require proprietary blobs**, so [check this list](http://hplipopensource.com/hplip-web/supported_devices/index.html) to see if your printer is completely open-source. Make sure that, at the bottom of the page, **Driver Plug-in** is `None`, and **Requires Firmware Download** is `No`. [Source](http://trisquel.info/en/forum/free-hardware-and-open-source-and-hp-printers#comment-57716)
+  * *A few HP printers require proprietary blobs*, so [check this list](http://hplipopensource.com/hplip-web/supported_devices/index.html) to see if your printer is completely open-source.
+  * Make sure that, at the bottom of the page, *Driver Plug-in* is `None`, and *Requires Firmware Download* is `No`. [Source](http://trisquel.info/en/forum/free-hardware-and-open-source-and-hp-printers#comment-57716)
 * They can print on thick cardstock, weird paper, transparencies, and even envelopes in some cases.
 * They have a tiny amount of RAM, which gets overwritten within a few prints for anonymity.
 
@@ -14,9 +15,12 @@ It's all you expect from a printer. To burn text and graphics to paper. Is that 
 
 Hewlett-Packard is a major backer of UNIX, and now Linux; since those operating systems were staples of the corporate workplace. As a result, almost all HP Printers have high quality Linux drivers made by HP in the [HPLIP Project.](http://hplipopensource.com) 
 
-Best of all, these drivers were made open source, and can still be used today. Even if Windows no longer supports the printer, the Linux drivers are guaranteed to work out of the box on any computer. 
+Best of all, most of these drivers were made open source, and can still be used today. Even if Windows no longer supports the printer, the Linux drivers are guaranteed to work out of the box on any computer.
 
 This is a big deal when most printers barely work correctly with Windows, let alone Linux. Though most vintage printers now work with Windows 8 again (though Windows 7 still won't work...)
+
+> **Note:** *A few HP printers require proprietary blobs*, so [check this list](http://hplipopensource.com/hplip-web/supported_devices/index.html) to see if your printer is completely open-source.  
+> Make sure that, at the bottom of the page, **Driver Plug-in** is `None`, and **Requires Firmware Download** is `No`. [Source](http://trisquel.info/en/forum/free-hardware-and-open-source-and-hp-printers#comment-57716)
 
 ## What kind of Printer to Get
 
@@ -41,10 +45,10 @@ On the other hand, printer ink cartridges are infamous for being fragile, wastef
 
 ## Recommended HP Printers
 
-All LaserJet printers work with cardstock (it has to be inserted through a special paper feed). A few special models have duplex double sided printing, especially if they came from an office.
+All LaserJet printers work with cardstock (it has to be inserted through a special paper feed). A few special models have duplex double sided printing, especially if they came from an office. All these printers use fully open-source drivers unless otherwise noted.
 
 * **LaserJet** (Post-2000) - These printers all have some kind of USB input, and print at 600dpi or more.
-  * **1000** (600dpi) - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which might take some work on Linux. Not to mention that the drivers no longer work on Vista/7/8.
+  * **1000** (600dpi, Proprietary ZJStream) - An extremely common, no-frills, entry-level reliable high performance 600dpi laser printer. If you see one, meh, just grab it. The downside is that it doesn't support PostScript, only has 1MB of RAM, and uses the proprietary [ZJStream wire protocol](http://foo2zjs.rkkda.com/) which isn't fully open source. Not to mention that the drivers no longer work on Vista/7/8.
   * **1200/1300** (1200dpi) - These two printers are no-frills, high performance, nice and reliable, and work out of the box with HPLIP. Probably HP's best, most memorable printer series. Both 1200 and 1300 models work with basic PostScript, even with DOS, and both have expandable RAM. The 1200 model is strongly recommended, since it prints in 1200dpi.
   * **4200/4300** (1200dpi) - These larger, taller printers are just as good, though you might prefer the more compact size of the 1200/1300 printers these days. The 4300 is a bit faster.
 * **Color LaserJet**
