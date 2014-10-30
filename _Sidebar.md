@@ -25,7 +25,7 @@
 * Libreboot/Coreboot
   * [[Phoenix BIOS Crisis Recovery]] - For pre-UEFI ThinkPads.
   * [[Bricked T430 Motherboard]]
-* [[HPLIP Printers]] - A massive family of common and cheap printers, that you can probably find from the junkyard. All of them use open source drivers, and work out of the box with Linux and HPLIP. Great for printing Bitcoin paper wallets.
+* [[HPLIP Printers]] - A massive family of common and cheap printers, that you can probably find from the junkyard. Most of them use open source drivers, and all work out of the box with Linux and HPLIP. Great for printing Bitcoin paper wallets.
 
 ### Vintage Electronics
 
