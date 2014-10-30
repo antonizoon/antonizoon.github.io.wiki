@@ -10,7 +10,7 @@ Hewlett-Packard is a major backer of UNIX, and now Linux; since those operating 
 
 Best of all, these drivers were made open source, and can still be used today. Even if Windows no longer supports the printer, the Linux drivers are guaranteed to work out of the box on any computer. 
 
-This is a big deal when most printers barely work correctly with Windows, let alone Linux.
+This is a big deal when most printers barely work correctly with Windows, let alone Linux. Though most vintage printers now work with Windows 8 again (though Windows 7 still won't work...)
 
 ## What kind of Printer to Get
 
