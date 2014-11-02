@@ -53,6 +53,41 @@ The components should cost about $40:
   * **Breadboard Jumper Wires** - Easy to use; just plug them in and go.
   * **Resistors** - Not sure how many, but these are used to modify the strength of electronic signals.
 
+## Plugging it in
+
+![](http://i.imgur.com/Q8TZ3TR.jpg)
+
+## Creating the Teensy Firmware
+
+[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). Just paste that into the 
+
+```
+Strobe pins, 13 pin strip (1 = leftmost pin as pictured above)
+1 : D0
+2 : D1
+3 : D2
+4 : D3
+5 : D4
+6 : C0
+7 : C1
+8 : C2
+9 : C3
+10: C4
+11: C5
+12: C6
+13: C7
+
+Sense pins, 8 pin strip (1 = left most pin)
+1: F0
+2: F1
+3: F2
+4: F3
+5: F4
+6: F5
+7: F6
+8: F7
+```
+
 ## Mass Production
 
 If I felt like mass-producing these Model M USB controller boards, I could choose to hand-wire and solder onto a bunch of Adafruit PCB Breadboards. One great coincidental feature of these breadboards is that they slide right into [the existing Model M standoffs.](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
