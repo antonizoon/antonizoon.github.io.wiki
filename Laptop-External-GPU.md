@@ -8,7 +8,9 @@ pe4l expresscard
 
 [Apparently they fixed it later on,](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/832735/highlight/true#M40539) so now eGPUs work fine.
 
-However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) Nobody from the staff has come out to fix this issue yet.
+However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) 
+
+It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/td-p/1219312) Some anecdotal reports by [campanella in May 2014 claim that 16GB of RAM now works with eGPU](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/m-p/1578324/highlight/true#M58586), but I will have to test it myself to be sure...
 
 ### T430s i7 (Intel GPU) Thunderbolt
 
@@ -27,7 +29,7 @@ However, it seems to have introduced a new issue: [these laptops become unstable
 
 ### T420/X220
 
-> **Note:** Not sure if [TOLUD](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Request-to-fix-TOLUD-in-newer-BIOS-files/td-p/466099) was ever fixed.
+> **Note:** Not sure if [TOLUD](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Request-to-fix-TOLUD-in-newer-BIOS-files/td-p/466099) was ever fixed. [Here's a quick and dirty workaround.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/td-p/1219312/highlight/true/page/2)
 
 * [T420 Perfect eGPU](https://www.youtube.com/watch?v=i-PlvDuHRIQ)
 * [Notebook Review - T420 eGPU](http://forum.notebookreview.com/lenovo/657122-t420-egpu.html)
