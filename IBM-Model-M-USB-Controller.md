@@ -90,7 +90,11 @@ Sense pins, 8 pin strip (1 = left most pin)
 
 ## Creating the Teensy Firmware
 
-[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map for Soarer's Firmware here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). Just paste this as the configuration and go.
+[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map for Soarer's Firmware here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). 
+
+1. First, install the Teensy Loader, and check if you can load firmware to the Teensy.
+2. Next, download and extract a copy of [Soarer's Firmware.](http://deskthority.net/workshop-f7/xt-at-ps2-terminal-to-usb-converter-with-nkro-t2510.html)
+Just paste this as the configuration and go.
 
 ```c
 #
@@ -204,9 +208,11 @@ If you already have a Model M, and really want to get deep into the workings of 
 ## Sources
 
 * [Deskthority Forums - Model M Matrix Teensy](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
+  * [Geekhack - Wheelwriter to USB DIY Converter](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033)
   * [Deskthority Forums - Matt3o: How to build your very own Keyboard Firmware](http://deskthority.net/workshop-f7/how-to-build-your-very-own-keyboard-firmware-t7177.html)
   * [Deskthority Forums - Matt3o: Pro Micro for Keyboards (cheaper alternative to Teensy)](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html)
 * [Deskthority Forums - Matt3o: Workshop Threads](http://deskthority.net/workshop-f7/workshop-threads-of-interest-t7192.html)
 * [Deskthority Forums - Soarer's Controller](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html)
 * [Deskthority Forums - Need a part for a connector on IBM Model M Controller Board](http://deskthority.net/workshop-f7/i-need-a-part-for-a-connector-on-an-ibm-model-m-controller-board-t8863.html)
 * [Adafruit - Convert IBM Model M Keyboard to Bluetooth](https://learn.adafruit.com/convert-your-model-m-keyboard-to-bluetooth-with-bluefruit-ez-key-hid/assembly)
+* [YouTube - MrInterface Tutorial - Soarer's Protocol Conversion](https://www.youtube.com/watch?v=OP896AAs67o)
