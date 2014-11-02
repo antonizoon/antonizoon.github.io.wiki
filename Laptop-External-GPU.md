@@ -2,7 +2,13 @@ pe4l expresscard
 
 ## ThinkPads
 
-> **Note:** Check on [TOLUD issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T430-expresscard-adressing-eGPU/td-p/1349353)
+### xx30 Series TOLUD Issue
+
+> **Note:** Check on [TOLUD issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T430-expresscard-adressing-eGPU/td-p/1349353). Apparently Lenovo staff was [on the case.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/805485/highlight/true#M39653)
+
+[Apparently they fixed it later on,](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/832735/highlight/true#M40539) so now eGPUs work fine.
+
+However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) Nobody from the staff has come out to fix this issue yet.
 
 ### T430s i7 (Intel GPU) Thunderbolt
 
