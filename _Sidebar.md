@@ -37,6 +37,8 @@
 
 ### Experimental Projects
 
+* [[ThinkPad eGPU]]
+
 ### Tips and Tricks
 
 * [[Git.io Link Shortener]]
