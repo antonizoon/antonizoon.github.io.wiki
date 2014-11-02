@@ -39,9 +39,9 @@ Supported Models:
 
 Basically, all we do is wire up the membrane to the Teensy. Then we upload Soarer's firmware and a custom configuration to the Teensy. Yes, that's all you need to do; the magic of the Arduino.
 
-The membrane on the IBM Model M and Wheelwriter keyboards use [Flexible Flat Cables](http://en.wikipedia.org/wiki/Flexible_flat_cable) for output. 
+The membrane on the IBM Model M and Wheelwriter keyboards use [Flexible Flat Cables](http://en.wikipedia.org/wiki/Flexible_flat_cable) for output. They are `0.1 in (2.54 mm)` in spacing, perfect for breadboards or perf boards!)
 
-There's no need to desolder the FFC sockets from the original controller, just buy some new ones. These sockets are known as "Trio-Mate connectors", are `0.1 in (2.54 mm)` in spacing (perfect for breadboards or perf boards!) and are extremely easy and cheap to find.
+There's no need to desolder the FFC sockets from the original controller, just buy some new ones. These sockets are known as "Trio-Mate connectors", and are extremely easy and cheap to find.
 
 ### Parts
 
