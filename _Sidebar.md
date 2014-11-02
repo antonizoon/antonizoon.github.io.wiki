@@ -34,6 +34,7 @@
 * [[Amiga]]
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
+* [[Trinitron CRT]]
 
 ### Experimental Projects
 
