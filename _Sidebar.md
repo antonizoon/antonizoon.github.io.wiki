@@ -37,7 +37,7 @@
 
 ### Experimental Projects
 
-* [[ThinkPad eGPU]]
+* [[Laptop External GPU]]
 
 ### Tips and Tricks
 
