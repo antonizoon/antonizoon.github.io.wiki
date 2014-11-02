@@ -47,6 +47,7 @@ These 15-60khz televisions use Analog RGB BNC inputs, and were extremely common 
 
 * Sony Trinitron BVM
 * Sony Trinitron PVM
+* [Source: Ancient Electronics Blog](https://ancientelectronics.wordpress.com/2013/01/23/choosing-the-right-tv-for-classic-gaming-in-the-usa/)
 
 ## Getting RGB Output from Consoles
 
