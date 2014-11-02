@@ -10,7 +10,7 @@ However, the Model M's PS/2 keyboard socket is an aging format, long since super
 * The **Model M Terminal RJ-45** keyboards (which can be found for dirt cheap at $10-25) use an RJ-45 plug that is totally unusable with modern computers and cannot be converted.
 * The **IBM Wheelwriter Series** of typewriters don't even have keyboard output of any kind. They're typewriters.
 
-Most important of all, the old keyboard controller inside is beginning to show it's age, and the keymaps are not customizable.
+Most importantly, the old keyboard controller inside is beginning to show it's age, and the keymaps are not customizable.
 
 Thus, this project aims to build, test, and mass produce a Teensy/Arduino USB Keyboard controller, for use as a drop in replacement into any IBM Buckling Spring keyboard. Not to mention that a modern controller board removes all the overhead of a PS/2 converter, and allows customizable key layouts (especially useful if you have a F13-F24 row!).
 
@@ -20,7 +20,7 @@ A custom USB Controller board for the Model M ranks as one of the [top 10 most w
 
 ## Inspirations
 
-[The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, using a breadboard and off-the-shelf Trio-mate membrane socket. You can even set your own custom keys by modifying the firmware.
+[The user Phosphorglow from Deskthority](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html) made a similar complete controller (with matrix) for the IBM Model M. It's just a matter of wiring together the membrane and a Teensy dev chip, [using a breadboard and off-the-shelf Trio-mate membrane socket.](http://geekhack.org/index.php?topic=55676.0;nowap) You can even set your own custom keys by modifying the firmware.
 
 I modified his controller to work with a gutted IBM Personal Wheelwriter 2, that I bought for $10 and gutted for an [[Accurate Emulation Arcade]].
 
