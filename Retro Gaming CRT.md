@@ -32,7 +32,7 @@ Flat screen CRTs were common at the end of the CRT's lifetime, had the best pict
 
 ### 16-bit Analog RGB Computer Monitors (Curved)
 
-These monitors have special Analog RGB plugs, and 15-60khz for Amiga 500, Apple ][GS, and Atari ST systems. All of [these monitors](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability&p=51734#post51734) are compatible with any 16-bit Motorola 68000 system, as long as you find the right converters. 
+These monitors have special Analog RGB plugs, and can sync down to 15khz for Amiga 500, Apple ][GS, and Atari ST systems. All of [these monitors](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability&p=51734#post51734) are compatible with any 16-bit Motorola 68000 system, as long as you find the right converters. 
 
 The Sony Trinitron monitors also double as awesome S-Video and composite monitors for retro gaming (if a little small at 13"). They even have the ability to *sync on green*.
 
