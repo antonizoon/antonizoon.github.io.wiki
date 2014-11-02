@@ -4,7 +4,7 @@ There are many different monitors to choose from, depending on how you want to p
 
 * **VGA Trinitron** (Emulation) - If you want to emulate every single console/home computer using a laptop, an ODROID, or even a Raspberry Pi (using a VGA breakout); just grab any random VGA CRT Trinitron monitor.
 * **30-85khz RGB & VGA Trinitron MultiScan** (Amiga 1200/NeXT/Sun Workstation) - The Trinitron MultiScans are probably the best CRT monitors ever made, and have both VGA and RGB BNC input. However, they are only compatible with the higher 30-85khz signals, so only ACA Amiga 1200/4000 units are capable of operating with this monitor.
-* **15-60khz RGB Trinitron** (Apple ][GS / Amiga / Atari ST) -
+* **15khz RGB Computer Monitor** (Apple ][GS / Amiga / Atari ST) - Analog RGB was standard on Motorola 68K computers, and these monitors make it possible to experience the colors the way they were meant to be seen.
 * **Sony Trinitron BVM/PVM** (Retro Gaming - RGB) - "Once you've gone full RGB, you can never turn back." Analog RGB input is the absolute highest quality you can get on consoles and home computers from the 80's and 90's. 
 * **Sony Trintron** (Retro Gaming Conventional) - If you're OK with S-Video, component, or even composite input; any decent Trinitron CRT monitor should be fine.
   * **FD Trinitron** (Flat Screen) - All flat screens are great, thanks to the expiration of Sony's Trinitron patents. 
