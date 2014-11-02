@@ -41,5 +41,6 @@ It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/
 
 ## Sources
 
+* [Techinferno Forums - DIY eGPU Projects, Hosted by nando](http://forum.techinferno.com/diy-e-gpu-projects/)
 * [Techinferno Forums - DIY eGPU Experiences](http://forum.techinferno.com/diy-e-gpu-projects/2109-diy-egpu-experiences-%5Bversion-2-0%5D.html)
   * [Notebook Review - DIY eGPU Experiences (OLD THREAD)](http://forum.notebookreview.com/e-gpu-external-graphics-discussion/418851-diy-egpu-experiences.html)
