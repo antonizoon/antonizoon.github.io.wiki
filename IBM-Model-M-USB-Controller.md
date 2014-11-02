@@ -88,7 +88,7 @@ Sense pins, 8 pin strip (1 = left most pin)
 
 ## Creating the Teensy Firmware
 
-[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). Just paste that into the 
+[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map for Soarer's Firmware here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). Just paste this as the configuration and go.
 
 ```c
 #
