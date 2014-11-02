@@ -14,7 +14,7 @@ Ivy Bridge with Thunderbolt gives you the best eGPU experience of them all. It b
 
 > **Note:** Check on [TOLUD issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T430-expresscard-adressing-eGPU/td-p/1349353). Apparently Lenovo staff was [on the case.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/805485/highlight/true#M39653)
 
-[Apparently they fixed it later on,](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/832735/highlight/true#M40539) so now eGPUs work fine.
+[Apparently they fixed it later on,](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/832735/highlight/true#M40539) so now eGPUs [work fine.](http://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-X230i-amp-X230T-expresscard-adressing-eGPU/ta-p/1195341)
 
 However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) 
 
