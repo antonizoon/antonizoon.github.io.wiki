@@ -14,7 +14,11 @@ It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/
 
 ### T430s i7 (Intel GPU) Thunderbolt
 
+> **Note:** Only the T430s with a Core i7 processor, and Intel GPU has a Thunderbolt port. The Nvidia GPU version doesn't.
+
 [T430s Thunderbolt eGPU](https://www.youtube.com/watch?v=9lThGE-1YpU)
+
+Ivy Bridge with Thunderbolt gives you the best eGPU experience of them all. It basically runs at 93% speed.
 
 ### W530/T430 (discrete Nvidia GPU)
 
