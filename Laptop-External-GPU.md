@@ -2,6 +2,8 @@ pe4l expresscard
 
 ## ThinkPads
 
+> **Note:** Check on [TOLUD issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T430-expresscard-adressing-eGPU/td-p/1349353)
+
 ### T430s Thunderbolt
 
 ### W530/T430 (Discrete GPU)
