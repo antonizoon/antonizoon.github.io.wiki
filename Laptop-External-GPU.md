@@ -22,6 +22,8 @@ It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/
 
 ### W530/T430 (discrete Nvidia GPU)
 
+Apparently the W530 can use 16GB of RAM without issue, unlike the X230. 
+
 * [Techinferno Forum - disable internal GPU](http://forum.techinferno.com/diy-e-gpu-projects/2102-t430s-egpu.html#post26898)
 * [NotebookReview Forums - W530 with 16GB ranks #1 in Expresscard eGPU Performance](http://forum.notebookreview.com/e-gpu-external-graphics-discussion/418851-diy-egpu-experiences-1055.html#post8628307)
 
