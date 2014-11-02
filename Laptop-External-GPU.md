@@ -10,7 +10,7 @@ pe4l expresscard
 
 However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) 
 
-It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/td-p/1219312) Some anecdotal reports by [campanella in May 2014 claim that 16GB of RAM now works with eGPU](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/m-p/1578324/highlight/true#M58586), but I will have to test it myself to be sure...
+It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/td-p/1219312) Some anecdotal reports by campanella in May 2014 claim that [16GB of RAM now works with eGPU](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/m-p/1578324/highlight/true#M58586), but I will have to test it myself to be sure...
 
 ### T430s i7 (Intel GPU) Thunderbolt
 
