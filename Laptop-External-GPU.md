@@ -2,6 +2,14 @@ pe4l expresscard
 
 ## ThinkPads
 
+### T430s i7 (Intel GPU) Thunderbolt
+
+> **Note:** Only the T430s with a Core i7 processor, and Intel GPU has a Thunderbolt port. The Nvidia GPU version doesn't.
+
+[T430s Thunderbolt eGPU](https://www.youtube.com/watch?v=9lThGE-1YpU)
+
+Ivy Bridge with Thunderbolt gives you the best eGPU experience of them all. It basically runs at 93% speed.
+
 ### xx30 Series TOLUD Issue
 
 > **Note:** Check on [TOLUD issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T430-expresscard-adressing-eGPU/td-p/1349353). Apparently Lenovo staff was [on the case.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/805485/highlight/true#M39653)
@@ -11,14 +19,6 @@ pe4l expresscard
 However, it seems to have introduced a new issue: [these laptops become unstable when more than 8GBs of RAM is installed.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/X230-expresscard-adressing-eGPU/m-p/873701/highlight/true#M42214) 
 
 It has been [escalated to the Lenovo Staff again.](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/td-p/1219312) Some anecdotal reports by campanella in May 2014 claim that [16GB of RAM now works with eGPU](https://forums.lenovo.com/t5/X-Series-ThinkPad-Laptops/Betreff-100-CPU-load-with-16GB-RAM-eGPU/m-p/1578324/highlight/true#M58586), but I will have to test it myself to be sure...
-
-### T430s i7 (Intel GPU) Thunderbolt
-
-> **Note:** Only the T430s with a Core i7 processor, and Intel GPU has a Thunderbolt port. The Nvidia GPU version doesn't.
-
-[T430s Thunderbolt eGPU](https://www.youtube.com/watch?v=9lThGE-1YpU)
-
-Ivy Bridge with Thunderbolt gives you the best eGPU experience of them all. It basically runs at 93% speed.
 
 ### W530/T430 (discrete Nvidia GPU)
 
