@@ -57,6 +57,8 @@ The components should cost about $40:
 
 ![](http://i.imgur.com/Q8TZ3TR.jpg)
 
+*Photo Credit: Sethstorm, should probably make my own*
+
 Teensy Pinout: (to the cable, in left to right order)
 
 ```
