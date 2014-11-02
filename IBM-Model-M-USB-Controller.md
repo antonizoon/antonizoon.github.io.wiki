@@ -35,6 +35,12 @@ Supported Models:
 * **IBM Wheelwriter** - The best typewriter ever made in the 80's and 90's. It's keyboard uses the same kind of Trio-mate membrane connector, with 14 pins and 8pins (and two 15 pin sockets due to useless loopback leads). I grabbed a broken Wheelwriter, stripped out the broken parts, and used the massive space within as a base for an [[Accurate Emulation Arcade]]. I could even convert it into a gaming rig case, with lots of room; and put the monitor on top of it.
   * PLEASE, FOR THE LOVE OF GOD, DO NOT RIP OPEN A WORKING WHEELWRITER. If you find a working one at a thrift shop, sell it on eBay for $100-250. Don't reduce the supply of these valuable typewriters. You can get a broken one for dirt cheap on eBay, and the keyboard will _always work_, regardless of whether the carriage is broken or the silicon is toast. 
 
+## How it works
+
+Basically, all we do is wire up the membrane to the Teensy. Then we upload Soarer's firmware and a custom configuration to the Teensy. Yes, that's all you need to do; the magic of the Arduino.
+
+The membrane on the IBM Model M and Wheelwriter keyboards use [Flexible Flat Cables](http://en.wikipedia.org/wiki/Flexible_flat_cable) for output. There's no need to desolder the sockets from the original controller, just buy some new ones. These sockets are known as "Trio-Mate connectors", and are extremely easy and cheap to find.
+
 ### Parts
 
 The components should cost about $40:
@@ -59,7 +65,40 @@ The components should cost about $40:
 
 *Photo Credit: Sethstorm, should probably make my own*
 
-Teensy Pinout: (to the cable, in left to right order)
+### Teensy 3.0 Pinout: 
+
+(to the cable socket, in left to right order)
+
+```
+Strobe pins, 13 pin strip (1 = leftmost pin as pictured above)
+1 : D0
+2 : D1
+3 : D2
+4 : D3
+5 : D4
+6 : C0
+7 : C1
+8 : C2
+9 : C3
+10: C4
+11: C5
+12: C6
+13: C7
+
+Sense pins, 8 pin strip (1 = left most pin)
+1: F0
+2: F1
+3: F2
+4: F3
+5: F4
+6: F5
+7: F6
+8: F7
+```
+
+### Teensy 2.0 Pinout
+
+Since I only had a Teensy 2.0 on hand (which has fewer pins), I had to make do with this layout:
 
 ```
 Strobe pins, 13 pin strip (1 = leftmost pin as pictured above)
