@@ -26,31 +26,35 @@ These unique monitors are the last great home computer CRT displays (for ACA Ami
 
 ### Authentic Retro Gaming (Flat)
 
-Flat screen CRTs were common at the end of the CRT's lifetime, have more options (such as S-Video and Component) and tend to be the easier to find than PVMs these days. However, they do sometimes have issues with lightguns.
+Flat screen CRTs were common at the end of the CRT's lifetime, had the best pictures of their day, have more options (such as S-Video and Component) and tend to be the easier to find than PVMs these days. However, they do sometimes have issues with lightguns.
 
 * Sony FD Trinitron - Any Sony flatscreen Trinitron is perfect for retro gaming. Most have S-Video, and even component output. However, RGB is not as common, so look for BVM/PVM if you're interested in those.
 
 ### 16-bit Analog RGB Computer Monitors (Curved)
 
-These monitors have special Analog RGB plugs, and 15-60khz for Amiga 500, Apple ][GS, and Atari ST systems. 
+These monitors have special Analog RGB plugs, and 15-60khz for Amiga 500, Apple ][GS, and Atari ST systems. All of [these monitors](http://www.vintage-computer.com/vcforum/showthread.php?9082-Apple-IIGS-monitor-compatability&p=51734#post51734) are compatible with any 16-bit Motorola 68000 system, as long as you find the right converters. 
 
 The Sony Trinitron monitors also double as awesome S-Video and composite monitors for retro gaming (if a little small at 13"). They even have the ability to *sync on green*.
 
 * **Sony Trinitron PVM-1390** - A 13-inch monitor almost identical to the KV-1311CR, but uses S-Video and BNC inputs. [It also has a DB-25 port](https://ancientelectronics.wordpress.com/2013/01/) for RGB output instead, which is significantly easier to find or make, and can be used directly with Apple ][GS and Amiga computers. This monitor is the absolute best for authentic retro gaming on a budget.
 * **Sony Trinitron KV-1311CR** (NTSC Colors) - This unique monitor has an Analog RGB port for 15hz input from an Amiga or Apple ][gs. The Raspberry Pi [seems to work great on it.](http://raspberrypinovice.files.wordpress.com/2012/08/finish.png) It was showcased on [LGR's Amiga review.](http://youtu.be/XVZrL4k1los?t=6m7s)  It also came with the elusive [IDC-34 Analog RGB ports](https://docs.sony.com/release/KV1311CR.PDF) that the ][GS and Amiga required; just in case I ever wanted [to use them in full color in the future.](http://imgur.com/a/QY9NY) Though the cables are hard to find, and probably have to be custom made ([Redmond Cable](http://redcab.com) is a good place to [get one](http://mirrors.apple2.org.za/apple.cabi.net/FAQs.and.INFO/VIDEO.MISC.INFO/IIgs.Compat.monitors.txt))... 
   * [On Page 3.2 of this guide,](http://www.tinaja.com/glib/hackar1.pdf) there is a [schematic](http://www.textfiles.com/magazines/ZNET/0049.txt) showing exactly how to connect it's Analog RGB port to a ][GS. This monitor doesn't work well with the 80 character Apple ][, though; but that's why I kept the Apple ][ green screen monitor.
-  * I obtained this specific model since it was a nice fit with the Wheelwriter's design. Unfortunately, the TV was poorly packed and was delivered by rabid gorillas, so it arrived with it's tube smashed in... I'm still waiting on eBay for the same kind of model to show up, sadly.
+  * I obtained this specific model since it was a nice fit with the Wheelwriter's design. Unfortunately, the TV was poorly packed and was delivered by rabid gorillas, so it arrived with it's tube smashed in...
 
 ### Authentic Retro Gaming (Curved)
 
-These 15-60khz televisions were extremely common in broadcasting agencies and use Analog RGB BNC inputs.
+These 15-60khz televisions use Analog RGB BNC inputs, and were extremely common in broadcasting agencies, hospitals, and video production studios. They use the same tubes and inputs as arcade monitors, and are widely acclaimed to be the very best CRTs to use with Retro Game Consoles. 
 
 * Sony Trinitron BVM
 * Sony Trinitron PVM
 
 ## Getting RGB Output from Consoles
 
-Now that you have an RGB monitor; you need to modify your console to output it correctly. This can range anywhere from easy to very hard, so make sure you know what you're in for in your favorite console.
+Now that you have an RGB monitor; you need to use adapters or modify your console to output it correctly. This can range anywhere from easy to very hard, so make sure you know what you're in for in your favorite console.
+
+### Neo Geo
+
+The Neo Geo has native support for RGB, but one model has borked output and needs modding to fix the defect.
 
 ### SNES Mini
 
