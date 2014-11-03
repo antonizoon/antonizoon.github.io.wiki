@@ -19,6 +19,12 @@ Surprisingly, Samsung uses Wolfson DACs with their vertically integrated **Exyno
 
 > **Note:** The Android app [Voodoo Sound](http://project-voodoo.org/android-apps) unlocks the full power of the Wolfson DAC, by allowing you to fine tune all aspects of the acoustics.
 
+## FiLo
+
+All FiLo products use Wolfson DACs, specifically tuned with direct DAC output.
+
+* [FiLo X1](http://smile.amazon.com/Fiio-X1-FiiO/dp/B00NS3MRKC) - $100 audiophile-grade music player with Wolfson DAC. What a great deal.
+
 ## iPods
 
 > **Note:** If you must have an iPod, we recommend that you buy one from [RetroSonicFidelity](https://retrosonicfidelity.com/diymod-guides/), which hacks the iPods up for a direct line to DAC and adds flash storage. You could do it DIY for cheaper, but it's a lot more work. But if you're no Apple fanboy, the dirt-cheap **Samsung Exynos Android phones** have _an improved direct DAC circuit (which sounds better) and a real OS._
