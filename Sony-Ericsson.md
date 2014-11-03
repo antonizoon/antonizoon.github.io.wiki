@@ -41,6 +41,6 @@ These have the special ability to use MicroSD cards and the lossless FLAC format
 
 ## Walkman Workarounds
 
-The SE Walkman is compatible with MP3 and AAC audio formats (as used in MP4/FLV videos). Unfortunately, most Sony Ericsson phones are not compatible with FLAC, and don't really have an alternative lossless format. Maybe Apple Lossless m4a might work? Needs testing...
+The SE Walkman is compatible with MP3 and AAC audio formats (as used in MP4/FLV videos). Unfortunately, most Sony Ericsson phones are not compatible with FLAC, and don't really have an alternative lossless format. Maybe [other lossless AAC formats](http://en.wikipedia.org/wiki/Advanced_Audio_Coding#Mobile_phones) might work? Needs testing...
 
 Sometimes, you are going to need to tweak the acoustics to get the best sound quality. This is different for each device, so check those guides.
