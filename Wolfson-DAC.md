@@ -21,9 +21,10 @@ Surprisingly, Samsung uses Wolfson DACs with their vertically integrated **Exyno
 
 ## FiLo
 
-All FiLo products use Wolfson DACs (there are a few exceptions, but they had good reasons), specifically tuned with direct DAC output.
+Most FiLo products use Wolfson DACs (there are a few exceptions, but they had good reasons), specifically tuned with direct DAC output.
 
 * [FiLo X1](http://smile.amazon.com/Fiio-X1-FiiO/dp/B00NS3MRKC) - $100 audiophile-grade music player with Wolfson DAC. What a great deal.
+* **FiLo USB DAC** - A USB audio device that can bypass the crappy DAC on your computer; or even Android device if you have USB Host.
 
 ## iPods
 
