@@ -34,3 +34,13 @@ If you have a W800i (or converted K750i), you will want to install some bugfixed
 [full list of mods](http://www.esato.com/archive/t.php/t-188504,1.html)
 
 The first thing you're going to want on this model is some good acoustics.
+
+## Sony Ericsson Spiro and Zylo
+
+These have the special ability to use MicroSD cards and the lossless FLAC format. A must have if you have CDs to rip, or FLACs to listen to.
+
+## Walkman Workarounds
+
+The Walkman is compatible with MP3 and AAC audio formats (as used in MP4/FLV videos).
+
+Sometimes, you are going to need to tweak the acoustics to get the best sound quality. This is different for each device, so check those guides.
