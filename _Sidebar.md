@@ -19,7 +19,6 @@
 * [[HTC HD2]]
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
-* [[PS3 Homebrew]]
 
 ### Open-Source Hardware
 
