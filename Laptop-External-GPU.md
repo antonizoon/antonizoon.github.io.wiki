@@ -47,3 +47,4 @@ Apparently the W530 can use 16GB of RAM without issue, unlike the X230.
 * [Techinferno Forums - DIY eGPU Experiences](http://forum.techinferno.com/diy-e-gpu-projects/2109-diy-egpu-experiences-%5Bversion-2-0%5D.html)
   * [Notebook Review - DIY eGPU Experiences (OLD THREAD)](http://forum.notebookreview.com/e-gpu-external-graphics-discussion/418851-diy-egpu-experiences.html)
 * [Techinferno Forums - DIY eGPU Implementations](http://forum.techinferno.com/diy-e-gpu-projects/6578-implementations-hub-tb-ec-mpcie.html#post89707)
+* [Techinferno Forums - FreeDOS eGPU Configurer](http://forum.techinferno.com/diy-e-gpu-projects/2123-diy-egpu-setup-1-30-a.html)
