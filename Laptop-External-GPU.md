@@ -41,6 +41,10 @@ Apparently the W530 can use 16GB of RAM without issue, unlike the X230.
 * [T420 Perfect eGPU](https://www.youtube.com/watch?v=i-PlvDuHRIQ)
 * [Notebook Review - T420 eGPU](http://forum.notebookreview.com/lenovo/657122-t420-egpu.html)
 
+## Installation Instructions
+
+[Techradar - How to make an eGPU](http://beta.techradar.com/news/computing-components/graphics-cards/how-to-make-an-external-laptop-graphics-adaptor-915616}
+
 ## Sources
 
 * [Techinferno Forums - DIY eGPU Projects, Hosted by nando](http://forum.techinferno.com/diy-e-gpu-projects/)
