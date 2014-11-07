@@ -43,7 +43,9 @@ Apparently the W530 can use 16GB of RAM without issue, unlike the X230.
 
 ## Installation Instructions
 
-[Techradar - How to make an eGPU](http://beta.techradar.com/news/computing-components/graphics-cards/how-to-make-an-external-laptop-graphics-adaptor-915616}
+[Techradar - How to make an eGPU](http://beta.techradar.com/news/computing-components/graphics-cards/how-to-make-an-external-laptop-graphics-adaptor-915616)
+
+[Techinferno Forums - Prepurchase FAQ](http://forum.techinferno.com/diy-e-gpu-projects/7969-pre-purchase-faq.html#firststeps)
 
 ## Sources
 
