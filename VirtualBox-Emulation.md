@@ -6,6 +6,8 @@ This is the only Windows/MS-DOS system worth using. It is compatible with all MS
 
 However, it can take a lot of hard work to get running on a virtual machine.
 
+https://forums.virtualbox.org/viewtopic.php?t=9918
+
 ### Installation
 
 This can be hard.
