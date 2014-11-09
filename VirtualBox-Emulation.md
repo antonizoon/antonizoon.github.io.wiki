@@ -26,6 +26,8 @@ http://scitechdd.wordpress.com/
 
 http://www.litepc.com/ieradicator.html
 
+Use Firefox 2.0 instead.
+
 ### CJK
 
 http://www.microsoft.com/en-us/download/details.aspx?id=17592
