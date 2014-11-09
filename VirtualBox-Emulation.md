@@ -21,3 +21,7 @@ http://scitechdd.wordpress.com/
 [Here is a guide](http://estu.nit.ac.jp/~e982457/other/cpuidle/idle.htm) which explains the idling issue.
 
 * [VirtualBox Forums - Tutorial: Installing Windows 98SE](https://forums.virtualbox.org/viewtopic.php?t=9918)
+
+### CJK
+
+http://www.microsoft.com/en-us/download/details.aspx?id=17592
