@@ -1,0 +1,21 @@
+For most operating systems, VirtualBox works out of the box. However, a few of them may need tweaking for best performance.
+
+## Windows 98 SE
+
+This is the only Windows/MS-DOS system worth using. It is compatible with all MS-DOS and Windows 9x/3.1 apps.
+
+However, it can take a lot of hard work to get running on a virtual machine.
+
+### Installation
+
+This can be hard.
+
+Alternatively, you can get a fully built VirtualBox image from [some shady sources...](http://thepiratebay.se/torrent/4278733/)
+
+### SciTech Display Doctor 
+
+### Stop 100% CPU Load
+
+[Here is a guide](http://estu.nit.ac.jp/~e982457/other/cpuidle/idle.htm) which explains the idling issue.
+
+* [VirtualBox Forums - Tutorial: Installing Windows 98SE](https://forums.virtualbox.org/viewtopic.php?t=9918)
