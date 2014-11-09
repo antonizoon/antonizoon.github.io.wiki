@@ -28,6 +28,10 @@ http://www.litepc.com/ieradicator.html
 
 Use Firefox 2.0 instead.
 
+### Full USB Support
+
+http://www.technical-assistance.co.uk/kb/usbmsd98.php
+
 ### CJK
 
 http://www.microsoft.com/en-us/download/details.aspx?id=17592
