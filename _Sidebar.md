@@ -27,7 +27,7 @@
   * [[Bricked T430 Motherboard]]
 * [[HPLIP Printers]] - A massive family of common and cheap printers, that you can probably find from the junkyard. Most of them use open source drivers, and all work out of the box with Linux and HPLIP. Great for printing Bitcoin paper wallets.
 
-### Vintage Electronics
+### Vintage Computing
 
 * [[Apple II]]
 * [[Apple IIGS]]
@@ -35,6 +35,7 @@
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
 * [[Retro Gaming CRT]]
+* [[VirtualBox Emulation]]
 
 ### Experimental Projects
 
