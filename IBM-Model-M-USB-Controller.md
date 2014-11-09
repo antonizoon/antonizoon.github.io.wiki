@@ -253,6 +253,7 @@ If you already have a Model M, and really want to get deep into the workings of 
 
 * [Deskthority Forums - Model M Matrix Teensy](http://deskthority.net/workshop-f7/model-m-matrix-teensy-t8149.html)
   * [Geekhack - Wheelwriter to USB DIY Converter](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033)
+  * [Deskthority Forums - Wheelwriter 5 Teensy++](http://deskthority.net/workshop-f7/wheelwriter-5-iso-enter-boltmodded-t7397.html)
   * [Deskthority Forums - Matt3o: How to build your very own Keyboard Firmware](http://deskthority.net/workshop-f7/how-to-build-your-very-own-keyboard-firmware-t7177.html)
   * [Deskthority Forums - Matt3o: Pro Micro for Keyboards (cheaper alternative to Teensy)](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html)
 * [Deskthority Forums - Matt3o: Workshop Threads](http://deskthority.net/workshop-f7/workshop-threads-of-interest-t7192.html)
