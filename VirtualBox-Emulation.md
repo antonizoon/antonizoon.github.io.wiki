@@ -14,6 +14,8 @@ Alternatively, you can get a fully built VirtualBox image from [some shady sourc
 
 ### SciTech Display Doctor 
 
+http://scitechdd.wordpress.com/
+
 ### Stop 100% CPU Load
 
 [Here is a guide](http://estu.nit.ac.jp/~e982457/other/cpuidle/idle.htm) which explains the idling issue.
