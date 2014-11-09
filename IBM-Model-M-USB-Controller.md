@@ -55,7 +55,7 @@ The components should cost about $40:
   * These are produced by [TE Connectivity](http://www.te.com/catalog/pn/en/5-120628-8) and can be found on [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/5-520314-8/?qs=sGAEpiMZZMs7i6cT6ogu497nLt%252bdXnOsrQcigHqKGQA%3d), RS-Components, or [Master Components.](http://www.masterelectronics.com/te-connectivity-amp-brand/5-120628-8.html?p=10396912)
   * Note that IBM XT or Terminal keyboards use .
 * **Electronics** - For quick and dirty prototyping, I first designed and debugged the setup on a solderless breadboard. Later on, I can use Adafruit's solder board, or I can get a PCB printed for $9 apiece.
-  * $5 - **Breadboard** - A simple plastic setup where all the vertical wires are connected. Unfortunately, the Trio-mate connectors have very short header pins, so it is wise to use some kind of PCB in production usage.
+  * $5 - **Breadboard** - A simple plastic setup where all the vertical wires are connected. Unfortunately, the Trio-mate connectors have very short header pins, so use some kind of IC Socket to raise them up.
     * $5 - **Adafruit PCB Breadboard** (Alternative) - A more permanent, thinner, professional looking PCB-style breadboard, where you solder in the wires. All the thin permanence of a PCB, with the freedom of a solderless breadboard.
     * $9 apiece - **Custom-printed PCB** (Alternative) - This is beyond my ability, but you can send a PCB design to small-run manufacturers for resale. I might actually try to sell some IBM Model M USB controllers if I figure everything out. Though it might just be better to use the Adafruit PCB, since the wiring is so simple...
   * **Breadboard Jumper Wires** - Easy to use; just plug them in and go.
