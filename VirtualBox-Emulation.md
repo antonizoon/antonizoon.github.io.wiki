@@ -22,6 +22,10 @@ http://scitechdd.wordpress.com/
 
 * [VirtualBox Forums - Tutorial: Installing Windows 98SE](https://forums.virtualbox.org/viewtopic.php?t=9918)
 
+### Remove IE
+
+http://www.litepc.com/ieradicator.html
+
 ### CJK
 
 http://www.microsoft.com/en-us/download/details.aspx?id=17592
