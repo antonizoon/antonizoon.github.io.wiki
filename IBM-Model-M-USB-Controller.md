@@ -51,9 +51,9 @@ The components should cost about $40:
   * $3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could use a Pro Micro](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html), which is significantly cheaper than a Teensy. However, you get what you pay for; there's fewer outputs and it requires some pin shorting and command line tools to program with. But it's good for cost cutting.
 * $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or `6-520415-6` - The keyboard membrane connects to the controller using these common, cheap Trio-Mate sockets. You can find them on Mouser: [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) / [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d) or RS-Components.
   * Unfortunately, even though the IBM Keyboards use 15-pin, [Mouser's lead time for them](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-5/?qs=sGAEpiMZZMvYKGyZxp8jxvrxjPj342tt) is 17 weeks! You might as well use a [16-pin socket](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh) instead, and just leave the extra pin unconnected. Alternatively, if you have a Wheelwriter, you can slice off the first (unused) pin and connect it to a [14-pin socket.](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-4/?qs=sGAEpiMZZMvYKGyZxp8jxpnI3GWE%2ferf) 
+  * Also, if you're using a breadboard, you might want to buy and solder on [some angle header pins](http://www.adafruit.com/products/1540) to this Trio-mate connector; the PCB pins are too short to stick well on a breadboard (they're made to be soldered in)  
 * $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the keyboard plugs into an 8-pin Trio-mate socket. These come in `5-120628-8` locking and `5-520314-8` non-locking variants. Note that on most Wheelwriters, there are 7 extra pins on the right which uselessly loop back: just carefully cut them off (or use another full 15-pin socket).
   * These are produced by [TE Connectivity](http://www.te.com/catalog/pn/en/5-120628-8) and can be found on [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/5-520314-8/?qs=sGAEpiMZZMs7i6cT6ogu497nLt%252bdXnOsrQcigHqKGQA%3d), RS-Components, or [Master Components.](http://www.masterelectronics.com/te-connectivity-amp-brand/5-120628-8.html?p=10396912)
-  * Note that IBM XT or Terminal keyboards use .
 * **Electronics** - For quick and dirty prototyping, I first designed and debugged the setup on a solderless breadboard. Later on, I can use Adafruit's solder board, or I can get a PCB printed for $9 apiece.
   * $5 - **Breadboard** - A simple plastic setup where all the vertical wires are connected. Unfortunately, the Trio-mate connectors have very short header pins, so use some kind of IC Socket to raise them up.
     * $5 - **Adafruit PCB Breadboard** (Alternative) - A more permanent, thinner, professional looking PCB-style breadboard, where you solder in the wires. All the thin permanence of a PCB, with the freedom of a solderless breadboard.
@@ -128,6 +128,8 @@ Sense pins, 8 pin strip (1 = left most pin)
 7: F6
 8: F7
 ```
+
+Since the Teensy 2.0 is very short, some pins are placed in inconvenient locations. I simply solder a header pin pointing up, and use a F-M jumper pin to 
 
 ## Creating the Teensy Firmware
 
