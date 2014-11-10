@@ -46,3 +46,4 @@ Alternatively, if you are using a non-x86 host system, you can use DOSBox to run
 * Linux
 * Wii
 * [iPhone](https://itunes.apple.com/cg/app/idos/id377135644?mt=8)
+  * [Win98](http://bbs.feng.com/read-htm-tid-8563343.html)
