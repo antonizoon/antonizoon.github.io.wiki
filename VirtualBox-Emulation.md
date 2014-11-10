@@ -37,3 +37,12 @@ http://www.technical-assistance.co.uk/kb/usbmsd98.php
 ### CJK
 
 http://www.microsoft.com/en-us/download/details.aspx?id=17592
+
+## DOSBox Windows
+
+Alternatively, if you are using a non-x86 host system, you can use DOSBox to run windows. DOSBox supports a huge variety of consoles.
+
+* PSP
+* Linux
+* Wii
+* [iPhone](https://itunes.apple.com/cg/app/idos/id377135644?mt=8)
