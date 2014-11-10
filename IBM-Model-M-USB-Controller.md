@@ -37,7 +37,7 @@ Supported Models:
 
 ## How it works
 
-Basically, all we do is wire up the membrane to the Teensy. Then we upload Soarer's firmware and a custom configuration to the Teensy. Yes, that's all you need to do; the magic of the Arduino.
+Basically, all we do is wire up the membrane to the Teensy. Then we upload [Soarer's keyboard controller](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html) and a custom configuration to the Teensy. Yes, that's all you need to do; the magic of the Arduino.
 
 The membrane on the IBM Model M and Wheelwriter keyboards use [Flexible Flat Cables](http://en.wikipedia.org/wiki/Flexible_flat_cable) for output. They are `0.1 in (2.54 mm)` in spacing, perfect for breadboards or perf boards!)
 
@@ -134,10 +134,10 @@ Since the Teensy 2.0 is very short, some pins are placed in inconvenient locatio
 
 ## Creating the Teensy Firmware
 
-[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map for Soarer's Firmware here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). 
+[Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map for [Soarer's Firmware](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html) here](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033). 
 
 1. First, install the Teensy Loader, and check if you can load firmware to the Teensy.
-2. Next, download and extract a copy of [Soarer's Firmware.](http://deskthority.net/workshop-f7/xt-at-ps2-terminal-to-usb-converter-with-nkro-t2510.html)
+2. Next, download and extract a copy of [Soarer's Firmware.](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html)
 Just paste this as the configuration and go.
 
 ```c
