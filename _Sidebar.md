@@ -2,7 +2,7 @@
 
 ### Personal Groundbreaking Projects
 
-* [[Essential Maker Skills]]
+* [Essential Maker Skills](https://github.com/BASLQC/BASLQC/wiki/Essential-Maker-Skills)
 * [[Accurate Emulation Arcade]]
    * [[IBM Model M USB Controller]]
 
