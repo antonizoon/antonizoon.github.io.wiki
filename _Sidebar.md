@@ -21,6 +21,7 @@
 * [[HTC HD2]]
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
+* [[Compaq Pocket PC Keyboard]]
 
 ### Open-Source Hardware
 
