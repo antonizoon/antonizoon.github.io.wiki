@@ -27,6 +27,7 @@
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
 * [[Compaq Pocket PC Keyboard]]
+* [[Windows for DOSBox]]
 
 ### Open-Source Hardware
 
