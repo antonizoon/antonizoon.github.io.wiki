@@ -7,8 +7,8 @@ In order to store your torrents, you will need a large hard drive (1TB goes for 
 
 ---
 
-* **USB 2.0** (480Mbps) - The Raspberry Pi, and most other ARM boards only support USB 2.0. Should be good enough for a few 
-* **USB 3.0** (5Gbps) - There are a few special boards that support USB 3.0, which runs at high speed.
+* **USB 2.0** (480Mbps) - The Raspberry Pi, and most other ARM boards only support USB 2.0. Should have enough bandwidth for quite a few torrents.
+* **USB 3.0** (5Gbps) - There are a few special boards that support USB 3.0, which runs at very high speed.
 * **SATA III** - Using a direct SATA connection reduces overhead. Only a very small number of ARM boards support it.
 
 ### Filesystems to Use
