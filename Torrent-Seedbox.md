@@ -34,13 +34,13 @@ The `/dev/sda1` style relative `/etc/fstab` entry has the added benefit of mount
 
 The Raspberry Pi is a $35 computer that consumes less energy than a lightbulb. Great value for the small time torrenter.
 
-* [rutorrent (Automatic Script)](http://forum.xbian.org/thread-2037.html) - A handy WebUI for rtorrent, the most efficient torrent client for weaker devices. This automated script sets up everything you need in a flash, even Nginx.
+* [rutorrent (Automatic Script)](http://forum.xbian.org/thread-2037.html) - A handy WebUI for rtorrent, the most efficient torrent client for weaker devices. This automated script sets up everything you need in a flash, even Nginx. Make sure to make the necessary config changes. (we should probably modify it to prompt the user for config changes...)
   * [rutorrent (Manual Method)](https://docs.google.com/document/d/1yEunzA1DHaYake4jQYlgh4IPoxfcHP5CXLqQR_dSGHs/edit) - Manual method if you want to set it up on your own, with Apache or something.
 
 Downsides:
 
 * **Weak CPU and low RAM** - Obviously, we don't expect much from a motherboard designed to be used on a router. But it should be good enough for 10 concurrent torrents or so. Rtorrent is the most efficient client for weaker devices, so we recommend that. 
-  * Because of the Raspberry Pi's weak CPU, you must pause the torrent client before streaming or downloading any files. Running a media server while torrenting is totally out of the question.
+  * Because of the Raspberry Pi's weak CPU, running a media server while torrenting is totally out of the question. If you want the ability to run both XBMC and a torrent client, 
 * **USB 2.0 Storage only** - There is no option for high speed SATA or USB 3.0. Even the SDCard runs on a USB 2.0 Bus. If you only download a few torrents at a time, and at 1-5MB/s, this shouldn't be too problematic. But if you download a huge wave of torrents all at once, it might be better to look elsewhere.
 
 ### Install Raspbian
