@@ -1,8 +1,34 @@
+## Hard Drives
+
+In order to store your torrents, you will need a large hard drive (1TB goes for $50-60 these days). You can either:
+
+* **Buy a prebuilt external hard drive.** - These come in aesthetically appealing cases with USB3.0 (2.0 compatible) output built-in. If you have a new 
+* Grab a spare from a broken laptop/desktop and plug it into a SATA to USB2.0 or 3.0 adapter. Only worth it if you have a spare, it'
+
+---
+
+* **USB 2.0** (480Mbps) - The Raspberry Pi, and most other ARM boards only support USB 2.0. Should be good enough for a few 
+* **USB 3.0** (5Gbps) - There are a few special boards that support USB 3.0, which runs at high speed.
+* **SATA III** - Using a direct SATA connection reduces overhead. Only a very small number of ARM boards support it.
+
+### Filesystems to Use
+
+* **EXT4** - The best filesystem, performance-wise, since it is native to Linux. If you are going to use FTP/SSH to remotely access your files, (or you primarily use Linux), use this filesystem.
+* **NTFS** - Windows and Mac OS X don't have very good support for EXT4, so if you are going to physically access your hard drive with a USB cable, use NTFS. Unfortunately, NTFS-3G on Linux adds extra processing overhead, slowing down the Pi, so be aware.
+
+### Automatically Mount Hard Drive
+
+If you have no other hard disks (such as on the Raspberry Pi), add the following to `/etc/fstab` to automatically mount your hard disk. (make sure to `mkdir /mnt/usbdisk` as root)
+
+       /dev/sda1	/mnt/usbdisk	ext4	rw,defaults	0	0
+
+> **Note:** `/dev/sdX`, where the X refers to the order the hard drive was detected (a-z). The number after represents the partition. Thus, `/dev/sda1` means the first hard drive's first partition, so change it if necessary.
+
 ## Raspberry Pi
 
-The Raspberry Pi is a low cost computer that consumes less energy than a lightbulb.
+The Raspberry Pi is a $35 computer that consumes less energy than a lightbulb. Great value for the small time torrenter.
 
-* [rutorrent](https://docs.google.com/document/d/1yEunzA1DHaYake4jQYlgh4IPoxfcHP5CXLqQR_dSGHs/edit) - A WebUI for rtorrent, the most efficient torrent client for 
+* [rutorrent](https://docs.google.com/document/d/1yEunzA1DHaYake4jQYlgh4IPoxfcHP5CXLqQR_dSGHs/edit) - A WebUI for rtorrent, the most efficient torrent client for weaker devices.
 
 Downsides:
 
