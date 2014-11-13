@@ -9,6 +9,10 @@
    * [[IBM Model M USB Controller]]
 * [[IBM Wheelwriter PC Printer Option]]
 
+### Useful Tools
+
+* [[Torrent Seedbox]]
+
 ### Strange New Devices
 
 * [[Oculus Rift DK2]]
