@@ -18,9 +18,11 @@ In order to store your torrents, you will need a large hard drive (1TB goes for 
 
 ### Automatically Mount Hard Drive
 
+> **Note:** If you will use more than 1 hard disk, [follow these instructions instead.](http://elinux.org/RPi_Adding_USB_Drives#Robust_mounting_of_multiple_USB_flash_drives)
+
 If you have no other hard disks (such as on the Raspberry Pi), add something like the following to `/etc/fstab` to automatically mount your hard disk. (make sure to `mkdir /mnt/usbdisk` as root)
 
-> **Note:** Obviously, change `ext4` to `ntfs` if your hard disk uses that format instead.
+> **Note:** Obviously, change `ext4` to `ntfs` if your hard disk uses that filesystem.
 
        /dev/sda1	/mnt/usbdisk	ext4	rw,defaults	0	0
 
