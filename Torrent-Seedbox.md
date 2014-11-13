@@ -3,7 +3,7 @@
 In order to store your torrents, you will need a large hard drive (1TB goes for $50-60 these days). You can either:
 
 * **Buy a prebuilt external hard drive.** - These come in aesthetically appealing cases with USB3.0 (2.0 compatible) output built-in. If you have a new 
-* Grab a spare from a broken laptop/desktop and plug it into a SATA to USB2.0 or 3.0 adapter. Only worth it if you have a spare, it'
+* **Grab a spare drive** from a broken laptop/desktop and plug it into a **SATA to USB** (2.0/3.0) adapter. This is only worth it if you have a broken computer to spare.
 
 ---
 
@@ -28,6 +28,8 @@ If you have no other hard disks (such as on the Raspberry Pi), add something lik
 
 > **Note:** `/dev/sdX`, where the X refers to the order the hard drive was detected (a-z). The number after represents the partition. Thus, `/dev/sda1` means the first hard drive's first partition, so change it if necessary.
 
+The `/dev/sda1` style relative `/etc/fstab` entry has the added benefit of mounting whatever hard drive/USB disk is attached at boot. You're not limited to the original hard drive.
+
 ## Raspberry Pi
 
 The Raspberry Pi is a $35 computer that consumes less energy than a lightbulb. Great value for the small time torrenter.
@@ -38,3 +40,11 @@ Downsides:
 
 * **Weak CPU and low RAM** - Obviously, we don't expect much from a motherboard designed to be used on a router. But it should be good enough for 10 concurrent torrents or so. Rtorrent is the most efficient client for weaker devices, so we recommend that. 
 * **USB 2.0 Storage only** - There is no option for high speed SATA or USB 3.0. Even the SDCard runs on a USB 2.0 Bus. If you only download a few torrents at a time, and at 1-5MB/s, this shouldn't be too problematic. But if you download a huge wave of torrents all at once, it might be better to look elsewhere.
+
+### Install Raspbian
+
+### Set up SSH
+
+Chances are, you'd probably want to control and update your Raspberry Pi over the internet, instead of physically going to the Raspberry Pi and plugging in a keyboard and monitor. 
+
+SSH is an encrypted method of accessing your Linux server's console from anywhere in the world.
