@@ -40,6 +40,7 @@ The Raspberry Pi is a $35 computer that consumes less energy than a lightbulb. G
 Downsides:
 
 * **Weak CPU and low RAM** - Obviously, we don't expect much from a motherboard designed to be used on a router. But it should be good enough for 10 concurrent torrents or so. Rtorrent is the most efficient client for weaker devices, so we recommend that. 
+  * Because of the Raspberry Pi's weak CPU, you must pause the torrent client before streaming or downloading any files. Running a media server while torrenting is totally out of the question.
 * **USB 2.0 Storage only** - There is no option for high speed SATA or USB 3.0. Even the SDCard runs on a USB 2.0 Bus. If you only download a few torrents at a time, and at 1-5MB/s, this shouldn't be too problematic. But if you download a huge wave of torrents all at once, it might be better to look elsewhere.
 
 ### Install Raspbian
@@ -49,3 +50,9 @@ Downsides:
 Chances are, you'd probably want to control and update your Raspberry Pi over the internet, instead of physically going to the Raspberry Pi and plugging in a keyboard and monitor. 
 
 SSH is an encrypted method of accessing your Linux server's console from anywhere in the world.
+
+## ODROID XU3 Lite
+
+If you demand USB3.0, the ability to download huge waves of torrents, Quad-Core ARM CPU, all while running a streaming media server (like XBMC) at the same time; the ODROID XU3 Lite is for you. 
+
+It has the same Quad-Core Exynos processor as a Galaxy S4, but costs only $99.
