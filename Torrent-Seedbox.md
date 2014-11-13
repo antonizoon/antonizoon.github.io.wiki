@@ -34,7 +34,8 @@ The `/dev/sda1` style relative `/etc/fstab` entry has the added benefit of mount
 
 The Raspberry Pi is a $35 computer that consumes less energy than a lightbulb. Great value for the small time torrenter.
 
-* [rutorrent](https://docs.google.com/document/d/1yEunzA1DHaYake4jQYlgh4IPoxfcHP5CXLqQR_dSGHs/edit) - A WebUI for rtorrent, the most efficient torrent client for weaker devices.
+* [rutorrent (Automatic Script)](http://forum.xbian.org/thread-2037.html) - A handy WebUI for rtorrent, the most efficient torrent client for weaker devices. This automated script sets up everything you need in a flash, even Nginx.
+  * [rutorrent (Manual Method)](https://docs.google.com/document/d/1yEunzA1DHaYake4jQYlgh4IPoxfcHP5CXLqQR_dSGHs/edit) - Manual method if you want to set it up on your own, with Apache or something.
 
 Downsides:
 
