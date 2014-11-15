@@ -2,6 +2,8 @@
 
 ## LTO Tape Backup
 
+Store anywhere from 500GBs, or even 6.25 Terabytes of information on $25-50 tapes. A cheap data archival solution for video editors, webserver admins, or online archivists.
+
 ### Choosing an LTO Type
 
 Since LTO Drives were designed for the server market, you will not find one new in the consumer market; let alone at prices less than $100.
