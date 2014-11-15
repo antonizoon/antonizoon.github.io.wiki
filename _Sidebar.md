@@ -12,6 +12,7 @@
 ### Useful Tools
 
 * [[Torrent Seedbox]]
+* [[LTO Tape Backup]] - Store 500GBs, or even terabytes of information on $25 tapes. Great for video editors, webserver admins, or online archivists.
 
 ### Strange New Devices
 
