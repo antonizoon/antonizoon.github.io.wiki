@@ -12,6 +12,8 @@ Since LTO Drives were designed for the server market, you will not find one new 
 
 On the other hand, since organizations toss unending waves old electronics all the time; you can easily find an LTO-3 (400/600GB) tape drive for $50 on eBay, and even less at your local surplus store.
 
+Here's [a comparison chart.](http://www.maximummidrange.com/blog/lto-tape-comparison-charts/1883)
+
 ### Hooking up an LTO Drive
 
 Now that you have an LTO Drive and some tapes; you need to use special adapters and cables to hook it up to a typical computer.
