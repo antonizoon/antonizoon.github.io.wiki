@@ -10,7 +10,7 @@ Store anywhere from 500GBs, or even 6.25 Terabytes of information on $35 tapes. 
 
 Since LTO Drives were designed for the server market, it will be difficult to buy a drive as an individual; let alone at prices less than $100.
 
-On the other hand, since organizations toss unending waves old electronics all the time; you can easily find an LTO-3 (400/600GB) tape drive for $50 on eBay, and even less at your local surplus store.
+On the other hand, since organizations toss waves of old electronics all the time; you can easily find an LTO-3 (400/600GB) tape drive for $50 on eBay, and even less at your local surplus store.
 
 Here's [a comparison chart.](http://www.maximummidrange.com/blog/lto-tape-comparison-charts/1883)
 
