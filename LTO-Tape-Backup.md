@@ -24,3 +24,17 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
 * **Desktops**
   * SCSI
   * **SAS to PCI** - An expansion card that gives your computer the ability to use SAS drives.
+
+### Storing Data
+
+Now that your drive is set up, what format do you store data in?
+
+We strongly recommend that you use free open-source tools and filesystems, such as LTFS. Everything else costs thousands of dollars, and might not last as long as your tapes will.
+
+* LTFS
+
+### Tape Tips
+
+Remember that Tapes are a sequential access technology, unlike random-access hard drives. Therefore, tapes should be used for archival, not day-to-day usage. 
+
+You dump your massive files in, and put the tape on the shelf when it's full. If you ever need to access the files again (perhaps after your hard drive got corrupted, or just to look at previous records), that's when you reach for the tape.
