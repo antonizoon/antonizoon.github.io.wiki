@@ -22,6 +22,7 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
   * SCSI - Not sure how to interface with this
   * **SAS to Expresscard** - The most popular method
   * **SAS to Thunderbolt** - The fastest, easiest method.
+  * $3,500 - [MLogic MTape LTO-6](http://www.mlogic.com/products/mtape)
   * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
 * **Desktops**
   * SCSI
