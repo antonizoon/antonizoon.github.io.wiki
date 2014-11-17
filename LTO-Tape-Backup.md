@@ -16,7 +16,7 @@ Here's [a comparison chart.](http://www.maximummidrange.com/blog/lto-tape-compar
 
 ### Hooking up an LTO Drive
 
-Now that you have an LTO Drive and some tapes; you need to use special adapters and cables to hook it up to a typical computer.
+Now that you have an LTO Drive and some tapes; you need to use special adapters and cables to hook it up to a typical computer. Unfortunately, this can be somewhat [difficult.](http://www.larryjordan.biz/an-exercise-in-frustration/) But that's why this guide exists.
 
 * **Laptops** -
   * SCSI - Not sure how to interface with this
