@@ -21,6 +21,7 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
 * **Laptops** -
   * SCSI - Not sure how to interface with this
   * **SAS to Expresscard** - The fastest way 
+  * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
 * **Desktops**
   * SCSI
   * **SAS to PCI** - An expansion card that gives your computer the ability to use SAS drives.
