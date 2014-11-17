@@ -20,7 +20,8 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
 
 * **Laptops** -
   * SCSI - Not sure how to interface with this
-  * **SAS to Expresscard** - The fastest way 
+  * **SAS to Expresscard** - The most popular method
+  * **SAS to Thunderbolt** - The fastest, easiest method.
   * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
 * **Desktops**
   * SCSI
