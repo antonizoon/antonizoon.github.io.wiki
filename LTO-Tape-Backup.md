@@ -33,7 +33,9 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
   * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
 * **Desktops**
   * SCSI
-  * **SAS to PCI** - An expansion card that gives your computer the ability to use SAS drives.
+  * **SAS to PCI** - An expansion card that gives your computer the ability to use SAS drives
+
+And no, you can't just hook up [SAS to a SATA port.](http://serverfault.com/questions/510442/how-exactly-does-a-sas-sff-8087-breakout-cable-work-raid-connection-questions/510445#510445) They are different protocols.
 
 ### Storing Data
 
