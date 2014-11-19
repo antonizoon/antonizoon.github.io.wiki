@@ -25,6 +25,8 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
 
 * **Laptops** -
   * SCSI - Not sure how to interface with this
+  * **SAS to PCI** - [Info here?](http://blog.zorinaq.com/?e=10)
+    * PCI to Expresscard - PE4L costs $90. Usually meant for GPUs, but works for LTO tapes as well.
   * **SAS to Expresscard** - The most popular method. [Instructions here.](http://www.smallersystems.com/blog/2014/03/bridging-expresscard-pcie-lto/)
   * **SAS to Thunderbolt** - The fastest, easiest method.
   * $3,500 - [MLogic MTape LTO-6](http://www.mlogic.com/products/mtape)
