@@ -13,7 +13,9 @@ Since LTO Drives were designed for the server market, it will be difficult to bu
 On the other hand, since organizations toss waves of old electronics all the time; you can easily find an LTO-3 (400/600GB) tape drive for $50 on eBay, and even less at your local surplus store. This is more than enough for a small-time archivist, and you can upgrade anytime. So choose the LTO level that fits your needs:
 
 * **LTO-3** (400/600GB) - Costs around $50 used on eBay. You might need some SCSI to Expresscard/PCI Express/Thunderbolt adapters.
-* **LTO-6** (6.25TB) - Drives generally cost around $3,500 new, and tapes $50 each. You might be able to find one used for $400.
+* **LTO-4** (800GB) - Drives cost around $150-375 used.
+* **LTO-5** (1.5/3TB) - Drives cost around $1,000 used.
+* **LTO-6** (2.5/6.25TB) - Drives generally cost around $3,500 new, and tapes $50 each. You might be able to find one used for $400.
 
 Here's [a comparison chart.](http://www.maximummidrange.com/blog/lto-tape-comparison-charts/1883)
 
@@ -23,7 +25,7 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
 
 * **Laptops** -
   * SCSI - Not sure how to interface with this
-  * **SAS to Expresscard** - The most popular method
+  * **SAS to Expresscard** - The most popular method. [Instructions here.](http://www.smallersystems.com/blog/2014/03/bridging-expresscard-pcie-lto/)
   * **SAS to Thunderbolt** - The fastest, easiest method.
   * $3,500 - [MLogic MTape LTO-6](http://www.mlogic.com/products/mtape)
   * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
