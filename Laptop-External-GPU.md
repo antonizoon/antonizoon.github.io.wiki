@@ -3,7 +3,8 @@
 ### PCI Express Connection Board
 
 * **BPlus Tech** - A great Taiwanese company with strong connections to the eGPU community. It's $50 more than the usual Chinese adapters, but quality control is significantly better in our experience.
-  * $90 - [PE4C 2.1](http://www.hwtools.net/Adapter/PE4C%20V2.1.html)
+  * $90 - [PE4C 2.1](http://www.hwtools.net/Adapter/PE4C%20V2.1.html) - Full 16x slot for GPUs.
+  * $90 - PE4L 2.1 - Only a mini 4x slot, generally designed for PCI prototyping. You will need a riser for 16x GPUs.
 * **EXP GDC** - A decent choice for the modder on a budget, since these Chinese-made adapter cards are $50 less than the PE4C. But note the pros and cons (see comparison thread below).
 
 ---
@@ -14,10 +15,11 @@
 
 Finally, we get to the all-important connection method. 
 
-1. **Thunderbolt** - A Thunderbolt is a no hassle, direct PCI connection to the motherboard.
+1. **Thunderbolt** - A Thunderbolt is a no hassle, direct PCI connection to the motherboard. It has the highest performance of any connection method.
 2. **Expresscard** - An Expresscard is the second best method of PCI connection, though somewhat slower.
   * You need an Ivy/Sandy Bridge Intel CPU or better to use the Expresscard at decent performance.
-3. MiniPCIe - If your laptop doesn't even have an Expresscard, a more inconvenient method is to use MiniPCI.
+3. **MiniPCIe** - If your laptop doesn't even have an Expresscard, a more inconvenient method is to use MiniPCI.
+  * On the other hand, _if you want to drive two GPUs at the same time_ with your laptop, you will usually have to resort to the MiniPCIe slot. Though at that point, it's probably worth looking into desktop rigs.
 4. PCI Express - A PCI to PCI adapter? Seems useless, but it does have merit for desktops that are too small to fit a giant GPU and decent ATX power supply.
 
 ## ThinkPads
