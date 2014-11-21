@@ -12,19 +12,27 @@ Since LTO Drives were designed for the server market, it will be difficult to bu
 
 On the other hand, since organizations toss waves of old electronics all the time; you can easily find an LTO-3 (400/600GB) tape drive for $50 on eBay, and even less at your local surplus store. This is more than enough for a small-time archivist, and you can upgrade anytime. So choose the LTO level that fits your needs:
 
-* **LTO-3** (400/600GB) - Costs around $50 used on eBay. You might need some SCSI to Expresscard/PCI Express/Thunderbolt adapters.
-* **LTO-4** (800GB) - Drives cost around $150-375 used.
-* **LTO-5** (1.5/3TB) - Drives cost around $1,000 used.
-* **LTO-6** (2.5/6.25TB) - Drives generally cost around $3,500 new, and tapes $50 each. You might be able to find one used for $400.
+* **LTO-3** (400/600GB)
+  * Tapes: $15 each
+  * Drives: ~$50-80 (used)
+* **LTO-4** (800GB)
+  * Tapes: $20 each
+  * Drives: ~$150-375 (used)
+* **LTO-5** (1.5/3TB)
+  * Tapes: $30-40 each
+  * Drives: ~$300 (used), ~$1,000-2,000 (new)
+* **LTO-6** (2.5/6.25TB)
+  * Tapes: $50 each
+  * Drives: $500 (used), ~$3,500 (new)
 
 Here's [a comparison chart.](http://www.maximummidrange.com/blog/lto-tape-comparison-charts/1883)
 
 ### Hooking up an LTO Drive
 
-Now that you have an LTO Drive and some tapes; you need to use special adapters and cables to hook it up to a typical computer. Unfortunately, this can be somewhat [difficult.](http://www.larryjordan.biz/an-exercise-in-frustration/) But that's why this guide exists.
+Now that you have an LTO Drive and some tapes; you need to use special adapters and cables to hook it server-grade SAS to a typical computer. Unfortunately, this can be somewhat [difficult.](http://www.larryjordan.biz/an-exercise-in-frustration/) But that's why this guide exists.
 
 * **Laptops** -
-  * SCSI - Not sure how to interface with this
+  * SCSI - Not sure how to interface with this ancient protocol.
   * **SAS to PCI** - [Info here?](http://blog.zorinaq.com/?e=10)
     * PCI to Expresscard - PE4L costs $90. Usually meant for GPUs, but works for LTO tapes as well.
   * **SAS to Expresscard** - The most popular method. [Instructions here.](http://www.smallersystems.com/blog/2014/03/bridging-expresscard-pcie-lto/)
