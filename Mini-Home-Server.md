@@ -22,3 +22,5 @@ If you're looking for something more powerful than the Raspberry Pi, but under $
 ## Intel NUC
 
 The Intel Next Unit of Computing is the Cadillac of sub-$200 server boxes. If you need a powerful x86 home server with SATA support, this is the way to go.
+
+[Tutorial](https://tfmm.co/using-an-intel-nuc-to-build-ultimate-home-server/)
