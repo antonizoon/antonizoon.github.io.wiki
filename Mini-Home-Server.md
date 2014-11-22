@@ -1,3 +1,9 @@
+## Requirements
+
+* **Reliability** - The server has to remain online 24/7. If you're far away from your server, you're not going to be able to make physical repairs, so the board had better be reliable.
+* **High-speed Storage Options** - The main purpose of a server is to host files, so ideally, the hard drive should connect using SATA or USB 3.0.
+* **Low Power Usage** - It's just a home server, so you don't want to spend too much on electricity.
+
 ## Uses
 
 * **VPN** - A sort of upgraded, encrypted form of a proxy. Great for bypassing paywalls when you visit other countries, or just keeping your internet browsing and cookies safe from snoops.
