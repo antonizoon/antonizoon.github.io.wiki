@@ -13,7 +13,7 @@
 
 ## Raspberry Pi
 
-A $35 ARM board. Uses less power than a lightbulb.
+A $35 ARM board. Uses less power than a lightbulb. Unfortunately, it only uses a USB 2.0 bus, which can slow access speeds down quite a bit (especially torrents), so basic, low-traffic server tasks only.
 
 ## ODROID
 
