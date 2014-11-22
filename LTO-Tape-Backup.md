@@ -44,7 +44,7 @@ Now that you have an LTO Drive and some tapes; you need to use special adapters 
   * [Sal Guarisco's LTO Drive Connection System](http://www.larryjordan.biz/sal-guarisco-lto-drive/)
   * **SAS to PCI to PE4C Bridge** - [Info here?](http://blog.zorinaq.com/?e=10) If you happen to have a PE4C bridge from an eGPU, the best method is to grab one of the HP SmartArray desktop PCI cards and plug them into the Expresscard bridge. Otherwise, don't bother, a PE4C costs $90.
 * **Thunderbolt** - If you have a recent Macbook, a Mac Mini, or even some high-end gaming desktop motherboards, they all come with Intel Thunderbolt, a convenient PCIe plug.
-  * But if you don't need a whole desktop, get Intel's Thunderbolt-equipped NUC (`DC3217BY` for $225 kit, `D33217CK` for $140 board-only), a full Desktop on a chip+CPU. That specific motherboard has Thunderbolt.
+  * But if you don't need a whole desktop, get Intel's Thunderbolt-equipped **Next Unit of Computing** (`DC3217BY` for $225 kit, `D33217CK` for $140 board-only), a full Desktop on a chip+CPU. That specific motherboard has Thunderbolt.
   * **SAS to Thunderbolt** - The fastest, easiest method.
 
 And no, you can't just hook up [SAS to a SATA port.](http://serverfault.com/questions/510442/how-exactly-does-a-sas-sff-8087-breakout-cable-work-raid-connection-questions/510445#510445) They are different protocols.
