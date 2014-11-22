@@ -11,7 +11,7 @@
 
 ### Useful Tools
 
-* [[Multipurpose HTPC Server]]
+* [[Mini Home Server]]
 * [[Torrent Seedbox]]
 * [[LTO Tape Backup]]
 * [[Disc Backup]]
