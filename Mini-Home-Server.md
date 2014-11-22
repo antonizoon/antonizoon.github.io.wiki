@@ -1,9 +1,9 @@
 ## Uses
 
 * **VPN** - A sort of upgraded, encrypted form of a proxy. Great for bypassing paywalls when you visit other countries, or just keeping your internet browsing and cookies safe from snoops.
-* Media Streaming Server - Stream your videos, TV Shows, and movies anywhere in the world, or just anywhere in the house.
+* **Media Streaming Server** - Stream your videos, TV Shows, and movies anywhere in the world, or just anywhere in the house.
 * **Personal Cloud Storage** (File Server) - If you're away from the house often, want terabytes of cloud storage on the cheap, or just don't trust cloud providers; build your own personal cloud file server, so you can access any of your Terabytes of information anywhere in the world. No third-parties or service charges. 
-* [[Torrent Seedbox]] - Don't leave your laptop on all day. Have a server do the mundane work of torrenting for you. Also makes it possible to permanently seed torrents on the cheap.
+* **[[Torrent Seedbox]]** - Don't leave your laptop on all day. Have a server do the mundane work of torrenting for you. Also makes it possible to permanently seed torrents on the cheap.
 
 ## Raspberry Pi
 
