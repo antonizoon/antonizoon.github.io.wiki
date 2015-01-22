@@ -25,7 +25,7 @@ Farewell to Moot, it's been an incredible 12 years. And as 4chan inaugurates a b
 \#bringbacksnacks
 \#bringbackmoot
 
-![](http://imgur.com/7CxX4xn)
+![](http://imgur.com/7CxX4xn.png)
 
 ![](http://i.imgur.com/vZ0JyNS.png)
 
