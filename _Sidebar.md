@@ -2,6 +2,10 @@
 
 ## Blog Posts
 
+### News
+
+* [[Farewell to Moot]]
+
 ### Personal Groundbreaking Projects
 
 * [Essential Maker Skills](https://github.com/BASLQC/BASLQC/wiki/Essential-Maker-Skills)
