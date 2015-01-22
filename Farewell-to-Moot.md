@@ -25,6 +25,10 @@ Farewell to Moot, it's been an incredible 12 years. And as 4chan inaugurates a b
 \#bringbacksnacks
 \#bringbackmoot
 
+![](http://imgur.com/7CxX4xn)
+
+![](http://i.imgur.com/vZ0JyNS.png)
+
 ## Sources
 
 * [Techcrunch Interview with Moot](http://techcrunch.com/2015/01/21/farewell-sheriff/) - What’s kept me invested over the years is that when someone comes up to me on the street [who knows him from 4chan], every single intersection with someone face to face have been very positive. “Thank you for 4chan because it helped me in a certain time in my life. I was in high school, or in college, or after work and wanted to blow off steam.” I think it helped smooth over the peaks and valleys for people. It’s this comfortable, reliable place they could go to after they got home. It was a respite.
