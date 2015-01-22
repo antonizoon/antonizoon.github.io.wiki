@@ -14,11 +14,11 @@ Moot decided to make a comeback by creating Canv.as and
 
 In the 10th anniversary reunion of 4chan at AWA, 
 
-During GamerGate, anons were in high alert. They blamed Moot (along with the rest of the mods) for siding with SJWs and 
+During GamerGate, anons were in high alert. They blamed Moot (along with the rest of the mods) for siding with SJWs and even highlighted his personal life. (Cuckageddon)
 
 Christopher Poole noted that random people would often walk up to him with glee, barely have anything to say, and walk away in something that resembled disappointment. "It was like they expected shitting dick nipples or something." 
 
-We surmise that Poole, like many other public figures, was disillusioned by his apotheosis as the figurehead of 4chan, and felt that his own personal life would simply cause scandals on the site (like a girlfriend who happened to be aligned with feminist ideals). -->
+We surmise that Poole, like many other public figures, was disillusioned by his apotheosis as the figurehead of 4chan, and felt that his own personal life would cause scandals that may or may not have much to do with 4chan's policies (like his girlfriend who happened to be aligned with feminist ideals). -->
 
 Farewell to Moot, it's been an incredible 12 years. And as 4chan inaugurates a brand new era, good luck to all you anons.
 
