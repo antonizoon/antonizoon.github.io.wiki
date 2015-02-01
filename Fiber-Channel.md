@@ -1,4 +1,4 @@
-Fiber Channel is the server industry standard method for high speed, high reliability connections between servers and storage devices.
+Fiber Channel was the server industry standard method for high speed, high reliability connections between servers and storage devices. It was replaced with SAS, and devices can now be found at bargain basement prices.
 
 Fiber Channel Hard Drives can pump almost 1GiB per second, and are dirt cheap on eBay ($14 for 300GB). This makes it cheap and easy to create a extremely fast RAID setup.
 
@@ -32,6 +32,7 @@ The best way to use Fiber Channel Hard Disks is as a RAID setup with multiple di
 
 ## Sources
 
+* [Phfactor - Intro to Fiber Channel](https://www.phfactor.net/fc/intro.html)
 * [Tom's Hardware - Fiber Channel Disk Setup](http://www.tomshardware.com/forum/256309-32-fibre-channel-disk-setup)
 * [Seagate - How do I connect a Fiber Channel HDD to my Desktop PC?](http://knowledge.seagate.com/articles/en_US/FAQ/194055en?language=en-em)
 * [Tom's Hardware - What is a Fiber Channel HDD?](http://www.tomshardware.com/forum/71791-28-what-fiber-channel)
