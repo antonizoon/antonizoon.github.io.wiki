@@ -22,7 +22,7 @@ Despite their extremely high performance (1GB per second), Fiber Channel Hard dr
 
 One major downside is that while desktop drives use only 7 watts, Fiber Channel Drives can use 15-20 watts apiece. Thus, while these hard drives are great for high performance server applications, it's not for everyone.
 
-We recommend using it as a RAID backup system (4-8 drives) that stays turned off until you need it. That way, it isn't sucking up power until it has to be used.
+We recommend using it as a very fast RAID backup system (4-8 drives) that stays turned off until you need it. That way, it isn't sucking up power until it has to be used.
 
 ## Sources
 
