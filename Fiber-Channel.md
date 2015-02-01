@@ -1,6 +1,6 @@
 Fiber Channel is the server industry standard method for high speed, high reliability connections between servers and storage devices.
 
-Fiber Channel Hard Drives can pump almost 1GB per second, and are dirt cheap on eBay ($14 for 300GB). This makes it cheap and easy to create a RAID setup.
+Fiber Channel Hard Drives can pump almost 1GiB per second, and are dirt cheap on eBay ($14 for 300GB). This makes it cheap and easy to create a extremely fast RAID setup.
 
 However, connecting a Fiber Channel device to a desktop computer can be a challenge, but it's not impossible and it probably shouldn't be too costly.
 
@@ -26,5 +26,6 @@ We recommend using it as a very fast RAID backup system (4-8 drives) that stays 
 
 ## Sources
 
+* [Seagate - How do I connect a Fiber Channel HDD to my Desktop PC?](http://knowledge.seagate.com/articles/en_US/FAQ/194055en?language=en-em)
 * [Tom's Hardware - What is a Fiber Channel HDD?](http://www.tomshardware.com/forum/71791-28-what-fiber-channel)
 * [StorageReview Forums - Home Server using Fiber Channel](http://forums.storagereview.com/index.php/topic/28442-home-server-using-fiber-channel/)
