@@ -32,6 +32,7 @@ The best way to use Fiber Channel Hard Disks is as a RAID setup with multiple di
 
 ## Sources
 
+* [Tom's Hardware - Fiber Channel Disk Setup](http://www.tomshardware.com/forum/256309-32-fibre-channel-disk-setup)
 * [Seagate - How do I connect a Fiber Channel HDD to my Desktop PC?](http://knowledge.seagate.com/articles/en_US/FAQ/194055en?language=en-em)
 * [Tom's Hardware - What is a Fiber Channel HDD?](http://www.tomshardware.com/forum/71791-28-what-fiber-channel)
 * [StorageReview Forums - Home Server using Fiber Channel](http://forums.storagereview.com/index.php/topic/28442-home-server-using-fiber-channel/)
