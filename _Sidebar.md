@@ -38,6 +38,10 @@
 * [[Compaq Pocket PC Keyboard]]
 * [[Windows for DOSBox]]
 
+### Refurb Log
+
+* [[***REMOVED***]]
+
 ### Open-Source Hardware
 
 * Libreboot/Coreboot
