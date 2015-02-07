@@ -23,13 +23,13 @@
 
 ### Strange New Devices
 
+* [[Viper4Android]]
 * [[Oculus Rift DK2]]
   * Kinect + Oculus Rift
 
 ### Devices that Time Forgot
 
 * [[Nokia Lumia 1020]]
-* [[Viper4Android]]
 * [[Wolfson DAC]]
 * [[OpenPandora]]
 * [[HTC HD2]]
