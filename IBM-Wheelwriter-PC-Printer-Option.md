@@ -33,7 +33,7 @@ Most Wheelwriter models support the Printer Option expansion (check the Lexmark 
 
 ### Connecting the PC to the Printer
 
-This printer card has a strange DB37 printer port that is much larger than the usual 25-pin version. You need an [Amphenol DB37 (aka DC37) Cable](http://smile.amazon.com/Amphenol-CS-DSDMDB37MF-002-5-37-Pin-Deluxe-Shielded/dp/B00O073RCW/ref=sr_1_4?ie=UTF8&qid=1423923346&sr=8-4&keywords=37+d-sub), as well as a DOS? computer with a serial port that can accept D-Sub cables of that size (maybe we could fit it to an Arduino or Raspberry Pi via DB37 Breakout Boards?).
+This printer card has a strange DB37 printer port that is much larger than the usual 25-pin version. [You need a DB37](http://smile.amazon.com/C2G-Cables-Female-Extension-Meters/dp/B0002J1IS2) (aka DC37) [Cable](http://smile.amazon.com/Amphenol-CS-DSDMDB37MF-002-5-37-Pin-Deluxe-Shielded/dp/B00O073RCW/ref=sr_1_4?ie=UTF8&qid=1423923346&sr=8-4&keywords=37+d-sub), as well as a DOS? computer with a serial port that can accept D-Sub cables of that size (maybe we could fit it to an Arduino or Raspberry Pi via DB37 Breakout Boards?).
 
 ### Photos (Large PC Printer Option)
 
