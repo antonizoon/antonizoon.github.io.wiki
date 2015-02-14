@@ -31,6 +31,10 @@ Most Wheelwriter models support the Printer Option expansion (check the Lexmark 
 * **1432108** - `EC-532698` - `GCA 02-64` - Some kind of jumper cable, with 6-pin sockets, four of them.
 * **Two Mounting Brackets** - Two ABS plastic, custom-made mounting brackets. If you need them, I can try to design a model to print on a 3D Printer.
 
+### Connecting the PC to the Printer
+
+This printer card has a strange DB37 printer port that is much larger than the usual 25-pin version. You need an [Amphenol DB37 (aka DC37) Cable](http://smile.amazon.com/Amphenol-CS-DSDMDB37MF-002-5-37-Pin-Deluxe-Shielded/dp/B00O073RCW/ref=sr_1_4?ie=UTF8&qid=1423923346&sr=8-4&keywords=37+d-sub), as well as a DOS? computer with a serial port that can accept D-Sub cables of that size (maybe we could fit it to an Arduino or Raspberry Pi via DB37 Breakout Boards?).
+
 ### Photos (Large PC Printer Option)
 
 > **Notice:** If anyone happens to have the small PC Printer Option, please edit this wiki and post photos and installation instructions (if you have them)! Thanks.
