@@ -12,7 +12,7 @@ The PC Printer Option allows you to use the Wheelwriter as a generic DOS daisywh
 
 Generally, the good ol' PostScript Daisywheel printer drivers on DOS and Linux should work fine.
 
-Unfortunately, the [[PC Printer Option|IBM Wheelwriter PC Printer Option]] installed was very expensive back in their day, though they did sometimes come as default with the more expensive Wheelwriter 3000 or 5000 models. 
+Unfortunately, the [[PC Printer Option|IBM Wheelwriter PC Printer Option]] installed was very expensive and rare back in their day, though they did sometimes come as default with the more expensive Wheelwriter 3000 or 5000 models. 
 
 But someone who is handy with an Arduino might be able to create an emulated alternative, or even an improved version.
 
@@ -33,7 +33,9 @@ Most Wheelwriter models support the Printer Option expansion (check the Lexmark 
 
 ### Connecting the PC to the Printer
 
-This printer card has a strange DB37 printer port that is much larger than the usual 25-pin version. [You need a DB37](http://smile.amazon.com/C2G-Cables-Female-Extension-Meters/dp/B0002J1IS2) (aka DC37) [Cable](http://smile.amazon.com/Amphenol-CS-DSDMDB37MF-002-5-37-Pin-Deluxe-Shielded/dp/B00O073RCW/ref=sr_1_4?ie=UTF8&qid=1423923346&sr=8-4&keywords=37+d-sub), as well as a DOS? computer with a serial port that can accept D-Sub cables of that size (maybe we could fit it to an Arduino or Raspberry Pi via DB37 Breakout Boards?).
+This printer card has a strange DB37 printer port that is much larger than the usual 25-pin version. [You need a DB37](http://smile.amazon.com/C2G-Cables-Female-Extension-Meters/dp/B0002J1IS2) (aka DC37) [Cable](http://smile.amazon.com/Amphenol-CS-DSDMDB37MF-002-5-37-Pin-Deluxe-Shielded/dp/B00O073RCW/ref=sr_1_4?ie=UTF8&qid=1423923346&sr=8-4&keywords=37+d-sub). 
+
+You will also need a computer with a serial port that can accept D-Sub cables of that size, such as [the IBM 5150](http://classiccmp.org/dunfield/pc/h/pc5150bk.jpg) or it's many clones. (maybe we could instead fit it to an Arduino or Raspberry Pi via DB37 Breakout Boards?).
 
 ### Photos (Large PC Printer Option)
 
@@ -54,3 +56,7 @@ It's just a matter of connecting a few pins and cables. Of course, it has to be 
 Since these PC Printer Option cards are rare, and rare Parallel ports with DOS is a pain to use; 
 
 The expansion card looks pretty complex, so it might be a bit of a challenge to figure out how it works, let alone create an alternative. 
+
+## Sources
+
+* [CNet Forums - Need Help Installing a Daisywheel Printer](http://forums.cnet.com/7723-6122_102-122782/need-help-installing-a-daisy-wheel-printer/)
