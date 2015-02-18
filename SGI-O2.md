@@ -1,0 +1,19 @@
+Back in the 1990s, Silicon Graphics made the ultimate supercomputer workstations. These powerful beasts could pump out amazing 3D CGI, and were immortalized by it's use in Hollywood (as shown in Jurassic Park's UNIX System...). And yes, SGI IRIX really did have that 3D filesystem UI.
+
+However, while it rested on it's laurels, SGI was quickly getting outpaced by plain ol' PC graphics cards, which were significantly cheaper and held a vibrant game development community.
+
+## Nekochan
+
+The most important community to SGI collectors and enthusiasts is Nekochan, which still maintains a repository of good ol' SGI freeware for download, as well as a comprehensive wiki.
+
+## SGI O2
+
+The SGI O2 is the best place for a beginner to start, since it has VGA output and other nice modern goodies.
+
+### Hard Drive
+
+The SGI O2 uses a 80-pin SCA SCSI hotswappable Drive, no more than 1" thick.
+
+Nowadays, even the largest and fastest 300GB 15K SCSI Drives are dirt cheap at $10-20 apiece. Just go to the SCSI drive list and check for the model number on eBay.
+
+* [SGIDepot - Recommended SCSI Drives](http://www.sgidepot.co.uk/sgidepot/scsiitems.html) - [Archive](https://archive.today/bNTct)
