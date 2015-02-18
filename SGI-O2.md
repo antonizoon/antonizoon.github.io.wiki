@@ -24,6 +24,6 @@ If you're not keen on installing IRIX again, or don't know which SCA SCSI Drive 
 
 ### Installing IRIX 6.5
 
-You'll probably want to reinstall IRIX 6.5 from scratch, especially since it's a must if you're installing a new hard drive. You can probably find the discs on eBay for around $40, or find it through torrents.
+You'll probably want to reinstall IRIX 6.5 from scratch, especially since it's a must if you're installing a new hard drive. You can probably find the discs on eBay for around $40, or burn the discs [from torrents.](https://thepiratebay.se/torrent/6191374/IRIX%206.5.30)
 
 * [Andrew Hazelden's Blog - Installing IRIX 6.5 on an SGI O2](http://www.andrewhazelden.com/blog/2010/07/installing-irix-6-5-on-an-sgi-o2/)
