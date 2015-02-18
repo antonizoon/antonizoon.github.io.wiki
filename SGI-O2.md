@@ -24,7 +24,7 @@ If you're not keen on installing IRIX again, or don't know which SCA SCSI Drive 
 
 ### Disc Drive
 
-The default Toshiba CD-ROM Drive was infamous for spitting a small plastic cog out, and refusing to open. [It's possible to fix it](http://www.nekochan.net/wiki/SGI_O2#CD-ROM), though you're better off replacing it with the Toshiba SD-M1401 SCSI DVD-ROM drive.
+The default Toshiba CD-ROM Drive was infamous for spitting a small plastic cog out, and refusing to open. [It's possible to fix it](http://www.nekochan.net/wiki/SGI_O2#CD-ROM), but you're better off replacing it with the Toshiba SD-M1401 SCSI DVD-ROM drive.
 
 There's a Disc Drive replacement guide at [the bottom of this guide.](http://www.sgistuff.net/hardware/systems/o2.html#)
 
