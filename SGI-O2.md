@@ -26,6 +26,8 @@ If you're not keen on installing IRIX again, or don't know which SCA SCSI Drive 
 
 The default Toshiba CD-ROM Drive was infamous for spitting a small plastic cog out, and refusing to open. [It's possible to fix it](http://www.nekochan.net/wiki/SGI_O2#CD-ROM), though you're better off replacing it with a decent SCSI DVD-ROM Drive.
 
+There's a Disc Drive replacement guide at [the bottom of this guide.](http://www.sgistuff.net/hardware/systems/o2.html#)
+
 ### Installing IRIX 6.5
 
 You'll probably want to reinstall IRIX 6.5 from scratch, especially since it's a must if you're installing a new hard drive. You can probably find the discs on eBay for around $40, or burn the discs [from torrents.](https://thepiratebay.se/torrent/6191374/IRIX%206.5.30)
