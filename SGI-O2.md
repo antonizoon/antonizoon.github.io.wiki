@@ -10,6 +10,8 @@ The most important community to SGI collectors and enthusiasts is Nekochan, whic
 
 The SGI O2 is the best place for a beginner to start, since it has VGA output and other nice modern goodies.
 
+I found one at the scrapyard for just $2, and couldn't resist taking it home to try it out. It was in piss poor condition with paint all over it (and brittle plastic), but at least it booted up.
+
 ### Hard Drive
 
 The SGI O2 uses a 80-pin SCA SCSI hotswappable Drive, no more than 1" thick.
