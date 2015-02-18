@@ -19,3 +19,9 @@ The SGI O2 uses a 80-pin SCA SCSI hotswappable Drive, no more than 1" thick.
 Nowadays, even the largest and fastest 300GB 15K SCSI Drives are dirt cheap at $10-20 apiece. Just go to the SCSI drive list and check for the model number on eBay.
 
 * [SGIDepot - Recommended SCSI Drives](http://www.sgidepot.co.uk/sgidepot/scsiitems.html) - [Archive](https://archive.today/bNTct)
+
+### Installing IRIX 6.5
+
+You'll probably want to reinstall IRIX 6.5 from scratch, especially since it's a must if you're installing a new hard drive. You can probably find the discs on eBay for around $40, or find it through torrents.
+
+* [Andrew Hazelden's Blog - Installing IRIX 6.5 on an SGI O2](http://www.andrewhazelden.com/blog/2010/07/installing-irix-6-5-on-an-sgi-o2/)
