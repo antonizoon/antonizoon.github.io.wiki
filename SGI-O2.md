@@ -20,6 +20,8 @@ Nowadays, even the largest and fastest 300GB 15K SCSI Drives are dirt cheap at $
 
 * [SGIDepot - Recommended SCSI Drives](http://www.sgidepot.co.uk/sgidepot/scsiitems.html) - [Archive](https://archive.today/bNTct)
 
+If you're not keen on installing IRIX again, or don't know which SCA SCSI Drive to look for, you can buy [pre-loaded IRIX 6.5 hard drives from this eBay seller.](http://www.ebay.com/itm/SGI-Silicon-Graphics-O2-Refurbished-2GB-Hard-Drive-IRIX-6-5-O2-O2-Plug-Play-/161575981686?pt=LH_DefaultDomain_0&hash=item259eadd276)
+
 ### Installing IRIX 6.5
 
 You'll probably want to reinstall IRIX 6.5 from scratch, especially since it's a must if you're installing a new hard drive. You can probably find the discs on eBay for around $40, or find it through torrents.
