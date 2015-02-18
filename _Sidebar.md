@@ -36,6 +36,7 @@
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
 * [[Compaq Pocket PC Keyboard]]
+* [[SGI O2]]
 * [[Windows for DOSBox]]
 
 ### Refurb Log
