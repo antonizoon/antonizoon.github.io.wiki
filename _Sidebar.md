@@ -36,7 +36,6 @@
 * [[Nokia N900]]
 * [[Sony Ericsson]] Series
 * [[Compaq Pocket PC Keyboard]]
-* [[SGI O2]]
 * [[Windows for DOSBox]]
 
 ### Refurb Log
@@ -57,6 +56,7 @@
 * [[Amiga]]
 * [[IBM Wheelwriter 1000]]
 * [[IBM Model M]]
+* [[SGI O2]]
 * [[Retro Gaming CRT]]
 * [[VirtualBox Emulation]]
 
