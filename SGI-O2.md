@@ -24,7 +24,9 @@ If you're not keen on installing IRIX again, or don't know which SCA SCSI Drive 
 
 ### Disc Drive
 
-The default Toshiba CD-ROM Drive was infamous for spitting a small plastic cog out, and refusing to open. [It's possible to fix it](http://www.nekochan.net/wiki/SGI_O2#CD-ROM), but you're better off replacing it with the Toshiba SD-M1401 SCSI DVD-ROM drive.
+The default Toshiba CD-ROM Drive was infamous for spitting a small plastic cog out, and refusing to open. 
+
+[It's possible to fix it](http://www.nekochan.net/wiki/SGI_O2#CD-ROM), but you're better off replacing it with the Toshiba SD-M1401 SCSI DVD-ROM drive (common drive used on O2+). The [Toshiba SCSI Disc Drives](http://arstechnica.com/civis/viewtopic.php?f=16&t=221083) are [the only ones known to have the correct lip to fit the O2's drive cover.](http://arstechnica.com/civis/viewtopic.php?f=16&t=445103)
 
 There's a Disc Drive replacement guide at [the bottom of this guide.](http://www.sgistuff.net/hardware/systems/o2.html#)
 
