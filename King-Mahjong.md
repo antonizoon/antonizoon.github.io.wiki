@@ -4,6 +4,8 @@ The thing that really makes something transcend... into a work of art, is it's a
 
 This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 4 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. Even if it was just snippets of responses (Pong! Fa Chai! Fang Chiang!), it really gave me the feeling that I was at the table.
 
+> It also had some weird satanic pentagram and ram's skull atop... weird, maybe it's just to look totally metal.
+
 And the music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
 
 Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it here for your listening pleasure.
