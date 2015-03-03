@@ -141,6 +141,12 @@ Instead, I resorted to the brute-force method: I ran the game and recorded the m
 
 But eventually, I managed to match duplicate waveforms, eliminate the ones with bad audio pops, and narrow it down to 7 files. Here it is, in lossless FLAC Format: [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
+## Taiwan Computer Scene
+
+Taiwan seems to have had a vibrant computer scene, but it is long gone now. I have no idea how to even start recovering that point of history, since I can barely read Mandarin, the people have dispersed, and the servers and BBS systems have shut down decades ago.
+
+* **Weird Taiwanese Otome Game** - An Otome game made by Taiwanese devs in the Japanese style of the 1990s happens to be in the desk drawer of my grandpa's old house. Not sure exactly why he, or my uncle would have bought it, but it appears to be a puzzle game of some kind. The dated style repelled me away from it, but I deeply regret not grabbing it now: It's a pretty unique treasure from a bygone era.
+
 ## Sources
 
 * [Pamirs Product Page](https://web.archive.org/web/20011023173919/http://www.pamirs.com.tw/Product.htm)
