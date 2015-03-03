@@ -1,4 +1,4 @@
-When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong game. It was made by Pamirs Corp in 2001, and known as 至尊麻將. This was amazing to me, and I had not seen anything like it.
+When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong game. It was made by Pamirs Corp in 2001, and known as 至尊麻將. This was amazing to me, and I had not seen anything like it. I would sit next to them and watch them play for hours.
 
 The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
 
