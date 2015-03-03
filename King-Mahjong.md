@@ -2,7 +2,9 @@ When I was young, I noticed my grandmother would play this interesting Taiwanese
 
 The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
 
-This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 4 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. Even if it was just snippets of responses (Pong! Fa Chai! Fang Chiang!), it really gave me the feeling that I was at the table.
+This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 4 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. 
+
+Even if it was just snippets of responses (Pong! Fa Chai! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
 
 > It also had some weird satanic pentagram and ram's skull atop on the multiplayer InterCab board... weird, maybe it's just to look totally metal.
 
