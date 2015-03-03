@@ -30,9 +30,7 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 
 第三波資訊股份有限公司 總經銷
 
-從今天起打麻將不再怕三缺一
-
-全國第一套完全模擬真實麻將規則的遊戲。
+**從今天起打麻將不再怕三缺一全國第一套完全模擬真實麻將規則的遊戲。**
 
 實現網路休閒生活的理想─ 遊樂場就在你家。
 
@@ -80,11 +78,34 @@ Also, it has some kind of curious anti-piracy feature which requires some kind o
 
 Thankfully, the computer I used to play this game and the disc is still at my old house. One day, when I make it back to my old house, I'll make a direct ISO image of the original disc.
 
+Here's a list of steps you must do (for Windows XP):
+
+1. Install a Disc Drive emulator, such as WinCDEmu.
+2. Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
+3. Under Advanced, set the encoding to Chinese (Taiwan).
+4. Download and mount [KingMahjong.iso.](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
+5. An autoplay program splashscreen will appear. Click the first option to install the game.
+6. Click the second option to install DirectX.
+
 ## Conversion 
 
 In order to make this game work for the rest of time, I'm trying to convert the assets into a Python game engine. Perhaps with It's simple enough, since all the sound files are just wavs, and the graphics are all in one nice bitmap. It's more about whether I have the patience to do it. 
 
 Someday, I will. It will at least be a great present to my grandparents.
+
+### Game Logic
+
+The game logic is no different from any Mahjong game that I remember, so this is no difficulty. Just grab an existing Python-based Mahjong game and expand off of it.
+
+### Game Art
+
+The art, the game board is all encased in bitmaps.
+
+### Dialogue
+
+All the dialogue and sound effects and recorded as short WAVs, labeled in English, thankfully. Though there are a ton of them, but that's what makes it fun.
+
+It can be 
 
 ### Extracting the Music
 
@@ -92,7 +113,7 @@ The only hurdle I had to face was to extract the music. I could not find the mus
 
 Instead, I resorted to the brute-force method: I ran the game and recorded the music straight off of the PC speakers, using Audacity. It wasn't pretty, and since each piece of music played in a random order, it took a while to grab them all.
 
-But eventually, I managed to match duplicate waveforms, eliminate the ones with bad audio pops, and narrow it down to 7 files. Here it is: (need to post to YouTube)
+But eventually, I managed to match duplicate waveforms, eliminate the ones with bad audio pops, and narrow it down to 7 files. Here it is, in lossless FLAC Format: [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
 ## Sources
 
