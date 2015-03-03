@@ -6,7 +6,7 @@ This game was more than just a typical Mahjong game. It was an immersion in the 
 
 And the music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
 
-Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output to a 
+Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it to YouTube for your listening pleasure.
 
 ## Pamirs Description
 
@@ -34,7 +34,9 @@ Someday, I will. It will at least be a great present to my grandparents.
 
 The only hurdle I had to face was to extract the music. I could not find the music files anywhere on the ISO, though I saw tons of .wav files. The music must have been generated MIDIs, hidden somewhere deep in a .exe file.
 
-Instead, I resorted to the brute-force method: I ran the game and recorded straight off of the PC speakers.
+Instead, I resorted to the brute-force method: I ran the game and recorded the music straight off of the PC speakers, using Audacity. It wasn't pretty, and since each piece of music played in a random order, it took a while to grab them all.
+
+But eventually, I managed to match duplicate waveforms, eliminate the ones with bad audio pops, and narrow it down to 7 files. Here it is: (need to post to YouTube)
 
 ## Sources
 
