@@ -2,7 +2,7 @@ When I was young, I noticed my grandmother would play this interesting Taiwanese
 
 The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
 
-This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 4 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. 
+This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 11 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. 
 
 Even if it was just snippets of responses (Pong! Fa Chai! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
 
@@ -107,9 +107,28 @@ The art, the game board is all encased in bitmaps, with pink for transparency. T
 
 ### Dialogue
 
-All the dialogue and sound effects and recorded as short WAVs, labeled in English, thankfully. Though there are a ton of them, but that's what makes it fun.
+All the dialogue and sound effects and recorded as short WAVs, labeled in English, thankfully. Though there are a ton of them, but they all follow a standard format, and that's what makes it fun.
 
-It can be 
+The `MAJ.INI` file shows exactly which characters there are, and what each sound clip is.
+
+```
+SOUND0=菜      鳥[男聲國語]
+SOUND1=溫柔淑女[女聲客家]
+SOUND2=慧黠少女[女聲台語]
+SOUND3=可愛少女[女聲國語]
+SOUND4=場中老手[男聲客家]
+SOUND5=職業賭徒[男聲台語]
+SOUND6=痞      子[男聲台語]
+SOUND7=溫柔淑女[女聲國語]
+SOUND8=臭  屁  王[男聲國語]
+SOUND9=女中豪傑[女聲台語]
+SOUND10=女中豪傑[女聲國語]
+SOUND11=新好男人[男聲台語]
+```
+
+---
+
+* [MAJ.INI](http://pastebin.com/ZAT01cfM)
 
 ### Extracting the Music
 
