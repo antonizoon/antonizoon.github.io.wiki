@@ -6,7 +6,10 @@ This game was more than just a typical Mahjong game. It was an immersion in the 
 
 And the music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
 
-Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it to YouTube for your listening pleasure.
+Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it here for your listening pleasure.
+
+* [Original Game Download](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
+* [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
 ## Pamirs Description
 
@@ -16,17 +19,70 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 
 一個站在玩家角度思考所製作的麻將遊戲。
 
+### 
+
+* 產品名稱：至尊麻將
+* 產品類型：益智類，支援網際網路多人連線
+* 操作環境：視窗98、95中文版
+* 建議售價：NT$ 299
+
+帕米爾資訊股份有限公司 製作、發行
+
+第三波資訊股份有限公司 總經銷
+
+從今天起打麻將不再怕三缺一
+
+全國第一套完全模擬真實麻將規則的遊戲。
+
+實現網路休閒生活的理想─ 遊樂場就在你家。
+
+擺脫時間與空間的限制,提高遊戲的人性化。
+
+讓您一圓網際雀戰的美夢、牌技精進、不再是牌桌上的菜鳥，
+
+從走進遊樂場開始，你可以完全自主的選擇牌友。
+
+### 玩家們都知道
+
+打敗電腦對手，不算大師
+
+節錄的麻將規則，不算正宗
+
+複雜的上網動作，不算真連線
+
+沒有支援DirectX，不算真正流暢
+
+不能在牌桌上互相叫陣，不算真語音
+
+ 
+
+### 特點
+
+完整的麻將規則(正統台灣十六張麻將)
+
+單人 / Internet 網路連線模式
+
+全程語音及語音叫陣功能
+
+完全支援 Direct X
+
+支援網際遊樂場﹝InterCab﹞，提供一個穩定快速的網路環境
+
 * [Pamirs King Mahjong](https://web.archive.org/web/20011026081958/http://www.pamirs.com.tw/Product_kingmaj.htm)
 
 ## Running on Windows
 
-Unfortunately, running this game on modern Windows is a pain. For one, it's a Windows 9x game, which causes all sorts of issues and  It doesn't function on Windows XP SP3 due to some kind of changes.
+Here is [the actual game.](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
 
-Also, it has some kind of curious 
+Unfortunately, running this game on Windows is a pain. For one, it's a Windows 9x DirectX game, which is a difficult system to emulate and causes all sorts of compatibility issues with newer systems. It doesn't function on Windows XP SP3 or FLP, but I remember that it worked fine on SP2.
+
+Also, it has some kind of curious anti-piracy feature which requires some kind of property of the original CD-ROM inserted to play correctly, so as to thwart file-sharers that copy it straight off the disc (perhaps a hidden file or whatnot that doesn't get copied over?). This is a major oversight when I grabbed the files straight off the disc instead of making an ISO.
+
+Thankfully, the computer I used to play this game and the disc is still at my old house. One day, when I make it back to my old house, I'll make a direct ISO image of the original disc.
 
 ## Conversion 
 
-In order to make this game work for the rest of time, I'm trying to convert the assets into a Python game engine. It's simple enough, since all the sound files are just wavs, and the graphics are all in one nice bitmap. It's more about whether I have the patience to do it. 
+In order to make this game work for the rest of time, I'm trying to convert the assets into a Python game engine. Perhaps with It's simple enough, since all the sound files are just wavs, and the graphics are all in one nice bitmap. It's more about whether I have the patience to do it. 
 
 Someday, I will. It will at least be a great present to my grandparents.
 
