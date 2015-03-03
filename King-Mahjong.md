@@ -1,4 +1,4 @@
-When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong game. This was amazing to me, and I had not seen anything like it.
+When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong game. It was made by Pamirs Corp in 2001, and known as 至尊麻將. This was amazing to me, and I had not seen anything like it.
 
 The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
 
@@ -17,7 +17,7 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 
 ## Pamirs Description
 
-至尊麻將
+### 至尊麻將
 
 全國第一套完全模擬真實麻將規則的遊戲。
 
