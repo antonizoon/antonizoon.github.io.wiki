@@ -98,9 +98,20 @@ In order to make this game work for the rest of time, I'm trying to convert the 
 
 Someday, I will. It will at least be a great present to my grandparents.
 
+The first thing to do is to create a conversion script that grabs and converts proprietary files from the original disc (because it is still copywrited, even if it is an ancient game). In the future, it would be better to try and create our own voicebanks (I can ask my family) and game assets. 
+
+1. (DONE) Extract Music from PC Speakers.
+  * Some advanced haxx may be necessary to grab the original MIDI from within the game files. Way beyond my level, so I provide [pre-extracted music data here.](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
+  * I might want to create a remixed MIDI edition using a modern synthesizer: which I could then make open source.
+2. Convert Bitmaps into Transparent PNG, probably using ImageMagick.
+  * The Bitmaps, instead of using alpha channels for transparency, uses hot pink colors just like any DOS game assets.
+  * It might be a better idea to find new open-source Mahjong sets.
+
 ### Game Logic
 
-The game logic is no different from any Mahjong game that I remember, so this is no difficulty. Just grab an existing Python-based Mahjong game and expand off of it.
+The game logic is no different from any Mahjong game that I remember. In fact, it might be a better idea to get modern algorithms Just grab an existing Python-based Mahjong game and expand off of it.
+
+Here's a research paper describing [a good AI methodology.](http://cs229.stanford.edu/proj2009/Loh.pdf)
 
 ### Game Art
 
