@@ -13,6 +13,8 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 * [Original Game Download](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
 * [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
+Later on, I'll try and get some game footage... As soon as I figure out how to get the game working. I just need the original image...
+
 ## Pamirs Description
 
 ### 至尊麻將
