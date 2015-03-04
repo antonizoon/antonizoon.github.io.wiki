@@ -11,7 +11,7 @@ And the music is amazing, the kind you hear in a nice jazz cabaret. I've searche
 Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it here for your listening pleasure.
 
 * [README](http://pastebin.com/LZ4ZATGV)
-* [Original Game Download](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
+* [Original Game Download](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
 * [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
 Later on, I'll try and get some game footage... As soon as I figure out how to get the game working. I just need the original image...
@@ -75,22 +75,22 @@ Later on, I'll try and get some game footage... As soon as I figure out how to g
 
 ## Running on Windows
 
-Here is [the actual game.](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
+You need to use Windows 9x/ME/XP to run this game correctly. For one, it's a Windows 9x DirectX game, which is a difficult system to emulate and causes all sorts of compatibility issues with newer systems.
 
-Unfortunately, running this game on Windows is a pain. For one, it's a Windows 9x DirectX game, which is a difficult system to emulate and causes all sorts of compatibility issues with newer systems. It doesn't function on Windows XP SP3 or FLP, but I remember that it worked fine on SP2.
+Also, it has some kind of curious anti-piracy feature which requires the original CD-ROM inserted to play correctly, to thwart file-sharers that copy it straight off the disc. Most old DOS games saved their music as [audio tracks on the CD.](http://www.dosbox.com/wiki/Cuesheet) 
 
-Also, it has some kind of curious anti-piracy feature which requires some kind of property of the original CD-ROM inserted to play correctly, so as to thwart file-sharers that copy it straight off the disc (perhaps a hidden file or whatnot that doesn't get copied over?). This is a major oversight when I grabbed the files straight off the disc instead of making an ISO.
-
-Thankfully, the computer I used to play this game and the disc is still at my old house. One day, when I make it back to my old house, I'll make a direct ISO image of the original disc.
+Thus, I've created [a `.BIN/.CUE` dump](](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)) which preserves all binary data on the disc that an ISO image usually misses.
 
 Here's a list of steps you must do (for Windows XP):
 
 1. Install a Disc Drive emulator, such as WinCDEmu.
 2. Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
 3. Under Advanced, set the encoding to Chinese (Taiwan).
-4. Download and mount [KingMahjong.iso.](https://drive.google.com/#folders/0B7WYx7u6HJh_LTNnZE5HUUVZeDA)
-5. An autoplay program splashscreen will appear. Click the first option to install the game.
-6. Click the second option to install DirectX.
+4. Download and unzip (using 7zip) [the `KINGMAHJONG-bin-cue.7z` archive.](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
+5. Open the `.CUE` file in WinCDEmu (make sure the companion `.BIN` file is in the same folder).
+6. An autoplay program splashscreen will appear. Click the first option to install the game.
+7. Click the second option to install DirectX.
+8. When finished, go to the Start Menu, Programs, and the characters used for this game to play it.
 
 ## Conversion 
 
