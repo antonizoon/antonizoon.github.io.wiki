@@ -102,7 +102,8 @@ The first thing to do is to create a conversion script that grabs and converts p
 
 1. (~DONE) Extract Music from PC Speakers.
   * Some advanced haxx (such as [Resource Hacker](http://www.angusj.com/resourcehacker/)) may be necessary to grab the original MIDI from within the game files.
-  * I couldn't manage to find it, so I extracted it [straight from the PC speakers.](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
+  * In the beginning, I couldn't manage to find it, so I extracted it [straight from the PC speakers.](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
+  * Later on I discovered that DOS games doubled as Audio CDs, storing music as Audio tracks. I could extract them this way.
   * I might want to create a remixed MIDI edition using a modern synthesizer: which I could then make open source.
 2. Convert Bitmaps into Transparent PNG.
   * The Bitmaps, instead of using alpha channels for transparency, uses hot pink colors just like any DOS game assets. Use imagemagick to somehow convert it automatically.
