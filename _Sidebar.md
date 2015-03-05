@@ -9,6 +9,7 @@
 ### Misc
 
 * [[King Mahjong]]
+* [[Migrating from Drupal to Jekyll]]
 
 ### Personal Groundbreaking Projects
 
