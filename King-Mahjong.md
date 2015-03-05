@@ -1,10 +1,10 @@
-When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong game. It was made by Pamirs Corp in 2001, and known as 至尊麻將. This was amazing to me, and I had not seen anything like it. I would sit next to them and watch them play for hours.
+When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong PC game. It was made by Pamirs Corp in 2001, and known as 至尊麻將 (King Mahjong). I had never seen anything like it. This game was more than just a typical Mahjong game. It immersed the player in a multilingual subculture of the Taiwanese people. 
 
-The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
+There were 11 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background.
 
-This game was more than just a typical Mahjong game. It was an immersion in the multilingual culture of the Taiwanese people. There were 11 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. 
+Even if it was just snippets of responses (Pong! 紅中! 發財! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
 
-Even if it was just snippets of responses (Pong! Fa Chai! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
+I would sit next to them and watch them play for hours. The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
 
 And the music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
 
@@ -14,7 +14,7 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 * [Original Game Download](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
 * [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
-Later on, I'll try and get some game footage... As soon as I figure out how to get the game working. I just need the original image...
+Later on, I'll try and get some game footage, or maybe even recreate it in Python... As soon as I figure out how to get the game working.
 
 ## Pamirs Description
 
