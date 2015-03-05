@@ -101,7 +101,7 @@ Now you can import the database. As the `localuser` user, we access the `localho
 
     mysql -u localuser -p -h localhost yotsubasociety < yotsubasociety352015.sql
 
-Finally, here's command we used to export to Jekyll from the `localhost` SQL Server. Usually, the prefix is `drupal_`.
+Finally, here's the command we used to export to Jekyll from the `localhost` SQL Server. Usually, the prefix is `drupal_`.
 
 ```bash
 $ ruby -rubygems -e 'require "jekyll-import";
