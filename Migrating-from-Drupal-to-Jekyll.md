@@ -26,6 +26,7 @@ Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.c
 
 ```
 $ sudo gem install sequel
+$ sudo gem install execjs
 $ sudo gem install mysql --with-mysql-config=/usr/bin/mysql_config
 ```
 
