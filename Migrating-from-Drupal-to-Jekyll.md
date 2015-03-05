@@ -22,11 +22,11 @@ Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.c
 3. [Install Jekyll-Import.](http://import.jekyllrb.com/docs/installation/) Some manual installation may be necessary.
   * NOTE: This converter requires Sequel and the MySQL gems. 
   * MySQL has been superseded by MariaDB in Linux. Make sure to install `mariadb` and `libmariadbclient-dev` (for Debian)
-  * The MySQL gem can be difficult to install on OS X. Once you have MySQL installed, running the following commands should work:
+  * The MySQL gem can be difficult to install on OS X. Make sure to install MySQL, and use this argument instead: `--with-mysql-config=/usr/local/mysql/bin/mysql_config`
 
 ```
 $ sudo gem install sequel
-$ sudo gem install mysql -- --with-mysql-config=/usr/local/mysql/bin/mysql_config
+$ sudo gem install mysql --with-mysql-config=/usr/bin/mysql_config
 ```
 
 4. Use the import commands shown on Jekyll-Import documentation: [Drupal 6](http://import.jekyllrb.com/docs/drupal6/) - [Drupal 7](http://import.jekyllrb.com/docs/drupal7/)
