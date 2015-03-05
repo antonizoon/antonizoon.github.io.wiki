@@ -15,7 +15,7 @@ And yes, Static HTML engines support comments too, via [Disqus.](https://help.di
 
 ## Importing a Drupal Website into Jekyll
 
-Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal. This import system communicates directly with the current Drupal SQL Server.
+Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server.
 
 1. Install Ruby: [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
 2. Install Node.js: [Mac OS X](http://nodejs.org/download/) - [Linux](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
@@ -41,6 +41,11 @@ You should edit the fields in the command before using it.
 * `host` - The SQL Server hosting all the website data.
 * `prefix` - The table prefixes used in the database. Usually, it's `drupal_`, but you might have set something different.
 
+There are two ways to work with the Drupal SQL Database:
+
+1. You can communicate directly with the curren website's Drupal SQL Database. However, it might be necessary to add your current IP as a trusted host (see your hosting provider for more details).
+2. Alternatively, you can make a SQL database dump using PHPMyAdmin, import it, and host your own database on your computer. The `host` entry should then be `localhost`. This can be a bit more challenging to set up, but it reduces security vulnerabilities, and is necessary when a backup is all you've got.
+
 For example, here is the command we used for the Yotsuba Society:
 
 ```bash
@@ -50,6 +55,19 @@ $ ruby -rubygems -e 'require "jekyll-import";
       "user"     => "yotsubasociety",
       "password" => "put_your_password_here",
       "host"     => "mysql.yotsubasociety.org",
+      "prefix"   => "drupal_"
+    })'
+```
+
+Here's the command we used to export from a database backup, which we imported into a MySQL/MariaDB server running on `localhost`.
+
+```bash
+$ ruby -rubygems -e 'require "jekyll-import";
+    JekyllImport::Importers::Drupal7.run({
+      "dbname"   => "yotsubasociety",
+      "user"     => "localuser",
+      "password" => "put_your_password_here",
+      "host"     => "localhost",
       "prefix"   => "drupal_"
     })'
 ```
