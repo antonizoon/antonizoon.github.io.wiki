@@ -46,7 +46,7 @@ There are two ways to work with the Drupal SQL Database:
 1. You can communicate directly with the curren website's Drupal SQL Database. However, it might be necessary to add your current IP as a trusted host (see your hosting provider for more details).
 2. Alternatively, you can make a SQL database dump using PHPMyAdmin, import it, and host your own database on your computer. The `host` entry should then be `localhost`. This can be a bit more challenging to set up, but it reduces security vulnerabilities, and is necessary when a backup is all you've got.
 
-For example, here is the command we used for the Yotsuba Society:
+For example, here is the command we used to communicate with the Yotsuba Society MySQL Database:
 
 ```bash
 $ ruby -rubygems -e 'require "jekyll-import";
@@ -59,14 +59,56 @@ $ ruby -rubygems -e 'require "jekyll-import";
     })'
 ```
 
-Here's the command we used to export from a database backup, which we imported into a MySQL/MariaDB server running on `localhost`.
+### Set up a SQL Backup and Export from it
+
+Sometimes you might only have access to a SQL database backup. To export this database, you will have to create a local MySQL/MariaDB server, and import the database backup.
+
+1. Install MySQL/MariaDB. Some Linux distros may have already migrated to MariaDB, which is a drop-in replacement for MySQL.
+2. Start the MySQLd Service. On Debian/Ubuntu:
+
+    sudo service start mysqld
+
+3. Run the MySQL/MariaDB Secure Installation Script as root, and follow the instructions. Make sure to drop the test database and reload the privilege tables.
+
+    sudo mysql_secure_installation
+
+4. Once you're finished, log in as the root MySQL user.
+
+    mysql -u root -p
+
+5. Create a user to manage the databases. For example, I used user: `localuser` with password: `password`.
+
+```
+MariaDB [(none)]> CREATE USER 'localuser'@'localhost' IDENTIFIED BY 'password';
+Query OK, 0 rows affected (0.00 sec)
+
+MariaDB [(none)]> GRANT ALL PRIVILEGES ON *.* TO 'localuser'@'localhost'
+    ->            WITH GRANT OPTION;
+Query OK, 0 rows affected (0.00 sec)
+
+```
+
+6. Now create a new database to import the backup into. In this example, we call it `yotsubasociety`. Then quit.
+
+```
+MariaDB [(none)]> create database yotsubasociety;
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> quit
+```
+
+Now you can import the database. As the `localuser` user, we access the `localhost` SQL server and insert the backup.sql dump into the `yotsubasociety` database.
+
+    mysql -u localuser -p -h localhost yotsubasociety < yotsubasociety352015.sql
+
+Finally, here's command we used to export to Jekyll from the `localhost` SQL Server. Usually, the prefix is `drupal_`.
 
 ```bash
 $ ruby -rubygems -e 'require "jekyll-import";
     JekyllImport::Importers::Drupal7.run({
       "dbname"   => "yotsubasociety",
       "user"     => "localuser",
-      "password" => "put_your_password_here",
+      "password" => "password",
       "host"     => "localhost",
       "prefix"   => "drupal_"
     })'
