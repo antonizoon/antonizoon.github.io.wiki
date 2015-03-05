@@ -17,7 +17,8 @@ And yes, Static HTML engines support comments too, via [Disqus.](https://help.di
 
 Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal. This import system communicates directly with the current Drupal SQL Server.
 
-1. Install Ruby: [Windows](http://rubyinstaller.org/) - [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
+1. Install Ruby: [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
+2. Install Node.js: [Mac OS X](http://nodejs.org/download/) - [Linux](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
 2. Open a command line.
 3. [Install Jekyll-Import.](http://import.jekyllrb.com/docs/installation/) Some manual installation may be necessary.
   * NOTE: This converter requires Sequel and the MySQL gems. 
