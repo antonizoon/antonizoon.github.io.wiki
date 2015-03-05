@@ -20,7 +20,15 @@ Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.c
 1. Install Ruby: [Windows](http://rubyinstaller.org/) - [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
 2. Open a command line.
 3. [Install Jekyll-Import.](http://import.jekyllrb.com/docs/installation/) Some manual installation may be necessary.
-3. Use the import commands shown on Jekyll-Import documentation: [Drupal 6](http://import.jekyllrb.com/docs/drupal6/) - [Drupal 7](http://import.jekyllrb.com/docs/drupal7/)
+  * NOTE: This converter requires Sequel and the MySQL gems.
+  * The MySQL gem can be difficult to install on OS X. Once you have MySQL installed, running the following commands should work:
+
+```
+$ sudo gem install sequel
+$ sudo gem install mysql -- --with-mysql-config=/usr/local/mysql/bin/mysql_config
+```
+
+4. Use the import commands shown on Jekyll-Import documentation: [Drupal 6](http://import.jekyllrb.com/docs/drupal6/) - [Drupal 7](http://import.jekyllrb.com/docs/drupal7/)
 
 You should edit the fields in the command before using it.
 
