@@ -20,7 +20,8 @@ Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.c
 1. Install Ruby: [Windows](http://rubyinstaller.org/) - [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
 2. Open a command line.
 3. [Install Jekyll-Import.](http://import.jekyllrb.com/docs/installation/) Some manual installation may be necessary.
-  * NOTE: This converter requires Sequel and the MySQL gems.
+  * NOTE: This converter requires Sequel and the MySQL gems. 
+  * MySQL has been superseded by MariaDB in Linux. Make sure to install `mariadb` and `libmariadbclient-dev` (for Debian)
   * The MySQL gem can be difficult to install on OS X. Once you have MySQL installed, running the following commands should work:
 
 ```
