@@ -152,9 +152,9 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
             'excerpt' => summary
           }.delete_if { |k,v| v.nil? || v == ''}.to_yaml
 
-3. Now, clone your [forked Jekyll-Import repository](https://github.com/antonizoon/jekyll-import/) and add this to the Gemfile:
+3. Now, clone your [forked Jekyll-Import repository](https://github.com/antonizoon/jekyll-import/) and add this to the Gemfile (also remove the `gemspec` line):
 
-    gem 'gem_name', :git => 'git://github.com/username/foo'
+       gem 'gem_name', :git => 'git://github.com/username/foo'
 
 4. Run the command `bundle install` to install the modified Gem.
 5. Run the Jekyll-Import command you planned to use as usual. If it works, submit a pull request to the authors.
