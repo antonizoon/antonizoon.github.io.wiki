@@ -135,4 +135,15 @@ On the other hand, the correct slug (well, lost underscores and Capitals) is pos
 
 `2014-03-04-the-complete-history-of-4chan.md`
 
-We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again.
+### Hacking the Jekyll-Import Gem
+
+We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again. First, we will have to be able to edit the gem, which is non-trivial. Thankfully, this user on StackOverflow has a handy [Fork and Source method.](http://stackoverflow.com/a/8690945)
+
+1. Fork the [Jekyll-Import](https://github.com/jekyll/jekyll-import/) script to your own Github account.
+2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository.
+3. Now, clone your [forked Jekyll-Import repository](https://github.com/antonizoon/jekyll-import/) and add this to the Gemfile:
+
+    gem 'gem_name', :git => 'git://github.com/username/foo'
+
+4. Run the command `bundle install` to install the modified Gem.
+5. Run the Jekyll-Import command you planned to use as usual. If it works, submit a pull request to the authors.
