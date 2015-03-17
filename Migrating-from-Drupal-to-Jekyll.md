@@ -119,7 +119,7 @@ $ ruby -rubygems -e 'require "jekyll-import";
 Unfortunately, [due to bugs in the Drupal import script:](https://github.com/jekyll/jekyll-import/issues/90)
 
 * The author names aren't imported.
-* The correct slugs aren't imported.
+* The correct slugs aren't imported. In order to maintain compatibility with the old site's links, we need to retain the capitalization and underscores, perhaps as a `permalink:` YAML entry. 
 * The title is corrupted, as shown below:
 
 ```
