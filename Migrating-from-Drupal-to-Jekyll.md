@@ -113,3 +113,24 @@ $ ruby -rubygems -e 'require "jekyll-import";
       "prefix"   => "drupal_"
     })'
 ```
+
+### Cleaning up the Posts
+
+Unfortunately, [due to bugs in the Drupal import script:](https://github.com/jekyll/jekyll-import/issues/90)
+
+* The author names aren't imported.
+* The shortlinks aren't imported.
+* The title and date are corrupted, as shown below:
+
+```
+---
+layout: post
+title: !binary |-
+  SW50cm9kdWN0aW9uIHRvIFlvdHN1YmEgU29jaWV0eQ==
+created: 1300717398
+---
+```
+
+On the other hand, the correct dates and shortlinks (well, lost underscores and Capitals) are posted in the filenames:
+
+`2014-03-04-the-complete-history-of-4chan.md`
