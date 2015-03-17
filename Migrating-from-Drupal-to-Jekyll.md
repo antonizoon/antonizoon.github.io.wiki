@@ -120,7 +120,7 @@ Unfortunately, [due to bugs in the Drupal import script:](https://github.com/jek
 
 * The author names aren't imported.
 * The correct slugs aren't imported.
-* The title and date are corrupted, as shown below:
+* The title is corrupted, as shown below:
 
 ```
 ---
@@ -131,6 +131,8 @@ created: 1300717398
 ---
 ```
 
-On the other hand, the correct dates and slug (well, lost underscores and Capitals) are posted in the filenames:
+On the other hand, the correct slug (well, lost underscores and Capitals) is posted in the filename:
 
 `2014-03-04-the-complete-history-of-4chan.md`
+
+We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again.
