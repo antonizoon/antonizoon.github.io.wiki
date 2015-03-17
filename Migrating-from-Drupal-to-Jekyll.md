@@ -140,7 +140,18 @@ On the other hand, the correct slug (well, lost underscores and Capitals) is pos
 We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again. First, we will have to be able to edit the gem, which is non-trivial. Thankfully, this user on StackOverflow has a handy [Fork and Source method.](http://stackoverflow.com/a/8690945)
 
 1. Fork the [Jekyll-Import](https://github.com/jekyll/jekyll-import/) script to your own Github account.
-2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository.
+2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository. For example, I edited the following:
+
+          # Get the relevant fields as a hash, delete empty fields and convert
+          # to YAML for the header
+          data = {
+            'layout' => 'post',
+            'title' => title,
+            'permalink' => '/' + title.gsub(' ', /_/),
+            'created' => created,
+            'excerpt' => summary
+          }.delete_if { |k,v| v.nil? || v == ''}.to_yaml
+
 3. Now, clone your [forked Jekyll-Import repository](https://github.com/antonizoon/jekyll-import/) and add this to the Gemfile:
 
     gem 'gem_name', :git => 'git://github.com/username/foo'
