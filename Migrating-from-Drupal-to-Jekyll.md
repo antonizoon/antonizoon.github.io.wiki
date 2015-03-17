@@ -119,7 +119,7 @@ $ ruby -rubygems -e 'require "jekyll-import";
 Unfortunately, [due to bugs in the Drupal import script:](https://github.com/jekyll/jekyll-import/issues/90)
 
 * The author names aren't imported.
-* The shortlinks aren't imported.
+* The correct slugs aren't imported.
 * The title and date are corrupted, as shown below:
 
 ```
@@ -131,6 +131,6 @@ created: 1300717398
 ---
 ```
 
-On the other hand, the correct dates and shortlinks (well, lost underscores and Capitals) are posted in the filenames:
+On the other hand, the correct dates and slug (well, lost underscores and Capitals) are posted in the filenames:
 
 `2014-03-04-the-complete-history-of-4chan.md`
