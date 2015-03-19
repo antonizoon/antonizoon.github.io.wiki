@@ -119,7 +119,7 @@ $ ruby -rubygems -e 'require "jekyll-import";
 Unfortunately, [due to bugs in the Drupal import script:](https://github.com/jekyll/jekyll-import/issues/90)
 
 * The author names aren't imported.
-* The correct slugs aren't imported. In order to maintain compatibility with the old site's links, we need to retain the capitalization and underscores, perhaps as a `permalink:` YAML entry. 
+* The correct slugs aren't imported. In order to maintain compatibility with the old site's links, we need to grab the `url_alias` table as shown in [the Drupal 7 database schema.](https://www.drupal.org/files/er_db_schema_drupal_7.png) 
 * The title is corrupted, as shown below:
 
 ```
@@ -131,23 +131,44 @@ created: 1300717398
 ---
 ```
 
-On the other hand, the correct slug (well, lost underscores and Capitals) is posted in the filename:
+On the other hand, the correct title (well, lost underscores and Capitals) is always posted in the filename:
 
 `2014-03-04-the-complete-history-of-4chan.md`
+
+There must be some way we can make the title work. (though maybe it might actually display when compiled?)
+
+### Patching Jekyll-Import to work with Drupal 7
+
+Jekyll-Import's Drupal 7 import scripts just aren't perfect or complete, [as this bug report shows.](https://github.com/jekyll/jekyll-import/issues/90) We had to patch it to give us the `url_alias` and the correct title.
+
+* `title` - We modified this entry from `.to_s` to actually convert the binary junk data into real Unicode strings. 
+* `permalink` - A new YAML field that stores the original URL alias from Drupal, to make sure our original links still work. 
+
+```
+# Get the relevant fields as a hash, delete empty fields and convert
+# to YAML for the header
+data = {
+	'layout' => 'post',
+	'title' => '' + title,
+	'permalink' => '/' + title.strip.gsub!(' ', '_'),
+	'created' => created,
+	'excerpt' => summary
+}.delete_if { |k,v| v.nil? || v == ''}.to_yaml
+```
 
 ### Hacking the Jekyll-Import Gem
 
 We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again. First, we will have to be able to edit the gem, which is non-trivial. Thankfully, this user on StackOverflow has a handy [Fork and Source method.](http://stackoverflow.com/a/8690945)
 
 1. Fork the [Jekyll-Import](https://github.com/jekyll/jekyll-import/) script to your own Github account.
-2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository. For example, I edited the following:
+2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository. For example, I edited the following to add a `permalink` entry with spaces as underscores, and a better Title section:
 
           # Get the relevant fields as a hash, delete empty fields and convert
           # to YAML for the header
           data = {
             'layout' => 'post',
-            'title' => title,
-            'permalink' => '/' + title.gsub(' ', /_/),
+            'title' => '' + title,
+            'permalink' => '/' + title.strip.gsub!(' ', '_'),
             'created' => created,
             'excerpt' => summary
           }.delete_if { |k,v| v.nil? || v == ''}.to_yaml
@@ -160,3 +181,7 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
 5. Run the Jekyll-Import command you planned to use as usual. If it works, submit a pull request to the authors.
 
 (though for me, the changes didn't stick, so I just hacked the file directly at: `/usr/lib/ruby/gems/1.9.1/gems/jekyll-import-0.5.3/lib/jekyll-import/importers/drupal7.rb`)
+
+### Title Cleanup
+
+Although many more of the titles were now displayed correctly, there were still a few inexplicably broken ones in the collection. At least it was easier to  
