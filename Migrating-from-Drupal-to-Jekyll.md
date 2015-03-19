@@ -186,9 +186,13 @@ Although many more of the titles were now displayed correctly, there were still 
 
 ### Inject url_alias
 
-If your website used `url_alias`, as it probably should have, you will definitely want to inject them into the blog pages. Because of the difficulty of this operation (Drupal annoyingly redirects the url_alias to `node/#`, and it is not at all relationally related to a page), Jekyll-Import just skips over it.
+If your website used a `url_alias`, as it probably should have, you will definitely want to inject them into the blog pages as a Jekyll `permalink`. 
 
-* `permalink` - A new YAML field that stores the original URL alias from Drupal, to make sure our original links still work. 
+Sadly, [as you see from the Drupal 7 Schema](https://www.drupal.org/files/er_db_schema_drupal_7.png), the `url_alias` table is in no way relationally related to a node, which is just plain stupid and makes life hard.
+
+I guess the only way to insert this right is to do it by hand. That's what we were forced to do.
+
+First, use the following MySQL command to open the table and grab everything from the `url_alias` table.
 
 ```
 MariaDB [(none)]> USE yotsubasociety
