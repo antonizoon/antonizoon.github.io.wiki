@@ -139,10 +139,9 @@ There must be some way we can make the title work. (though maybe it might actual
 
 ### Patching Jekyll-Import to work with Drupal 7
 
-Jekyll-Import's Drupal 7 import scripts just aren't perfect or complete, [as this bug report shows.](https://github.com/jekyll/jekyll-import/issues/90) We had to patch it to give us the `url_alias` and the correct title.
+Jekyll-Import's Drupal 7 import scripts just aren't perfect or complete, [as this bug report shows.](https://github.com/jekyll/jekyll-import/issues/90) We had to patch it to give us the correct title.
 
 * `title` - We modified this entry from `.to_s` to actually convert the binary junk data into real Unicode strings. 
-* `permalink` - A new YAML field that stores the original URL alias from Drupal, to make sure our original links still work. 
 
 ```
 # Get the relevant fields as a hash, delete empty fields and convert
@@ -150,7 +149,6 @@ Jekyll-Import's Drupal 7 import scripts just aren't perfect or complete, [as thi
 data = {
 	'layout' => 'post',
 	'title' => '' + title,
-	'permalink' => '/' + title.strip.gsub!(' ', '_'),
 	'created' => created,
 	'excerpt' => summary
 }.delete_if { |k,v| v.nil? || v == ''}.to_yaml
@@ -186,15 +184,22 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
 
 Although many more of the titles were now displayed correctly, there were still a few inexplicably broken ones in the collection.
 
-Here were all the `url_alias` from the database:
+### Inject url_alias
+
+If your website used `url_alias`, as it probably should have, you will definitely want to inject them into the blog pages. Because of the difficulty of this operation (Drupal annoyingly redirects the url_alias to `node/#`, and it is not at all relationally related to a page), Jekyll-Import just skips over it.
+
+* `permalink` - A new YAML field that stores the original URL alias from Drupal, to make sure our original links still work. 
 
 ```
 MariaDB [(none)]> USE yotsubasociety
 Database changed
 MariaDB [yotsubasociety]> SELECT * FROM drupal_url_alias;
-+-----+---------+----------------------------------------------------------+----------+
+```
+
+You will obtain all the `url_alias` from the database:
+
 | pid | source  | alias                                                    | language |
-+-----+---------+----------------------------------------------------------+----------+
+|----:|:-------:|:---------------------------------------------------------|:---------|
 |   1 | node/4  | articles                                                 | und      |
 |   2 | node/6  | the_otaku_continuum                                      | und      |
 |   3 | node/7  | contact                                                  | und      |
@@ -277,5 +282,3 @@ MariaDB [yotsubasociety]> SELECT * FROM drupal_url_alias;
 |  81 | node/85 | Basic_Glossary_of_the_Chanverse                          | und      |
 |  82 | node/86 | The_Silent_WebM_revolution                               | und      |
 |  83 | node/87 | 2channel_Japanese_Wiki_translation                       | und      |
-+-----+---------+----------------------------------------------------------+----------+
-```
