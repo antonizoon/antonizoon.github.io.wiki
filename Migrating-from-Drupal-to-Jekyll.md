@@ -158,3 +158,5 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
 
 4. Run the command `bundle install` to install the modified Gem.
 5. Run the Jekyll-Import command you planned to use as usual. If it works, submit a pull request to the authors.
+
+(though for me, the changes didn't stick, so I just hacked the file directly at: `/usr/lib/ruby/gems/1.9.1/gems/jekyll-import-0.5.3/lib/jekyll-import/importers/drupal7.rb`)
