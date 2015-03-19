@@ -184,4 +184,98 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
 
 ### Title Cleanup
 
-Although many more of the titles were now displayed correctly, there were still a few inexplicably broken ones in the collection. At least it was easier to  
+Although many more of the titles were now displayed correctly, there were still a few inexplicably broken ones in the collection.
+
+Here were all the `url_alias` from the database:
+
+```
+MariaDB [(none)]> USE yotsubasociety
+Database changed
+MariaDB [yotsubasociety]> SELECT * FROM drupal_url_alias;
++-----+---------+----------------------------------------------------------+----------+
+| pid | source  | alias                                                    | language |
++-----+---------+----------------------------------------------------------+----------+
+|   1 | node/4  | articles                                                 | und      |
+|   2 | node/6  | the_otaku_continuum                                      | und      |
+|   3 | node/7  | contact                                                  | und      |
+|   4 | node/8  | imageboardguide                                          | und      |
+|   5 | node/9  | boardsfaq                                                | und      |
+|   6 | node/10 | Channerstages                                            | und      |
+|   7 | node/5  | staff_recruitment_and_content_drive                      | und      |
+|   9 | node/12 | archiveslaunch                                           | und      |
+|  10 | node/13 | An_Ode_to_the_F40PH                                      | und      |
+|  11 | node/14 | news_update_5_23_2011                                    | und      |
+|  12 | node/15 | Critique_and_Commentary                                  | und      |
+|  13 | node/16 | What_is_Chanthropology                                   | und      |
+|  14 | node/17 | originsofanon_pti                                        | und      |
+|  15 | node/18 | originsofanon_ptii                                       | und      |
+|  16 | node/19 | originsofanon_ptiii                                      | und      |
+|  17 | node/20 | 20084chanthreads                                         | und      |
+|  18 | node/21 | yotsuba_archiver_changeover                              | und      |
+|  19 | node/22 | the2ndchannel_pti                                        | und      |
+|  20 | node/23 | Raids_and_invasions_briefing                             | und      |
+|  21 | node/24 | eternal_summer                                           | und      |
+|  22 | node/25 | Classic_4chan_memes                                      | und      |
+|  23 | node/26 | YS_Staff                                                 | und      |
+|  24 | node/27 | Briefings                                                | und      |
+|  25 | node/28 | Futaba_Channel_Briefing                                  | und      |
+|  26 | node/29 | 2channel_briefing                                        | und      |
+|  27 | node/30 | material_submission                                      | und      |
+|  28 | node/31 | Join_us                                                  | und      |
+|  29 | node/32 | How_to_Easily_Archive_a_Web_Site                         | und      |
+|  30 | node/33 | Television_Mostly_Sucks                                  | und      |
+|  31 | node/34 | briefing_channers_age                                    | und      |
+|  32 | node/35 | YSArchives_Update10_10_2011                              | und      |
+|  33 | node/36 | burial_of_Illusion_of_rules_one_and_two                  | und      |
+|  34 | node/37 | TheSecondChannel                                         | und      |
+|  35 | node/38 | TheThirdChannel                                          | und      |
+|  36 | node/39 | news_update-10-30-2011                                   | und      |
+|  37 | node/40 | re-savetheinternet                                       | und      |
+|  38 | node/41 | like_fish                                                | und      |
+|  39 | node/42 | Report_of_Joint_Operations                               | und      |
+|  40 | node/43 | 2011_Diaspora                                            | und      |
+|  41 | node/44 | americawonet                                             | und      |
+|  42 | node/45 | how_to_lurk_moar                                         | und      |
+|  43 | node/46 | Alternatives_to_Scared_Straight                          | und      |
+|  44 | node/47 | chanverse_racism_briefing                                | und      |
+|  45 | node/48 | 1-26-2012_pressrelease                                   | und      |
+|  46 | node/49 | dealing_with_depression                                  | und      |
+|  47 | node/50 | Can_you_make_a_emblem                                    | und      |
+|  48 | node/51 | If_anyone_cares                                          | und      |
+|  49 | node/52 | sp_superbowl2012                                         | und      |
+|  50 | node/53 | ruoccupy                                                 | und      |
+|  51 | node/54 | Nurse-kun_archives                                       | und      |
+|  52 | node/55 | facesofanonpti                                           | und      |
+|  53 | node/56 | facesofanonptii                                          | und      |
+|  54 | node/57 | YSchan_first_year                                        | und      |
+|  55 | node/59 | wikichan_restoration_complete                            | und      |
+|  56 | node/60 | YSArchives_Update_5_6_2012                               | und      |
+|  57 | node/61 | Computer games keep me mentally active                   | und      |
+|  58 | node/62 | tuesday is backup day                                    | und      |
+|  59 | node/63 | 2012Hibernation                                          | und      |
+|  60 | node/64 | Mostly_Perceived_Fear_and_Loathing_of_Reddit             | und      |
+|  61 | node/65 | Some_Chinese_Rail_Pics                                   | und      |
+|  62 | node/66 | two_panels-two_powerpoints                               | und      |
+|  63 | node/67 | The_Imageboard_World_2                                   | und      |
+|  64 | node/68 | imageboardworld2_present                                 | und      |
+|  65 | node/69 | imageboardworld2_video                                   | und      |
+|  66 | node/70 | Links and Resources                                      | und      |
+|  67 | node/71 | russian_chanverse_notes                                  | und      |
+|  68 | node/72 | lurkmore_to_briefing                                     | und      |
+|  69 | node/73 | The_da_1chan_ru_came                                     | und      |
+|  70 | node/74 | the_russian_chanverse_part_2                             | und      |
+|  71 | node/75 | savetheinternet_public_advisory                          | und      |
+|  72 | node/76 | chanverse_review                                         | und      |
+|  73 | node/77 | two_major_updates                                        | und      |
+|  74 | node/78 | Routine_archival_ceased                                  | und      |
+|  75 | node/79 | 19393370_hallo_I'm_from_Futaba                           | und      |
+|  76 | node/80 | RIP_Yotsuba_Society_Archives                             | und      |
+|  77 | node/81 | YSArchives_4chan                                         | und      |
+|  78 | node/82 | 4chan_YSArchives_inducted_to_Stanford_Digital_Repository | und      |
+|  79 | node/83 | YS_panel_presentations                                   | und      |
+|  80 | node/84 | The_Complete_History_of_4chan                            | und      |
+|  81 | node/85 | Basic_Glossary_of_the_Chanverse                          | und      |
+|  82 | node/86 | The_Silent_WebM_revolution                               | und      |
+|  83 | node/87 | 2channel_Japanese_Wiki_translation                       | und      |
++-----+---------+----------------------------------------------------------+----------+
+```
