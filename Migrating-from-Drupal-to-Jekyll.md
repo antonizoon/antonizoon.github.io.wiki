@@ -284,3 +284,10 @@ You will obtain all the `url_alias` from the database:
 |  81 | node/85 | Basic_Glossary_of_the_Chanverse                          | und      |
 |  82 | node/86 | The_Silent_WebM_revolution                               | und      |
 |  83 | node/87 | 2channel_Japanese_Wiki_translation                       | und      |
+
+I created this nice markdown table by taking the MySQL Table SELECT query, and changing the middle bar to Markdown format (changed all the `+` signs to `|`). 
+
+To ease the process of matching a node to a shortlink, I used a regex in the KDE Kate editor to match all `node/##` instances, and convert them into markdown links to the site in question. This way, I can just click a link as shown above to find the original title.
+
+* **Find:** `node/(\d+)`
+* **Replace:** `[node/\1](http://www.yotsubasociety.org/node/\1)`
