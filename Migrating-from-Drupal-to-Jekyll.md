@@ -15,7 +15,10 @@ And yes, Static HTML engines support comments too, via [Disqus.](https://help.di
 
 ## Importing a Drupal Website into Jekyll
 
-Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server. (Notice that this script can't grab image nodes or comments! Grab those manually or via some other method!)
+Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server. 
+
+> **Note:** This script can't grab image nodes or comments! Grab those manually or via some other method!  
+> Also, it only grabs blog posts. Home Pages and other special nodes also need to be obtained manually.
 
 1. Install Ruby: [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
 2. Install Node.js: [Mac OS X](http://nodejs.org/download/) - [Linux](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
@@ -305,4 +308,8 @@ redirect_from:
 
 ### Choose a Jekyll Theme
 
-Now that you have the data exported,
+Now that you have the data exported, choose a Jekyll theme that fits for you. Here's a nice listing of some [free, amazing themes.](http://jekyllthemes.org/)
+
+Since I needed something simple, and since the [Bibliotheca Anonoma Blog](http://blog.bibanon.org) and [my own blog](http://archivis.me) uses the same theme, I used the very nice, simple, and responsive [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme.
+
+All I had to do was `git clone` the theme, and paste all my pages into the theme.
