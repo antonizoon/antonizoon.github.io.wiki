@@ -141,22 +141,24 @@ There must be some way we can make the title work. (though maybe it might actual
 
 Jekyll-Import's Drupal 7 import scripts just aren't perfect or complete, [as this bug report shows.](https://github.com/jekyll/jekyll-import/issues/90) We had to patch it to give us the correct title.
 
-* `title` - We modified this entry from `.to_s` to actually convert the binary junk data into real Unicode strings. 
+I have fixed this bug entirely by forcing the strings into Unicode format (and stripping any preceding and ending whitespace with `strip`):
 
-```
+```ruby
 # Get the relevant fields as a hash, delete empty fields and convert
 # to YAML for the header
 data = {
 	'layout' => 'post',
-	'title' => '' + title,
+	'title' => title.strip.force_encoding("UTF-8"),
 	'created' => created,
 	'excerpt' => summary
 }.delete_if { |k,v| v.nil? || v == ''}.to_yaml
 ```
 
+That way, it works even for those pesky titles with stray \xE2 junk that screws everything up.
+
 ### Hacking the Jekyll-Import Gem
 
-We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) script to make the title work again. First, we will have to be able to edit the gem, which is non-trivial. Thankfully, this user on StackOverflow has a handy [Fork and Source method.](http://stackoverflow.com/a/8690945)
+Before the change went live at the [Jekyll-Import](https://github.com/jekyll/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) gem, I had to push the change to my existing gem to make the title work. First, we will have to be able to edit the gem, which is non-trivial. Thankfully, this user on StackOverflow has a handy [Fork and Source method.](http://stackoverflow.com/a/8690945)
 
 1. Fork the [Jekyll-Import](https://github.com/jekyll/jekyll-import/) script to your own Github account.
 2. Make your edits to [the Drupal import script](https://github.com/antonizoon/jekyll-import/blob/master/lib/jekyll-import/importers/drupal7.rb#L76) on your own repository. For example, I edited the following to add a `permalink` entry with spaces as underscores, and a better Title section:
@@ -179,10 +181,6 @@ We'll have to hack the [Jekyll-Import](https://github.com/jekyll/jekyll-import/b
 5. Run the Jekyll-Import command you planned to use as usual. If it works, submit a pull request to the authors.
 
 (though for me, the changes didn't stick, so I just hacked the file directly at: `/usr/lib/ruby/gems/1.9.1/gems/jekyll-import-0.5.3/lib/jekyll-import/importers/drupal7.rb`)
-
-### Title Cleanup
-
-Although many more of the titles were now displayed correctly, there were still a few inexplicably broken ones in the collection.
 
 ### Inject url_alias
 
