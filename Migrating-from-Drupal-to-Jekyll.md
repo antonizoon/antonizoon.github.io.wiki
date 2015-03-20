@@ -15,7 +15,7 @@ And yes, Static HTML engines support comments too, via [Disqus.](https://help.di
 
 ## Importing a Drupal Website into Jekyll
 
-Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server.
+Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server. (Notice that this script can't grab image nodes or comments! Grab those manually or via some other method!)
 
 1. Install Ruby: [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
 2. Install Node.js: [Mac OS X](http://nodejs.org/download/) - [Linux](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
@@ -182,7 +182,7 @@ Before the change went live at the [Jekyll-Import](https://github.com/jekyll/jek
 
 (though for me, the changes didn't stick, so I just hacked the file directly at: `/usr/lib/ruby/gems/1.9.1/gems/jekyll-import-0.5.3/lib/jekyll-import/importers/drupal7.rb`)
 
-### Inject url_alias
+### Obtain url_alias
 
 If your website used a `url_alias`, as it probably should have, you will definitely want to inject them into the blog pages as a Jekyll `permalink`. 
 
@@ -291,3 +291,18 @@ To ease the process of matching a node to a shortlink, I used a regex in the KDE
 
 * **Find:** `node/(\d+)`
 * **Replace:** `[node/\1](http://www.yotsubasociety.org/node/\1)`
+
+### Inject url_alias
+
+Then, I open every single post dumped, and add `permalink: /page_name_to_use` in the YAML section. This can take a while.
+
+I also use the handy [Jekyll Redirect-from](https://github.com/jekyll/jekyll-redirect-from) gem to make the `/node/##` links work as well:
+
+```yaml
+redirect_from:
+  - /post/123456789/my-amazing-post/
+```
+
+### Choose a Jekyll Theme
+
+Now that you have the data exported,
