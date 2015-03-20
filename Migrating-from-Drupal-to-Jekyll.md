@@ -200,90 +200,90 @@ MariaDB [yotsubasociety]> SELECT * FROM drupal_url_alias;
 
 You will obtain all the `url_alias` from the database:
 
-| pid | source  | alias                                                    | language |
-|----:|:-------:|:---------------------------------------------------------|:---------|
-|   1 | node/4  | articles                                                 | und      |
-|   2 | node/6  | the_otaku_continuum                                      | und      |
-|   3 | node/7  | contact                                                  | und      |
-|   4 | node/8  | imageboardguide                                          | und      |
-|   5 | node/9  | boardsfaq                                                | und      |
-|   6 | node/10 | Channerstages                                            | und      |
-|   7 | node/5  | staff_recruitment_and_content_drive                      | und      |
-|   9 | node/12 | archiveslaunch                                           | und      |
-|  10 | node/13 | An_Ode_to_the_F40PH                                      | und      |
-|  11 | node/14 | news_update_5_23_2011                                    | und      |
-|  12 | node/15 | Critique_and_Commentary                                  | und      |
-|  13 | node/16 | What_is_Chanthropology                                   | und      |
-|  14 | node/17 | originsofanon_pti                                        | und      |
-|  15 | node/18 | originsofanon_ptii                                       | und      |
-|  16 | node/19 | originsofanon_ptiii                                      | und      |
-|  17 | node/20 | 20084chanthreads                                         | und      |
-|  18 | node/21 | yotsuba_archiver_changeover                              | und      |
-|  19 | node/22 | the2ndchannel_pti                                        | und      |
-|  20 | node/23 | Raids_and_invasions_briefing                             | und      |
-|  21 | node/24 | eternal_summer                                           | und      |
-|  22 | node/25 | Classic_4chan_memes                                      | und      |
-|  23 | node/26 | YS_Staff                                                 | und      |
-|  24 | node/27 | Briefings                                                | und      |
-|  25 | node/28 | Futaba_Channel_Briefing                                  | und      |
-|  26 | node/29 | 2channel_briefing                                        | und      |
-|  27 | node/30 | material_submission                                      | und      |
-|  28 | node/31 | Join_us                                                  | und      |
-|  29 | node/32 | How_to_Easily_Archive_a_Web_Site                         | und      |
-|  30 | node/33 | Television_Mostly_Sucks                                  | und      |
-|  31 | node/34 | briefing_channers_age                                    | und      |
-|  32 | node/35 | YSArchives_Update10_10_2011                              | und      |
-|  33 | node/36 | burial_of_Illusion_of_rules_one_and_two                  | und      |
-|  34 | node/37 | TheSecondChannel                                         | und      |
-|  35 | node/38 | TheThirdChannel                                          | und      |
-|  36 | node/39 | news_update-10-30-2011                                   | und      |
-|  37 | node/40 | re-savetheinternet                                       | und      |
-|  38 | node/41 | like_fish                                                | und      |
-|  39 | node/42 | Report_of_Joint_Operations                               | und      |
-|  40 | node/43 | 2011_Diaspora                                            | und      |
-|  41 | node/44 | americawonet                                             | und      |
-|  42 | node/45 | how_to_lurk_moar                                         | und      |
-|  43 | node/46 | Alternatives_to_Scared_Straight                          | und      |
-|  44 | node/47 | chanverse_racism_briefing                                | und      |
-|  45 | node/48 | 1-26-2012_pressrelease                                   | und      |
-|  46 | node/49 | dealing_with_depression                                  | und      |
-|  47 | node/50 | Can_you_make_a_emblem                                    | und      |
-|  48 | node/51 | If_anyone_cares                                          | und      |
-|  49 | node/52 | sp_superbowl2012                                         | und      |
-|  50 | node/53 | ruoccupy                                                 | und      |
-|  51 | node/54 | Nurse-kun_archives                                       | und      |
-|  52 | node/55 | facesofanonpti                                           | und      |
-|  53 | node/56 | facesofanonptii                                          | und      |
-|  54 | node/57 | YSchan_first_year                                        | und      |
-|  55 | node/59 | wikichan_restoration_complete                            | und      |
-|  56 | node/60 | YSArchives_Update_5_6_2012                               | und      |
-|  57 | node/61 | Computer games keep me mentally active                   | und      |
-|  58 | node/62 | tuesday is backup day                                    | und      |
-|  59 | node/63 | 2012Hibernation                                          | und      |
-|  60 | node/64 | Mostly_Perceived_Fear_and_Loathing_of_Reddit             | und      |
-|  61 | node/65 | Some_Chinese_Rail_Pics                                   | und      |
-|  62 | node/66 | two_panels-two_powerpoints                               | und      |
-|  63 | node/67 | The_Imageboard_World_2                                   | und      |
-|  64 | node/68 | imageboardworld2_present                                 | und      |
-|  65 | node/69 | imageboardworld2_video                                   | und      |
-|  66 | node/70 | Links and Resources                                      | und      |
-|  67 | node/71 | russian_chanverse_notes                                  | und      |
-|  68 | node/72 | lurkmore_to_briefing                                     | und      |
-|  69 | node/73 | The_da_1chan_ru_came                                     | und      |
-|  70 | node/74 | the_russian_chanverse_part_2                             | und      |
-|  71 | node/75 | savetheinternet_public_advisory                          | und      |
-|  72 | node/76 | chanverse_review                                         | und      |
-|  73 | node/77 | two_major_updates                                        | und      |
-|  74 | node/78 | Routine_archival_ceased                                  | und      |
-|  75 | node/79 | 19393370_hallo_I'm_from_Futaba                           | und      |
-|  76 | node/80 | RIP_Yotsuba_Society_Archives                             | und      |
-|  77 | node/81 | YSArchives_4chan                                         | und      |
-|  78 | node/82 | 4chan_YSArchives_inducted_to_Stanford_Digital_Repository | und      |
-|  79 | node/83 | YS_panel_presentations                                   | und      |
-|  80 | node/84 | The_Complete_History_of_4chan                            | und      |
-|  81 | node/85 | Basic_Glossary_of_the_Chanverse                          | und      |
-|  82 | node/86 | The_Silent_WebM_revolution                               | und      |
-|  83 | node/87 | 2channel_Japanese_Wiki_translation                       | und      |
+| pid | source  | alias                                                    |
+|----:|:-------:|:---------------------------------------------------------|
+|   1 | [node/4](http://www.yotsubasociety.org/node/4)  | articles |
+|   2 | [node/6](http://www.yotsubasociety.org/node/6)  | the_otaku_continuum |
+|   3 | [node/7](http://www.yotsubasociety.org/node/7)  | contact |
+|   4 | [node/8](http://www.yotsubasociety.org/node/8)  | imageboardguide |
+|   5 | [node/9](http://www.yotsubasociety.org/node/9)  | boardsfaq |
+|   6 | [node/10](http://www.yotsubasociety.org/node/10) | Channerstages |
+|   7 | [node/5](http://www.yotsubasociety.org/node/5)  | staff_recruitment_and_content_drive |
+|   9 | [node/12](http://www.yotsubasociety.org/node/12) | archiveslaunch |
+|  10 | [node/13](http://www.yotsubasociety.org/node/13) | An_Ode_to_the_F40PH |
+|  11 | [node/14](http://www.yotsubasociety.org/node/14) | news_update_5_23_2011 |
+|  12 | [node/15](http://www.yotsubasociety.org/node/15) | Critique_and_Commentary |
+|  13 | [node/16](http://www.yotsubasociety.org/node/16) | What_is_Chanthropology |
+|  14 | [node/17](http://www.yotsubasociety.org/node/17) | originsofanon_pti |
+|  15 | [node/18](http://www.yotsubasociety.org/node/18) | originsofanon_ptii |
+|  16 | [node/19](http://www.yotsubasociety.org/node/19) | originsofanon_ptiii |
+|  17 | [node/20](http://www.yotsubasociety.org/node/20) | 20084chanthreads |
+|  18 | [node/21](http://www.yotsubasociety.org/node/21) | yotsuba_archiver_changeover |
+|  19 | [node/22](http://www.yotsubasociety.org/node/22) | the2ndchannel_pti |
+|  20 | [node/23](http://www.yotsubasociety.org/node/23) | Raids_and_invasions_briefing |
+|  21 | [node/24](http://www.yotsubasociety.org/node/24) | eternal_summer |
+|  22 | [node/25](http://www.yotsubasociety.org/node/25) | Classic_4chan_memes |
+|  23 | [node/26](http://www.yotsubasociety.org/node/26) | YS_Staff |
+|  24 | [node/27](http://www.yotsubasociety.org/node/27) | Briefings |
+|  25 | [node/28](http://www.yotsubasociety.org/node/28) | Futaba_Channel_Briefing |
+|  26 | [node/29](http://www.yotsubasociety.org/node/29) | 2channel_briefing |
+|  27 | [node/30](http://www.yotsubasociety.org/node/30) | material_submission |
+|  28 | [node/31](http://www.yotsubasociety.org/node/31) | Join_us |
+|  29 | [node/32](http://www.yotsubasociety.org/node/32) | How_to_Easily_Archive_a_Web_Site |
+|  30 | [node/33](http://www.yotsubasociety.org/node/33) | Television_Mostly_Sucks |
+|  31 | [node/34](http://www.yotsubasociety.org/node/34) | briefing_channers_age |
+|  32 | [node/35](http://www.yotsubasociety.org/node/35) | YSArchives_Update10_10_2011 |
+|  33 | [node/36](http://www.yotsubasociety.org/node/36) | burial_of_Illusion_of_rules_one_and_two |
+|  34 | [node/37](http://www.yotsubasociety.org/node/37) | TheSecondChannel |
+|  35 | [node/38](http://www.yotsubasociety.org/node/38) | TheThirdChannel |
+|  36 | [node/39](http://www.yotsubasociety.org/node/39) | news_update-10-30-2011 |
+|  37 | [node/40](http://www.yotsubasociety.org/node/40) | re-savetheinternet |
+|  38 | [node/41](http://www.yotsubasociety.org/node/41) | like_fish |
+|  39 | [node/42](http://www.yotsubasociety.org/node/42) | Report_of_Joint_Operations |
+|  40 | [node/43](http://www.yotsubasociety.org/node/43) | 2011_Diaspora |
+|  41 | [node/44](http://www.yotsubasociety.org/node/44) | americawonet |
+|  42 | [node/45](http://www.yotsubasociety.org/node/45) | how_to_lurk_moar |
+|  43 | [node/46](http://www.yotsubasociety.org/node/46) | Alternatives_to_Scared_Straight |
+|  44 | [node/47](http://www.yotsubasociety.org/node/47) | chanverse_racism_briefing |
+|  45 | [node/48](http://www.yotsubasociety.org/node/48) | 1-26-2012_pressrelease |
+|  46 | [node/49](http://www.yotsubasociety.org/node/49) | dealing_with_depression |
+|  47 | [node/50](http://www.yotsubasociety.org/node/50) | Can_you_make_a_emblem |
+|  48 | [node/51](http://www.yotsubasociety.org/node/51) | If_anyone_cares |
+|  49 | [node/52](http://www.yotsubasociety.org/node/52) | sp_superbowl2012 |
+|  50 | [node/53](http://www.yotsubasociety.org/node/53) | ruoccupy |
+|  51 | [node/54](http://www.yotsubasociety.org/node/54) | Nurse-kun_archives |
+|  52 | [node/55](http://www.yotsubasociety.org/node/55) | facesofanonpti |
+|  53 | [node/56](http://www.yotsubasociety.org/node/56) | facesofanonptii |
+|  54 | [node/57](http://www.yotsubasociety.org/node/57) | YSchan_first_year |
+|  55 | [node/59](http://www.yotsubasociety.org/node/59) | wikichan_restoration_complete |
+|  56 | [node/60](http://www.yotsubasociety.org/node/60) | YSArchives_Update_5_6_2012 |
+|  57 | [node/61](http://www.yotsubasociety.org/node/61) | Computer games keep me mentally active |
+|  58 | [node/62](http://www.yotsubasociety.org/node/62) | tuesday is backup day |
+|  59 | [node/63](http://www.yotsubasociety.org/node/63) | 2012Hibernation |
+|  60 | [node/64](http://www.yotsubasociety.org/node/64) | Mostly_Perceived_Fear_and_Loathing_of_Reddit |
+|  61 | [node/65](http://www.yotsubasociety.org/node/65) | Some_Chinese_Rail_Pics |
+|  62 | [node/66](http://www.yotsubasociety.org/node/66) | two_panels-two_powerpoints |
+|  63 | [node/67](http://www.yotsubasociety.org/node/67) | The_Imageboard_World_2 |
+|  64 | [node/68](http://www.yotsubasociety.org/node/68) | imageboardworld2_present |
+|  65 | [node/69](http://www.yotsubasociety.org/node/69) | imageboardworld2_video |
+|  66 | [node/70](http://www.yotsubasociety.org/node/70) | Links and Resources |
+|  67 | [node/71](http://www.yotsubasociety.org/node/71) | russian_chanverse_notes |
+|  68 | [node/72](http://www.yotsubasociety.org/node/72) | lurkmore_to_briefing |
+|  69 | [node/73](http://www.yotsubasociety.org/node/73) | The_da_1chan_ru_came |
+|  70 | [node/74](http://www.yotsubasociety.org/node/74) | the_russian_chanverse_part_2 |
+|  71 | [node/75](http://www.yotsubasociety.org/node/75) | savetheinternet_public_advisory |
+|  72 | [node/76](http://www.yotsubasociety.org/node/76) | chanverse_review |
+|  73 | [node/77](http://www.yotsubasociety.org/node/77) | two_major_updates |
+|  74 | [node/78](http://www.yotsubasociety.org/node/78) | Routine_archival_ceased |
+|  75 | [node/79](http://www.yotsubasociety.org/node/79) | 19393370_hallo_I'm_from_Futaba |
+|  76 | [node/80](http://www.yotsubasociety.org/node/80) | RIP_Yotsuba_Society_Archives |
+|  77 | [node/81](http://www.yotsubasociety.org/node/81) | YSArchives_4chan |
+|  78 | [node/82](http://www.yotsubasociety.org/node/82) | 4chan_YSArchives_inducted_to_Stanford_Digital_Repository |
+|  79 | [node/83](http://www.yotsubasociety.org/node/83) | YS_panel_presentations |
+|  80 | [node/84](http://www.yotsubasociety.org/node/84) | The_Complete_History_of_4chan |
+|  81 | [node/85](http://www.yotsubasociety.org/node/85) | Basic_Glossary_of_the_Chanverse |
+|  82 | [node/86](http://www.yotsubasociety.org/node/86) | The_Silent_WebM_revolution |
+|  83 | [node/87](http://www.yotsubasociety.org/node/87) | 2channel_Japanese_Wiki_translation |
 
 I created this nice markdown table by taking the MySQL Table SELECT query, and changing the middle bar to Markdown format (changed all the `+` signs to `|`). 
 
