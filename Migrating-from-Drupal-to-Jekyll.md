@@ -1,4 +1,4 @@
-[The Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki) has put together a brand new, [Jekyll](http://jekyllrb.com/) (and [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes))-based website for the Yotsuba Society, which beats the rotting Drupal 7.x CMS it used to use. 
+[The Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki) has put together a brand new, [Jekyll](http://jekyllrb.com/) (and [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes))-based website for the [Yotsuba Society](http://yotsubasociety.org), which beats the rotting Drupal 7.x CMS it used to use. 
 
 And don't worry, all the old pagelinks and downloads still work (we worked hard to make that possible), so no need to change your bookmarks.
 
@@ -342,4 +342,10 @@ Now that you have the data exported, choose a Jekyll theme that fits for you. He
 
 Since I needed something simple, and since the [Bibliotheca Anonoma Blog](http://blog.bibanon.org) and [my own blog](http://archivis.me) uses the same theme, I used the very nice, simple, and responsive [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme.
 
-All I had to do was `git clone` the theme, and paste all my pages into the theme.
+All I had to do was `git clone` the theme, paste all the pages into the theme, and do a bit of configuration, and the Jekyll site is ready.
+
+### Hosting the Jekyll Site
+
+For the most part, you will want to host your Jekyll Site using Github Pages. Github has the best support for Jekyll (they created it), and offers free limitless Static HTML hosting.
+
+Just push your website to the `master` branch on your `username.github.io` repository, or to the `gh-pages` branch on any random Github repo. Github will automatically generate the website at `username.github.io` or `username.github.io/repository`.
