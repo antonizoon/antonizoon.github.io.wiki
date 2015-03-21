@@ -1,10 +1,14 @@
 One of our predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. (yes, if you fail to update, security is like swiss cheese)
 
-Their original plan was simply to shut down the site, but that would have meant the total death of the Yotsuba Society. See, even the archivists have to archived. 
+![Imgur](http://i.imgur.com/j8Klw8T.png)
 
-So I instead recommended that they abandon the CMS system entirely. The CMS is often a necessary evil in large, account-based websites which implement forums, rich content, multiple posters, and such. However, by now the Yotsuba Society had significantly reduced it's operations, and was only using the CMS as a blog. Because Drupal 7 was now legacy code, it was starting to get spam ads injected into it to trick some poor saps.
+The admin's original plan was simply to shut down the site indefinitely, but that would have meant the total death of the Yotsuba Society. A great example that sometimes, even the archivists have to archived. 
 
-This is a prime example that not everything has to be a giant Wordpress/Drupal/Joomla site. If you're only pushing information in a blog and some pages, perhaps with a few Disqus comments on the side, all you need is a static HTML engine, such as [Jekyll](http://jekyllrb.com/).
+So I instead recommended that they abandon the CMS system entirely. The CMS is often a necessary evil in large, account-based websites which implement forums, rich content, multiple posters, and such. 
+
+However, by now the Yotsuba Society had significantly reduced it's operations, and was only using the CMS as a blog. Because Drupal 7 was now legacy code, it was starting to get spam ads injected into it to trick some poor saps.
+
+Not everything has to be a giant Wordpress/Drupal/Joomla site. If you're only pushing information in a blog and some pages, perhaps with a few Disqus comments on the side, all you need is a static HTML engine, such as [Jekyll](http://jekyllrb.com/).
 
 * **No more complex interfaces to wrestle with.** Just write a page and push (via FTP or Git).
 * **No more bloated WYSIYWG editors.** Just write in Markdown syntax, it's easy to learn and has massive potential. Dump YouTube embed codes in, dump internal image links, and be done with it.
@@ -17,7 +21,7 @@ And yes, Static HTML engines support comments too, via [Disqus.](https://help.di
 
 Jekyll provides a fully-functional [blog import system](http://import.jekyllrb.com/docs/home/) that will grab all pages, tags, categories from Drupal, by communicating with the SQL server. 
 
-> **Note:** This script can't grab image nodes or comments! Grab those manually or via some other method!  
+> **Note:** This script can't grab image nodes or comments! Remember to grab those manually or obtain via some other method!  
 > Also, it only grabs blog posts. Home Pages and other special nodes also need to be obtained manually.
 
 1. Install Ruby: [Mac OS X](https://gorails.com/setup/osx/10.10-yosemite) - [Linux](https://www.ruby-lang.org/en/documentation/installation/)
