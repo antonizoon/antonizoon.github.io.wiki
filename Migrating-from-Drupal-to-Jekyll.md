@@ -1,6 +1,6 @@
-[The Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki) has put together this brand new, [Jekyll](http://jekyllrb.com/) (and [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes))-based website for the Yotsuba Society, which beats the rotting Drupal 7.x CMS it used to use. 
+[The Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki) has put together a brand new, [Jekyll](http://jekyllrb.com/) (and [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes))-based website for the Yotsuba Society, which beats the rotting Drupal 7.x CMS it used to use. 
 
-And don't worry, all the old pagelinks still work (we worked hard to make that possible), so no need to change your bookmarks.
+And don't worry, all the old pagelinks and downloads still work (we worked hard to make that possible), so no need to change your bookmarks.
 
 ## Situation
 
