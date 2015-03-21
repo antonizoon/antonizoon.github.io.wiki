@@ -1,6 +1,10 @@
-One of our predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. 
+The Bibliotheca Anonoma has put together a brand new, [Jekyll](http://jekyllrb.com/) (and [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes))-based website for the Yotsuba Society, which beats the rotting Drupal 7.x CMS it used to use. And don't worry, all the old pagelinks still work, so no need to change your bookmarks.
 
-Yes, with these messy, ancient CMS codebases, if you fail to update, security is like swiss cheese. It's a matter of time before your site gets exploited.
+## Situation
+
+The [Yotsuba Society](http://www.yotsubasociety.org), recently discovered that their website was getting spam sites injected into their aging Drupal 7.x installation. 
+
+Yes, with these messy, ancient CMS codebases, if you fail to update, security is like swiss cheese. It's a matter of time before your site gets exploited. And even if you think your site has nothing of value, it has valuable server space that spam sites can plaster their junk into.
 
 ![Imgur](http://i.imgur.com/j8Klw8T.png)
 
