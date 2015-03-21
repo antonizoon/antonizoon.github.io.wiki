@@ -1,4 +1,4 @@
-One of the predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. (yes, if you fail to update, security is like swiss cheese)
+One of our predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. (yes, if you fail to update, security is like swiss cheese)
 
 Their original plan was simply to shut down the site, but that would have meant the total death of the Yotsuba Society. See, even the archivists have to archived. 
 
@@ -303,8 +303,11 @@ I also use the handy [Jekyll Redirect-from](https://github.com/jekyll/jekyll-red
 
 ```yaml
 redirect_from:
-  - /post/123456789/my-amazing-post/
+  - /node/1/
+  - /Page_Name_In_Underscores/
 ```
+
+> **Note:** Make sure that the links all end in a `/`. This way, a folder with `/node/1/index.html` will be created, instead of `/node/1`, which is just spit at the browser as a downloadable binary. 
 
 ### Choose a Jekyll Theme
 
