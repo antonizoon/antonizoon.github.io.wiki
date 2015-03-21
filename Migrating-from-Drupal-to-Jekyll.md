@@ -23,13 +23,14 @@ First, we must lay down some ground rules for website migration.
   * We have to make sure that links such as `http://yotsubasociety.org/node/1` still work, or at least redirect in the new site. Luckily, Jekyll has [a `permalink:` option to set custom URLs](http://davidtuite.com/posts/how-to-manage-permalinks-in-jekyll), and a [Jekyll Redirect-from plugin](https://help.github.com/articles/redirects-on-github-pages/) to create multiple redirects. Say goodbye to link rot.
 * **Make sure all downloadable files remain in the same location.** - Related to link rot. Ensure that any downloadable files can be accessed from the exact same URLs as you used to use.
 * **Retain as much functionality as possible.** - Don't drop features that the old site used to have: no matter how trivial, someone out there really does use them. Try to find some kind of alternative that the new site can provide. 
-  * **RSS Feeds** - Yes, there are people out there that still use these. How else would you keep track of blogs? Thankfully, most Jekyll themes come with a templatable `feeds.xml` that generates an RSS XML feed without any effort. 
+  * **RSS Feeds** - Yes, there are people out there that still use these, despite that Google Reader is long gone. How else would you subscribe to of blogs? Thankfully, most Jekyll themes come with a templatable `feeds.xml` that generates an RSS XML feed without any effort. 
   * **Comments** - While the Yotsuba Society doesn't have comments, I would have used Disqus if it did, and imported the old comments with all history.
   * **Multiple Authorship** - This is a tricky one, given that it would be unsafe to give account access to all authors of the Yotsuba Society website. Since Jekyll is static HTML and best used with Git anyway, I would migrate the site to Github Pages, where you can give multiple users commit access to a repository.
 * **Teach the Website Owners well.** - Make sure that the owners of the site actually know how to use the engine, and provide plenty of documentation.
   * Jekyll is pretty simple to work with, but the actual command-line tools that help create posts can be a pain to install on Windows. Unfortunately, since most of the world uses Windows, you'll have to figure out a suitable alternative.
-  * Candidate 1: The [Github Online Repo Editor](https://github.com/blog/905-edit-like-an-ace) is actually quite nice, and [you can even create files using it.](https://github.com/blog/1327-creating-files-on-github) Though it's not particularly friendly or easy to pick up.
-  * Candidate 2: [Prose.io](http://prose.io/) is a visual editor for Github Repos, specifically designed for editing Jekyll pages.
+  * First off, the metadata will always need to be written by hand, so make sure the owner understands how to use it.
+  * Candidate 1: The [Github Online Repo Editor](https://github.com/blog/905-edit-like-an-ace) is actually quite nice, and [you can even create files using it.](https://github.com/blog/1327-creating-files-on-github)
+  * Candidate 2: [Prose.io](http://prose.io/) is a visual editor for Github Repos, specifically designed for editing Jekyll pages. It gives some nice buttons, but it's a bit redundant now that the Github Online Editor exists.
 
 ## Importing a Drupal Website into Jekyll
 
