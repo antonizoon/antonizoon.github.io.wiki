@@ -36,9 +36,8 @@ First, we must lay down some ground rules for website migration.
   * **Multiple Authorship** - This is a tricky one, given that it would be unsafe to give account access to all authors of the Yotsuba Society website. Since Jekyll is static HTML and best used with Git anyway, I would migrate the site to Github Pages, where you can give multiple users commit access to a repository.
 * **Teach the Website Owners well.** - Make sure that the owners of the site actually know how to use the engine, and provide plenty of documentation.
   * Jekyll is pretty simple to work with, but the actual command-line tools that help create posts can be a pain to install on Windows. Unfortunately, since most of the world uses Windows, you'll have to figure out a suitable alternative.
-  * First off, the metadata will always need to be written by hand, so make sure the owner understands how to use it.
-  * Candidate 1: The [Github Online Repo Editor](https://github.com/blog/905-edit-like-an-ace) is actually quite nice, and [you can even create files using it.](https://github.com/blog/1327-creating-files-on-github)
-  * Candidate 2: [Prose.io](http://prose.io/) is a visual editor for Github Repos, specifically designed for editing Jekyll pages. It gives some nice buttons, but it's a bit redundant now that the Github Online Editor exists.
+  * The [Github Online Repo Editor](https://github.com/blog/905-edit-like-an-ace) is actually quite nice, and [you can even create files using it.](https://github.com/blog/1327-creating-files-on-github)
+  * We then [created a README.md file](https://github.com/yotsubasociety/yotsubasociety.github.io#getting-started) that provides full documentation on how to create blog posts, edit articles, and modify the site structure.
 
 ## Importing a Drupal Website into Jekyll
 
@@ -349,3 +348,9 @@ All I had to do was `git clone` the theme, paste all the pages into the theme, a
 For the most part, you will want to host your Jekyll Site using Github Pages. Github has the best support for Jekyll (they created it), and offers free limitless Static HTML hosting.
 
 Just push your website to the `master` branch on your `username.github.io` repository, or to the `gh-pages` branch on any random Github repo. Github will automatically generate the website at `username.github.io` or `username.github.io/repository`.
+
+For the Yotsuba Society, we had them create a new Github Organization (which is free), whereby we pushed the Jekyll website to the `master` branch on the repo: `yotsubasociety.github.io`. It was then instantly hosted at `http://yotsubasociety.github.io` without a hitch.
+
+Notice that you can also use custom domains with Github Pages! We had to direct `http://yotsubasociety.org` to the Github Pages server, [following the instructions provided by Github.](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/)
+
+And now, the new Yotsuba Society Website is complete. What an amazing, difficult, but eye-opening journey.
