@@ -1,4 +1,6 @@
-One of our predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. (yes, if you fail to update, security is like swiss cheese)
+One of our predecessor archival organizations, the [Yotsuba Society](http://www.yotsubasociety.org), found that they were getting spam sites injected into their aging Drupal 7.x installation. 
+
+Yes, with these messy, ancient CMS codebases, if you fail to update, security is like swiss cheese. It's a matter of time before your site gets exploited.
 
 ![Imgur](http://i.imgur.com/j8Klw8T.png)
 
