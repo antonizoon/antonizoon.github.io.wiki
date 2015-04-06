@@ -81,16 +81,18 @@ Also, it has some kind of curious anti-piracy feature which requires the origina
 
 Thus, I've created [a `.BIN/.CUE` dump](https://drive.google.com/file/d/0B3feh2GjJbqOWTlmcXB0TWI4cWM/view?usp=sharing) which preserves all multisession data on the disc that an ISO image usually misses. I've used quite a lot of other formats, such as ISO and junk, and they just aren't capable of grabbing all data. 
 
-Here's a list of steps you must do (for Windows XP):
+The best option is to burn the `.BIN/.CUE` dump directly to a CD-R. Use [ImgBurn](http://www.imgburn.com/) on Windows.
+
+Otherwise, you can use the MagicDisc disc drive emulator to emulate a CD drive. Here's a list of steps you must do (for Windows XP):
 
 1. Install a Disc Drive emulator. [MagicDisc](http://www.magiciso.com/tutorials/miso-magicdisc-overview.htm) works great, WinCDEmu doesn't work.
 2. (Optional) Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
 3. (Optional) Under Advanced, set the encoding to Chinese (Taiwan).
 4. Download and unzip (using 7zip) [the `KINGMAHJONG-bin-cue.7z` archive.](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
-5. Open the `.CUE` file in WinCDEmu (make sure the companion `.BIN` file is in the same folder).
+5. Right click the MagicDisc icon in the tray, and open the `.CUE` file (make sure the companion `.BIN` file is in the same folder).
 6. An autoplay program splashscreen will appear. Click the first option to install the game.
 7. Click the second option to install DirectX.
-8. When finished, go to the Start Menu, Programs, and the characters used for this game to play it.
+8. When finished, go to the Start Menu, Programs, and you can play the game (the virtual CD must always be inserted).
 
 ## Conversion 
 
