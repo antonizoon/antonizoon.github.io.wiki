@@ -90,7 +90,7 @@ The best option to play this game is to burn the `.BIN/.CUE` dump directly to a 
 1. Install a Disc Drive emulator. [MagicDisc](http://www.magiciso.com/tutorials/miso-magicdisc-overview.htm) works great, WinCDEmu doesn't work.
 2. (Optional) Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
 3. (Optional) Under Advanced, set the encoding to Chinese (Taiwan).
-4. Download and unzip (using 7zip) [the `KINGMAHJONG-bin-cue.7z` archive.](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
+4. Download and unzip (using 7zip) [the `KINGMAHJONG-bin-cue.7z` archive.](https://drive.google.com/file/d/0B7WYx7u6HJh_VnRLOG5iWmpwbzg/view?usp=sharing)
 5. Right click the MagicDisc icon in the tray, and open the `.CUE` file (make sure the companion `.BIN` file is in the same folder).
 6. An autoplay program splashscreen will appear. Click the first option to install the game.
 7. Click the second option to install DirectX.
