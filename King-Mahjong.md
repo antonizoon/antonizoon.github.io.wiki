@@ -14,7 +14,7 @@ Thankfully, the one time I managed to get the game running, I extracted the all 
 * [Original Game Download](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
 * [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
-Later on, I'll try and get some game footage, or maybe even recreate it in Python... As soon as I figure out how to get the game working.
+Later on, I'll try and get some game footage, or maybe even recreate it in Python... It was pretty difficult to figure out how to get the game working.
 
 ## Pamirs Description
 
@@ -77,15 +77,15 @@ Later on, I'll try and get some game footage, or maybe even recreate it in Pytho
 
 You need to use Windows 9x/ME/XP to run this game correctly. For one, it's a Windows 9x DirectX game, which is a difficult system to emulate and causes all sorts of compatibility issues with newer systems.
 
-Also, it has some kind of curious anti-piracy feature which requires the original CD-ROM inserted to play correctly, to thwart file-sharers that copy it straight off the disc. Most old DOS games saved their music as [audio tracks on the CD.](http://www.dosbox.com/wiki/Cuesheet) 
+Also, it has some kind of curious anti-piracy feature which requires the original CD-ROM inserted to play correctly, to thwart file-sharers that copy it straight off the disc. It also seems to demand that the disc drive have the letter `D:`. Most old DOS games saved their music as [audio tracks on the CD,](http://www.dosbox.com/wiki/Cuesheet) so I assume this is how it works.
 
-Thus, I've created [a `.BIN/.CUE` dump](](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)) which preserves all binary data on the disc that an ISO image usually misses.
+Thus, I've created [a `.BIN/.CUE` dump](https://drive.google.com/file/d/0B3feh2GjJbqOWTlmcXB0TWI4cWM/view?usp=sharing) which preserves all multisession data on the disc that an ISO image usually misses. I've used quite a lot of other formats, such as ISO and junk, and they just aren't capable of grabbing all data. 
 
 Here's a list of steps you must do (for Windows XP):
 
-1. Install a Disc Drive emulator, such as WinCDEmu.
-2. Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
-3. Under Advanced, set the encoding to Chinese (Taiwan).
+1. Install a Disc Drive emulator. [MagicDisc](http://www.magiciso.com/tutorials/miso-magicdisc-overview.htm) works great, WinCDEmu doesn't work.
+2. (Optional) Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
+3. (Optional) Under Advanced, set the encoding to Chinese (Taiwan).
 4. Download and unzip (using 7zip) [the `KINGMAHJONG-bin-cue.7z` archive.](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
 5. Open the `.CUE` file in WinCDEmu (make sure the companion `.BIN` file is in the same folder).
 6. An autoplay program splashscreen will appear. Click the first option to install the game.
