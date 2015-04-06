@@ -11,7 +11,7 @@ And the music is amazing, the kind you hear in a nice jazz cabaret. I've searche
 Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it here for your listening pleasure.
 
 * [README](http://pastebin.com/LZ4ZATGV)
-* [Original Game Download](https://drive.google.com/file/d/0B3feh2GjJbqOWTVuWUFXV2FJZ00/view?usp=sharing)
+* [Original Game Download](https://drive.google.com/file/d/0B7WYx7u6HJh_VnRLOG5iWmpwbzg/view?usp=sharing)
 * [King Mahjong Music](https://drive.google.com/file/d/0B7WYx7u6HJh_TWpHS2V6d2k4X3M/view?usp=sharing)
 
 Later on, I'll try and get some game footage, or maybe even recreate it in Python... It was pretty difficult to figure out how to get the game working.
@@ -79,11 +79,13 @@ You need to use Windows 9x/ME/XP to run this game correctly. For one, it's a Win
 
 Also, it has some kind of curious anti-piracy feature which requires the original CD-ROM inserted to play correctly, to thwart file-sharers that copy it straight off the disc. It also seems to demand that the disc drive have the letter `D:`. Most old DOS games saved their music as [audio tracks on the CD,](http://www.dosbox.com/wiki/Cuesheet) so I assume this is how it works.
 
-Thus, I've created [a `.BIN/.CUE` dump](https://drive.google.com/file/d/0B3feh2GjJbqOWTlmcXB0TWI4cWM/view?usp=sharing) which preserves all multisession data on the disc that an ISO image usually misses. I've used quite a lot of other formats, such as ISO and junk, and they just aren't capable of grabbing all data. 
+Thus, I've created [a `.BIN/.CUE` dump](https://drive.google.com/file/d/0B7WYx7u6HJh_VnRLOG5iWmpwbzg/view?usp=sharing) which preserves all multisession data on the disc that an ISO image usually misses. I've used quite a lot of other formats, such as ISO and junk, and they just aren't capable of grabbing all data. 
 
-The best option is to burn the `.BIN/.CUE` dump directly to a CD-R. Use [ImgBurn](http://www.imgburn.com/) on Windows.
+The best option to play this game is to burn the `.BIN/.CUE` dump directly to a CD-R. Use [ImgBurn](http://www.imgburn.com/) on Windows. You could do emulation, but you're probably better off saving the frustration and burning to disc.
 
-Otherwise, you can use the MagicDisc disc drive emulator to emulate a CD drive. Here's a list of steps you must do (for Windows XP):
+### Disc Emulation
+
+*If your computer doesn't have a CD drive*, you can use the MagicDisc disc drive emulator to emulate a CD drive. Unfortunately, due to the nature of how the game looks for the CD, you must not have any other physical CD Drive on your computer, so remove it or disable it.
 
 1. Install a Disc Drive emulator. [MagicDisc](http://www.magiciso.com/tutorials/miso-magicdisc-overview.htm) works great, WinCDEmu doesn't work.
 2. (Optional) Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
