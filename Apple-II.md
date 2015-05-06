@@ -38,7 +38,7 @@ Since the Apple ][ was invented before the advent of floppy disks, all Apple ][,
 
 Nowadays, floppy disks are rare and difficult to collect, so crafty Apple ][ fans have invented the [Apple II Game Server](http://asciiexpress.net/gameserver/), whereby you connect your computer or iPhone to the cassette jack, and play audio files to send games to the Apple ][. 
 
-You can even write floppy disk software, such as ProDOS, to blank 360K 5.25-inch floppies (which [you can find here](http://floppydisk.com/) for a dollar per disk) using the [Apple II Disk Server.](http://www.bbc.com/news/world-middle-east-29510994) Amazing.
+You can even write floppy disk software, such as ProDOS or ADTPro, to blank 360K 5.25-inch floppies (which [you can find here](http://floppydisk.com/) for a dollar per disk) using the [Apple II Disk Server.](http://www.bbc.com/news/world-middle-east-29510994) Amazing.
 
 And don't forget that you can double the space of your 5.25-inch floppies by punching a hole on the left, and flipping it over. Though that's not without it's risks...
 
