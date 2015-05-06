@@ -16,6 +16,22 @@ The Apple ][GS is the final line of evolution in the Apple ][ series. It came wi
 
 However, it is much closer to the 16-bit Amiga or later Macintoshes, than the ancient Apple ][ itself, so the ][GS gets [[it's own section.|Apple IIGS]]
 
+## Expansion Card Configuration (Apple ][e)
+
+The Apple ][e is capable of using up to 7 expansion cards. And you're going to need them, especially the Apple Super Serial Card II and the Floppy Disk card.
+
+Before you continue, make sure that all the cards are in the correct slots (the previous owner might have misplaced them). The Floppy Disk must be in Slot 6 for most programs to recognize it. Slot 3 cannot really be used, since it is reserved for the 80-column card (yes, even though nothing is in it). 
+
+1. Anything
+2. Super Serial Card
+3. Empty (Don't put a card here, unless it is an accelerator card)
+4. Mouse Card
+5. Anything
+6. Floppy Disk Card
+7. Anything
+
+On the Apple ][e, the 8th expansion slot below the row of 7 slots is reserved for the 80-column card. It is strongly recommended that you purchase an Extended 80 Column/64K RAM card to place into it, if you haven't already: Most of the later Apple ][ programs require 128K of RAM, and will usually only recognize this card (such as PRODOS 8).
+
 ## Sending Programs to the Apple ][ As Audio Files
 
 Since the Apple ][ was invented before the advent of floppy disks, all Apple ][, ][+, and ][e models came with two 3.5mm audio jacks for recording and importing data from an audio cassette tape.
