@@ -48,6 +48,8 @@ ADTPro makes it possible to communicate or send disk images to the Apple ][e or 
 
 Since floppy disks are getting rarer and are beginning to fall apart, this is probably the best way to run software on your good ol' Apple ][ (though of course you could use the good ol' cassette input, but that was discontinued after the Apple ][e).
 
+The most accessible and cheapest way to interact with the Apple ][ Serial port is with a Raspberry Pi, and a [$3 RS-232 Serial Adapter.](http://www.ebay.com/sch/i.html?_nkw=RS232+Serial+Port+To+TTL+Converter+Module+MAX3232). ADTPro is based on Java, so it's no hassle to work with on Linux.
+
 * [ADTPro](http://adtpro.sourceforge.net/index.html)
 * [Raspple II](http://ivanx.com/rasppleii/)
 * [A2Server](http://appleii.ivanx.com/a2server/)
