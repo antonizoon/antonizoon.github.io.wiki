@@ -14,6 +14,14 @@ Blu-ray recordable discs are surprisingly no longer as expensive as they used to
 
 * **Do not use CD Jewel cases** with Blu-Rays or DVDs. These will cause the dual layered disc to split over time. Use a DVD case, the disc spool it came with, or a felt disc book, they're pretty inexpensive.
 
+### Reliable Burns with Links
+
+Burning Blu-rays on Linux can be a pain, and often results in useless "coasters" from failed burns.
+
+The most reliable method is to create a UDF using k3b or Brasero (but only create image, don't burn). Then you use CDRTools to burn, rather than growisofs (which spits out a strange "error").
+
+* [](http://allgood38.io/burn-bluray-data-disks-on-linux-minimize-coasters.html)
+
 ### MakeMKV (Linux)
 
 If you're attempting to watch Blu-rays from the store on Linux, due to ACCS DRM, you will need to rip them before you can watch them. MakeMKV is a bit difficult to install as well, and it is only a 30-day trial (though Linux beta is free until March 2015). 
