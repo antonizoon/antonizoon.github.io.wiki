@@ -1,19 +1,8 @@
 The **4archive**, one of the few selective public archives of 4chan data, shut down on May 7th, 2015.
 
-## Exporting from MySQL Dump
+## Importing a MySQL Dump
 
-The first step was to convert the MySQL Dump into a manageable offline database. I decided to choose SQLite, since it is a portable and simple SQL Database format. (Later on, I might look into CouchDB or MongoDB due to the workings of our chan.zip format).
-
-I imported the MySQL dump into a local MariaDB server (via Linux, of course). Then, following this export guide, I used the Ruby gem `sequel` to convert to SQLite.
-
-```bash
-$ gem install sequel mysql sqlite3 
-$ sequel mysql://user:password@host/database -C sqlite://db.sqlite
-```
-
-### Importing a MySQL Dump
-
-Sometimes you might only have access to a SQL database backup. To export this database, you will have to create a local MySQL/MariaDB server, and import the database backup.
+Sometimes you might only have access to a SQL database backup. To work with this database, you will have to create a local MySQL/MariaDB server, and import the database backup.
 
 1. Install MySQL/MariaDB. Some Linux distros may have already migrated to MariaDB, which is a drop-in replacement for MySQL.
 2. Start the MySQLd Service. On Debian/Ubuntu:
@@ -53,6 +42,19 @@ Now you can import the database. As the `localuser` user, we access the `localho
 ```bash
 $ mysql -u localuser -p -h localhost 4archive < 4archive_dump.sql
 ```
+
+## Convert MySQL to SQLite
+
+The first step was to convert the MySQL Dump into a manageable offline database. I decided to choose SQLite, since it is a portable and simple SQL Database format. (Later on, I might look into CouchDB or MongoDB due to the workings of our chan.zip format).
+
+I imported the MySQL dump into a local MariaDB server (via Linux, of course). Then, following this export guide, I used the Ruby gem `sequel` to convert to SQLite.
+
+```bash
+$ gem install sequel mysql sqlite3 
+$ sequel mysql://user:password@host/database -C sqlite://db.sqlite
+```
+
+It saves to the file `db.sqlite`. Nice and easy.
 
 ## Wgetting all the Imgur/Imageshack Images
 
