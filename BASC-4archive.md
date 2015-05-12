@@ -62,6 +62,10 @@ $ sequel mysql://localuser:password@localhost/4archive -C sqlite://4archive.sqli
 
 It saves to the file `db.sqlite`. Nice and easy.
 
+### Convert from Latin1 to UTF-8 Encoding
+
+Well, not yet. MySQL uses Latin1 encoding by default, which has long been superseded by UTF-8 encoding (used in SQLite). These two competing standards don't mix, and there might be some corruption of accented Latin characters. You should convert the MySQL database to use UTF-8 if possible, or otherwise take this possible bug into account.
+
 ## Wgetting all the Imgur/Imageshack Images
 
 The next step is to obtain all the Imgur/Imageshack images. 4archive was unique in that it hosted no images, instead depending on third-party services to do the hard work.
@@ -84,8 +88,7 @@ SELECT threads.board,
 	threads.thread_id,
 	posts.chan_id AS post_id,
 	posts.image_url,
-	posts.chan_image_name AS image_name,
-	posts.original_image_name
+	posts.chan_image_name AS image_name
 FROM posts
 INNER JOIN threads ON threads.id = posts.threads_id
 WHERE AND posts.image_url NOT NULL
