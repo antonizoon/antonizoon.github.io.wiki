@@ -4,6 +4,10 @@ The **4archive**, one of the few selective public archives of 4chan data, shut d
 
 The first step was to convert the MySQL Dump into a manageable offline database. I decided to choose SQLite, since it is a portable and simple SQL Database format. (Later on, I might look into CouchDB or MongoDB due to the workings of our chan.zip format).
 
+I used this handy conversion script (and modified it to use mawk), and ran it overnight on my handy Linux server.
+
+https://gist.github.com/esperlu/943776
+
 ## Wgetting all the Imgur/Imageshack Images
 
 The next step is to obtain all the Imgur/Imageshack images. 4archive was unique in that it hosted no images, instead depending on third-party services to do the hard work.
