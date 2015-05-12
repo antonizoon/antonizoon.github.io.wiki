@@ -51,7 +51,13 @@ I imported the MySQL dump into a local MariaDB server (via Linux, of course). Th
 
 ```bash
 $ gem install sequel mysql sqlite3 
-$ sequel mysql://user:password@host/database -C sqlite://db.sqlite
+$ sequel mysql://<user>:<password>@<host>/<database> -C sqlite://db.sqlite
+```
+
+Example, for our 4archive database:
+
+```bash
+$ sequel mysql://localuser:password@localhost/4archive -C sqlite://4archive.sqlite
 ```
 
 It saves to the file `db.sqlite`. Nice and easy.
