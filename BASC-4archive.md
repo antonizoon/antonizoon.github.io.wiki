@@ -13,11 +13,6 @@ $ sequel mysql://user:password@host/database -C sqlite://db.sqlite
 
 ### Importing a MySQL Dump
 
-
-{% endhighlight %}
-
-### Set up a SQL Backup and Export from it
-
 Sometimes you might only have access to a SQL database backup. To export this database, you will have to create a local MySQL/MariaDB server, and import the database backup.
 
 1. Install MySQL/MariaDB. Some Linux distros may have already migrated to MariaDB, which is a drop-in replacement for MySQL.
@@ -53,10 +48,10 @@ Query OK, 1 row affected (0.00 sec)
 MariaDB [(none)]> quit
 ```
 
-Now you can import the database. As the `localuser` user, we access the `localhost` SQL server and insert the backup.sql dump into the `yotsubasociety` database.
+Now you can import the database. As the `localuser` user, we access the `localhost` SQL server and insert the `4archive_dump.sql` dump into the `4archive` database.
 
 ```bash
-$ mysql -u localuser -p -h localhost yotsubasociety < yotsubasociety352015.sql
+$ mysql -u localuser -p -h localhost 4archive < 4archive_dump.sql
 ```
 
 ## Wgetting all the Imgur/Imageshack Images
