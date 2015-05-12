@@ -68,6 +68,36 @@ The next step is to obtain all the Imgur/Imageshack images. 4archive was unique 
 
 However, it's a good idea to keep these images archived in the Internet Archive, so we need to make a list of images to scrape. Another good idea is to sort them by chan.zip style folders.
 
+### JOIN Statement for Image Scraping
+
+I constructed this SQL JOIN Statement to generate a report of all image urls and accompanying information. Made for SQLite, but should work with MySQL as well.
+
+This statement:
+
+* Conducts an INNER JOIN between the `posts` and `threads` table.
+* Displays the columns `board`, `thread_id`, `post_id`/`chan_id`, `image_url`, `image_name`, and `original_image_name`.
+* Only displays posts that contain images.
+* Orders by `board`, then `thread_id`, then `post_id`/`chan_id`, so everything is chronologically sequential.
+
+```sql
+SELECT threads.board,
+       threads.thread_id,
+       posts.chan_id AS post_id,
+       posts.image_url,
+       posts.chan_image_name AS image_name
+       posts.original_image_name
+FROM posts
+INNER JOIN threads ON threads.id = posts.threads_id
+WHERE posts.image_url NOT NULL
+ORDER BY threads.board,
+         threads.id
+         posts.chan_id;
+```
+
+While we could just make a list of all images in an unsorted fashion, a better method is to put the Imgur/Imageshack links into folders ordered by `board/thread/image_urls.txt`, as mandated by the `chan.arc` standard. That way, the images would be automatically sorted into folders when they are downloaded.
+
+We created a Python script to do the hard work of creating the folders and dumping the image_urls to a text file.
+
 ## Displaying the Threads
 
 The next step was to export all the threads from this database into chan.zip format, which can then be hosted on Github Pages.
