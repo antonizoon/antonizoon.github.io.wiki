@@ -39,10 +39,10 @@ MariaDB [(none)]> GRANT ALL PRIVILEGES ON *.* TO 'localuser'@'localhost'
 Query OK, 0 rows affected (0.00 sec)
 ```
 
-6. Now create a new database to import the backup into. In this example, we call it `yotsubasociety`. Then quit.
+6. Now create a new database to import the backup into. In this example, we call it `4archive`. Then quit.
 
 ```mysql
-MariaDB [(none)]> create database yotsubasociety;
+MariaDB [(none)]> create database 4archive;
 Query OK, 1 row affected (0.00 sec)
 
 MariaDB [(none)]> quit
