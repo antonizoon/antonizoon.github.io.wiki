@@ -88,7 +88,7 @@ SELECT threads.board,
 	posts.original_image_name
 FROM posts
 INNER JOIN threads ON threads.id = posts.threads_id
-WHERE threads.board = 'qa' AND posts.image_url NOT NULL
+WHERE AND posts.image_url NOT NULL
 ORDER BY threads.board,
 	threads.thread_id,
 	posts.chan_id;
