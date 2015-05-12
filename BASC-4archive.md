@@ -81,17 +81,17 @@ This statement:
 
 ```sql
 SELECT threads.board,
-       threads.thread_id,
-       posts.chan_id AS post_id,
-       posts.image_url,
-       posts.chan_image_name AS image_name
-       posts.original_image_name
+	threads.thread_id,
+	posts.chan_id AS post_id,
+	posts.image_url,
+	posts.chan_image_name AS image_name,
+	posts.original_image_name
 FROM posts
 INNER JOIN threads ON threads.id = posts.threads_id
-WHERE posts.image_url NOT NULL
+WHERE threads.board = 'qa' AND posts.image_url NOT NULL
 ORDER BY threads.board,
-         threads.id
-         posts.chan_id;
+	threads.thread_id,
+	posts.chan_id;
 ```
 
 While we could just make a list of all images in an unsorted fashion, a better method is to put the Imgur/Imageshack links into folders ordered by `board/thread/image_urls.txt`, as mandated by the `chan.arc` standard. That way, the images would be automatically sorted into folders when they are downloaded.
