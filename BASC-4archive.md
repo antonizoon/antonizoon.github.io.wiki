@@ -107,6 +107,15 @@ We created a Python script to do the hard work of creating the folders and dumpi
 
 The next step is to actually download the images. Because there is a massive amount of data to scrape,
 
+One major hurdle is that some posts were unable to have their accompanying images archived for whatever reason. Instead of having a NULL value, they have a placeholder `"/images/images-404.png"` or `/images/thread-404.png`. We use the regex `/images/\w+-404` to match any occurrence of this in the database, and ignore it.
+
+```python
+# ignore 404 urls
+regex404 = "/images/\w+-404"
+if (regex404.match(image_url)):
+	continue
+```
+
 ## Displaying the Threads
 
 The next step was to export all the threads from this database into chan.zip format, which can then be hosted on Github Pages.
