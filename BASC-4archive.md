@@ -64,7 +64,9 @@ It saves to the file `db.sqlite`. Nice and easy.
 
 ### Convert from Latin1 to UTF-8 Encoding
 
-Well, not yet. MySQL uses Latin1 encoding by default, which has long been superseded by UTF-8 encoding (used in SQLite). These two competing standards don't mix, and there might be some corruption of accented Latin characters. You should convert the MySQL database to use UTF-8 if possible, or otherwise take this possible bug into account.
+Well, not yet. MySQL uses Latin1 encoding by default, which has long been superseded by UTF-8 encoding (used in SQLite). This usually isn't an issue for characters within the ASCII set, but accented Latin characters might get corrupted in the process. You should convert the MySQL database to use UTF-8 if possible, or otherwise take this possible bug into account.
+
+This primarily affects the `post.original_image_name` entry. Since the `post.body` (containing the actual comment text) is stored as a BLOB, it is not affected.
 
 ## Wgetting all the Imgur/Imageshack Images
 
@@ -99,7 +101,11 @@ ORDER BY threads.board,
 
 While we could just make a list of all images in an unsorted fashion, a better method is to put the Imgur/Imageshack links into folders ordered by `board/thread/image_urls.txt`, as mandated by the `chan.arc` standard. That way, the images would be automatically sorted into folders when they are downloaded.
 
-We created a Python script to do the hard work of creating the folders and dumping the image_urls to a text file.
+We created a Python script to do the hard work of creating the folders and dumping the image_urls to a text file. (e.g. `b/21451323/imageurls.txt`) Takes only a few minutes to generate all folders and text files.
+
+### Downloading the Images
+
+The next step is to actually download the images. Because there is a massive amount of data to scrape,
 
 ## Displaying the Threads
 
