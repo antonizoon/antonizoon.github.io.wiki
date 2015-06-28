@@ -47,7 +47,7 @@ But of course, all that is in the past. What matters to us now is this:
 
 http://www.litepc.com/ieradicator.html
 
-Not to worry, the MSHTML engine is left intact for Outlook Express and other HTML applications to use.
+Not to worry, the MSHTML engine is left intact for Outlook Express and other HTML applications to use. Though you if you need a library such as `thumbsvw.dll`, [install them from here.](http://rp9.win98.nl/)
 
 ### Sources
 
