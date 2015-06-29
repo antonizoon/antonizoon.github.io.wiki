@@ -1,5 +1,15 @@
 For most operating systems, VirtualBox works out of the box. However, a few of them may need tweaking for best performance.
 
+## Windows 95
+
+### Intel 440DX Chipset Driver
+
+For better performance, install this [Intel Chipset driver](http://www.intel.com/design/software/drivers/platform/archived_inf.htm) for the CPU that VMWare emulates. You should do this before installing the Sound Card Driver.
+
+### Enable Sound Card
+
+Newer versions of VMWare emulate a different sound card than the one this image was designed for. Nevertheless, [you can install the right one from here.](http://download.cnet.com/Creative-Labs-SB-PCI64v-Sound-Card-version-5-13d/3000-2110_4-107804.html)
+
 ## Windows 98 SE
 
 Windows 98SE is probably the more stable of the Win9x series of operating systems. Whereas Windows ME was hated for it's instability and lack of real-mode DOS, and Windows 95 lacks much 
