@@ -44,6 +44,8 @@ http://www.compdigitec.com/labs/2010/02/27/sound-in-windows-98-on-vmware/
 
 ### Remove Internet Explorer 5
 
+> **Note:** This may increase system instability, so don't do it if you need compatibility.
+
 One of the most controversial additions to Windows 98SE was Internet Explorer. Microsoft even welded the browser into the File Manager, which caused no end of slowdown during initial adoption. 
 
 The bundling of Internet Explorer with Windows eventually killed Netscape and cemented Microsoft's dominance of the Internet and major web standards. This appalling abuse of monopoly led to a successful antitrust lawsuit by the US Government.
