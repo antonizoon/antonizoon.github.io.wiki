@@ -85,7 +85,15 @@ The best option to play this game is to burn the `.BIN/.CUE` dump directly to a 
 
 ### Disc Emulation
 
-*If your computer doesn't have a CD drive*, you can use the MagicDisc disc drive emulator to emulate a CD drive. Unfortunately, due to the nature of how the game looks for the CD, you must not have any other physical CD Drive on your computer, so remove it or disable it.
+*If your computer doesn't have a CD drive*, you can use the MagicDisc disc drive emulator to emulate a CD drive. Unfortunately, as an anti-piracy measure, you must not have any other physical CD Drive on your computer, so remove it or disable it.
+
+<!-- In case you are unable to burn the .BIN/.CUE correctly (for me it just resulted in horrible static), burn the MagicISO .UIF image. However, since MagicISO requires a license to burn over 300MB, use this to get around it:
+
+* Name: `Temporary License`
+* Serial Number: 
+`tX__0PMV_CyqBQqT1BF61wIGk5o6AUfQAO0AVtVSW_TfgnyCMk85YG_3NzvPvcSQ&gjtnKCyUiQxp&R&WJZIeyVCnAiS0oyVmR4Jr2zcOJD2TbyBeclPK_i2P6jmPDbe6W25kRKZIZYLmMfn7dvOLE9D1PkDxJ7fXvnYxLuSBE4`
+
+-->
 
 1. Install a Disc Drive emulator. [MagicDisc](http://www.magiciso.com/tutorials/miso-magicdisc-overview.htm) works great, WinCDEmu doesn't work.
 2. (Optional) Install East Asian Language support via Control Panel. A Windows XP Setup Disc may be necessary for this (grab it from somewhere online).
