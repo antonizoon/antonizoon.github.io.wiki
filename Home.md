@@ -1,5 +1,5 @@
 Welcome to the antonizoon.github.io wiki!
 
-I was originally going to make a nice blog on the actual website, but I could never take the effort to work with Jekyll.
+I prefer the ability to edit articles over time like a wiki, but I don't feel right messing with a finalized post on a blog.
 
-I figured out that I liked wikis way better, so I might as well make a quick and dirty blog here.
+So, in-progress and unfinished pages will be put together in this wiki, and will be posted to the blog as a non-editable finalized version when I am done. So check the wiki for bleeding-edge information.
