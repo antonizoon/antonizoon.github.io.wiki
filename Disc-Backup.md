@@ -26,6 +26,12 @@ The most reliable method is to create a UDF using k3b or Brasero (but only creat
 
      cdrecord -v -dao driveropts=burnfree dev=/dev/sr1 2015-05-07-Picture-Music-Backup.udf 
 
+### DVDisaster
+
+DVDisaster is a critical item for burned mediums. This is a command line version:
+
+     dvdisaster -i 2015-11-26-YouTube-Videos.udf -e 2015-11-26-YouTube-Videos.ecc -c
+
 ### MakeMKV (Linux)
 
 If you're attempting to watch Blu-rays from the store on Linux, due to ACCS DRM, you will need to rip them before you can watch them. MakeMKV is a bit difficult to install as well, and it is only a 30-day trial (though Linux beta is free until March 2015). 
