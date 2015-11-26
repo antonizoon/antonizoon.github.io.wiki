@@ -20,7 +20,7 @@ Burning Blu-rays on Linux can be a pain, and often results in useless "coasters"
 
 The most reliable method is to create a UDF using k3b or Brasero (but only create image, don't burn). Then you use CDRTools to burn, rather than growisofs (which spits out a strange "error").
 
-* [](http://allgood38.io/burn-bluray-data-disks-on-linux-minimize-coasters.html)
+* [Allgood38.io - Burn Blu-ray Disks on Linux and Minimize Coasters](http://allgood38.io/burn-bluray-data-disks-on-linux-minimize-coasters.html)
 
 ### CDRecord Command
 
