@@ -24,6 +24,8 @@ The most reliable method is to create a UDF using k3b or Brasero (but only creat
 
 ### CDRecord Command
 
+You must install CDRTools, a custom package set, to run cdrecord. Add the [CDRTools PPA](https://launchpad.net/~brandonsnider/+archive/ubuntu/cdrtools) to Ubuntu and install `cdrecord`. Then you can run the following command:
+
      cdrecord -v -dao driveropts=burnfree dev=/dev/sr1 2015-05-07-Picture-Music-Backup.udf 
 
 ### DVDisaster
