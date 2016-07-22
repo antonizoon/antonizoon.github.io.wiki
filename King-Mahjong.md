@@ -1,12 +1,8 @@
-When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong PC game. It was made by Pamirs Corp in 2001, and known as 至尊麻將 (King Mahjong). I had never seen anything like it. This game was more than just a typical Mahjong game. It immersed the player in a multilingual subculture of the Taiwanese people. 
+When I was young, I noticed my grandmother would play this interesting Taiwanese Mahjong PC game. It was made by Pamirs Corp in 2001, and known as 至尊麻將 (King Mahjong). 
 
-There were 11 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background.
+There were 11 distinct characters who competed against each other, and spoke in different accents and languages (Mandarin, Hokkien, Hakka) to reflect their background. Even if it was just snippets of responses (Pong! 紅中! 發財! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
 
-Even if it was just snippets of responses (Pong! 紅中! 發財! Fang Chiang!), each of the speakers had a commanding personality that would often be emitted off my own family. It really gave me the feeling that I was at the table.
-
-I would sit next to them and watch them play for hours. The thing that really makes something transcend... into a work of art, is it's ability to give a sense of how it was like to live in the time period that bore it.
-
-And the music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
+The music is amazing, the kind you hear in a nice jazz cabaret. I've searched far and wide for the sources of these midis, but they must be some kind of special Taiwanese improvisation. 
 
 Thankfully, the one time I managed to get the game running, I extracted the all the music files by directly recording the direct sound output from the PC Speakers, and separating the waveforms. I've posted it here for your listening pleasure.
 
